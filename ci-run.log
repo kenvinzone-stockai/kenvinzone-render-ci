@@ -2129,3 +2129,76 @@ Final video (HyperFrames): /home/runner/work/kenvinzone-render-ci/kenvinzone-ren
   Đăng lên kênh: Kể Chuyện Chứng Khoán - KenvinZone (UCTdVcUQdViXWxcFioFxWYBA)
 {"ok": true, "platform": "youtube", "project": "vnindex-27112026-ngay", "video_id": "r-zqSuSDxLU", "url": "https://youtu.be/r-zqSuSDxLU", "studio_url": "https://studio.youtube.com/video/r-zqSuSDxLU/edit", "privacyStatus": "private", "message": "Uploaded to YouTube. Review in YouTube Studio before publishing.", "channel_id": "UCTdVcUQdViXWxcFioFxWYBA", "channel_title": "Kể Chuyện Chứng Khoán - KenvinZone", "channel_group": "kechuyen"}
   Xong: https://youtu.be/r-zqSuSDxLU
+=== DECK: intermarket-week-13112026 | template=intermarket-weekly-hf | preset giọng=ban-tin-vnindex ===
+  Đã tái tạo config/tts.json (giọng clone).
+  Kênh đích: @kenvinzone (nhóm dòng video: kenvinzone)
+  Đã tái tạo config/social-upload.json từ secret.
+=== [0/3] Cổng QA (zero-credit) ===
+  [captions] Khong co word timing tu whisper -> chia deu theo so tu.
+QA intermarket-week-13112026 [intermarket-weekly-hf]: 18 khung · 0 lỗi · 0 cảnh báo → /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/intermarket-week-13112026/output/qa
+  [phát âm] đã áp từ điển phiên âm cho giọng đọc (chữ hiển thị giữ nguyên).
+=== [1/3] Tạo giọng đọc (gemini) ===
+Full voiceover 63.45s · 32 quãng lặng · 8 dòng
+  ranh 1: ước   8.08s → lặng 7.09–7.95 (0.86s) cắt 7.52s
+  ranh 2: ước  16.93s → lặng 16.61–17.43 (0.82s) cắt 17.02s
+  ranh 3: ước  25.02s → lặng 25.45–26.25 (0.80s) cắt 25.85s
+  ranh 4: ước  31.46s → lặng 32.36–32.98 (0.61s) cắt 32.67s
+  ranh 5: ước  38.48s → lặng 39.79–40.56 (0.76s) cắt 40.17s
+  ranh 6: ước  46.10s → lặng 46.54–47.28 (0.74s) cắt 46.91s
+  ranh 7: ước  54.94s → lặng 55.35–55.90 (0.55s) cắt 55.62s
+  → snap được 7/7 ranh giới vào quãng lặng
+Slide 1:    0.00s →    7.52s  = 7.52s  -> line_0.mp3
+Slide 2:    7.52s →   17.02s  = 9.50s  -> line_1.mp3
+Slide 3:   17.02s →   25.85s  = 8.83s  -> line_2.mp3
+Slide 4:   25.85s →   32.67s  = 6.82s  -> line_3.mp3
+Slide 5:   32.67s →   40.17s  = 7.50s  -> line_4.mp3
+Slide 6:   40.17s →   46.91s  = 6.74s  -> line_5.mp3
+Slide 7:   46.91s →   55.62s  = 8.71s  -> line_6.mp3
+Slide 8:   55.62s →   63.45s  = 7.83s  -> line_7.mp3
+Concatenated voiceover: 63.45s -> /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/intermarket-week-13112026/output/voiceover_concat.mp3
+Voice: Gemini gemini-2.5-flash-preview-tts / auto-clone
+Style: MC tài chính trẻ, nhiều năng lượng, kể chuyện cuốn hút như narrator phim tài liệ...
+Sending full script to Gemini TTS: 8 slides, 1059 chars
+Full Gemini TTS saved: /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/intermarket-week-13112026/output/gemini_full_voiceover.mp3
+
+=== Splitting full Gemini TTS voiceover ===
+=== [2/3] Render HyperFrames (30fps đầy đủ) ===
+=== HyperFrames (intermarket-weekly-hf): dung project tai /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/intermarket-week-13112026/output/hf ===
+  [captions] Khong co word timing tu whisper -> chia deu theo so tu.
+=== HyperFrames: dung composition tu hf-data.json ===
+TOTAL 68.05 scenes [('hook', 0.0, 8.52), ('macro', 8.52, 9.499), ('assets', 18.019, 23.155), ('rot', 41.174, 6.737), ('scen', 47.911, 8.713), ('cta', 56.624, 11.426), ('captions', 0, 68.05)]
+=== HyperFrames: render tung khung hinh (68.0s video) ===
+  Trinh duyet render: /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell
+  ◆  Rendering hf → /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/intermarket-week-13112026/output/final_video.hf.mp4
+     30fps · high · auto workers (4 cores detected)
+     GPU: browser GPU (auto-detect)
+  [?25l│
+  ◒  Checking browser...
+  [1G[J◇  Browser: env
+  [?25h
+    Lint: 7 error(s), 1 warning(s) — run with --lint-verbose for full output.
+    Continuing render despite lint issues. Use --strict to block errors.
+  HyperFrames render 5%
+  HyperFrames render 20%
+  [Browser:WARN] GSAP target #iv-ttl not found. https://gsap.com
+  [Browser:WARN] GSAP target  not found. https://gsap.com
+  [Browser:WARN] GSAP target  not found. https://gsap.com
+  [Browser:WARN] GSAP target #iv-ttl not found. https://gsap.com
+  [Browser:WARN] GSAP target  not found. https://gsap.com
+  HyperFrames render 30%
+  HyperFrames render 40%
+  [Browser:WARN] GSAP target  not found. https://gsap.com
+  HyperFrames render 50%
+  HyperFrames render 60%
+  HyperFrames render 70%
+  HyperFrames render 80%
+  HyperFrames render 90%
+  ◇  /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/intermarket-week-13112026/output/final_video.hf.mp4
+     14.2 MB · 1m 8.0s video · rendered in 2m 16.6s
+     beginframe capture · software gpu · compile 1.5s · extract 0.0s · audio 3.3s · probe 0.2s · setup 1.8s · capture 2m 9.4s · encode (during capture) 2m 9.4s · assemble 0.5s
+Final video (HyperFrames): /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/intermarket-week-13112026/output/final_video.mp4
+  Video: /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/intermarket-week-13112026/output/final_video.mp4
+=== [3/3] Upload YouTube (privacy=private) ===
+  Đăng lên kênh: Kenvin Trading Zone (UCbUOkCbABZqsT1XmViIk1SA)
+{"ok": true, "platform": "youtube", "project": "intermarket-week-13112026", "video_id": "kNY0CKa2TnM", "url": "https://youtu.be/kNY0CKa2TnM", "studio_url": "https://studio.youtube.com/video/kNY0CKa2TnM/edit", "privacyStatus": "private", "message": "Uploaded to YouTube. Review in YouTube Studio before publishing.", "channel_id": "UCbUOkCbABZqsT1XmViIk1SA", "channel_title": "Kenvin Trading Zone", "channel_group": "kenvinzone"}
+  Xong: https://youtu.be/kNY0CKa2TnM

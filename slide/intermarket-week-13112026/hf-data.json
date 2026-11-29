@@ -29,7 +29,7 @@
         "value": -4.93
       },
       "gamma_neg": true,
-      "expected_move": 16.8
+      "expected_move": 8.7
     },
     {
       "key": "nas",
@@ -50,8 +50,8 @@
         "label": "Đồng USD",
         "value": -5.43
       },
-      "gamma_neg": true,
-      "expected_move": 20.7
+      "gamma_neg": false,
+      "expected_move": 11.8
     },
     {
       "key": "gold",
@@ -108,17 +108,17 @@
       "color": "#f87171"
     }
   ],
-  "rotation_tag": "Dòng tiền dịch chuyển sang <b>phòng thủ</b> trước sức ép tăng giá của đồng USD.",
+  "rotation_tag": "Dòng tiền xoay trục từ <b>tấn công sang phòng thủ</b> khi áp lực USD bao trùm liên thị trường.",
   "scenarios": [
     {
       "pct": 50,
       "color": "#fbbf24",
-      "name": "Giằng co tích lũy"
+      "name": "Giằng co biên hẹp"
     },
     {
       "pct": 30,
       "color": "#f87171",
-      "name": "USD tiếp tục tăng"
+      "name": "Áp lực USD gia tăng"
     },
     {
       "pct": 20,
