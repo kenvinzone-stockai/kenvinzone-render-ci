@@ -1,0 +1,212 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "29/11/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "CafeF",
+    "short": "CafeF",
+    "author": "Hạ Anh",
+    "headline": "Tổng Giám đốc VCBF: Đầu tư chứng khoán, lỗ là bình thường",
+    "date": "29/11/2026",
+    "url": "cafef.vn/tong-giam-doc-vcbf-dau-tu-chung-khoan-lo-la-binh-thuong-188261127224057892.chn"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "LỖ LÀ BÌNH THƯỜNG",
+    "stamp_tone": "red",
+    "title_key": "BÌNH THƯỜNG",
+    "title_tone": "red",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "LÃNH ĐẠO VCBF",
+      "LỖ LÀ BÌNH THƯỜNG"
+    ],
+    "sub": "Đừng cố đoán đỉnh đáy khi ngay cả chuyên gia cũng sai lệch tới 74%",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "Dự báo lệch tới 74%",
+        "tone": "down"
+      },
+      {
+        "icon": "◆",
+        "text": "16/17 CTCK đoán tăng",
+        "tone": "gold"
+      },
+      {
+        "icon": "↳",
+        "text": "Tập trung giá trị nội tại",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Tại sao lãnh đạo quỹ ngoại lại khẳng định <mark>thua lỗ là điều bình thường</mark> và khuyên nhà đầu tư từ bỏ việc đoán đỉnh đáy?"
+  },
+  "s2": {
+    "title_lines": [
+      "Dự báo thị trường",
+      "sai lệch ra sao?"
+    ],
+    "stats": [
+      {
+        "value": 74,
+        "decimals": 0,
+        "unit": "%",
+        "label": "Mức lệch dự báo VN-Index năm 2022",
+        "badge": "Dự báo 1.784 vs 1.000 điểm",
+        "tone": "red",
+        "beat": 1
+      },
+      {
+        "value": 94,
+        "decimals": 0,
+        "unit": "%",
+        "label": "Tỷ lệ CTCK dự báo tăng năm 2026",
+        "badge": "16/17 công ty kỳ vọng tăng",
+        "tone": "gold",
+        "beat": 2
+      }
+    ],
+    "note": "Ngay cả các tổ chức phân tích chuyên nghiệp nhất cũng khó dự báo chuẩn xác trong ngắn hạn."
+  },
+  "s3": {
+    "title_lines": [
+      "Kỳ vọng phân tích",
+      "và thực tế phũ phàng"
+    ],
+    "mode": "vs",
+    "lead": "Thống kê mức sai lệch của chuyên gia",
+    "vs": [
+      {
+        "label": "Kỳ vọng trung bình 2022",
+        "display": "1.784 điểm",
+        "tone": "up",
+        "note": "Giới phân tích đồng thuận lạc quan",
+        "beat": 1
+      },
+      {
+        "label": "VN-Index thực tế kết năm",
+        "display": "1.000 điểm",
+        "tone": "down",
+        "note": "Thực tế chênh lệch tới 74%",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 16,
+      "suffix": "/17 CTCK",
+      "text": "dự báo VN-Index năm 2026 tăng 8% - 23% nhưng thị trường luôn biến số",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Vì sao chỉ số",
+      "luôn khó lường?"
+    ],
+    "cards": [
+      {
+        "big": "Tâm lý",
+        "title": "Phản ứng thái quá",
+        "text": "Khi tốt thì nghĩ tốt mãi, khi xấu lại nghĩ thị trường sập sâu."
+      },
+      {
+        "big": "Định giá",
+        "title": "Biến thiên theo dòng tiền",
+        "text": "Mức giá nhà đầu tư sẵn sàng trả biến động theo cảm xúc ngắn hạn."
+      },
+      {
+        "big": "Thiên nga đen",
+        "title": "Cú sốc bất ngờ",
+        "text": "Các biến cố vĩ mô đột ngột làm nhiễu loạn mọi mô hình tính toán."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Chiến lược quỹ lớn",
+      "ứng phó ra sao?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "BỎ ĐOÁN ĐỈNH ĐÁY",
+        "title": "Không cược theo chỉ số",
+        "text": "Không xây dựng danh mục dựa trên việc đoán đỉnh đáy của VN-Index."
+      },
+      {
+        "color": "yellow",
+        "tag": "ĐỊNH GIÁ DOANH NGHIỆP",
+        "title": "So sánh giá trị nội tại",
+        "text": "Tìm kiếm các cổ phiếu có giá thị trường chiết khấu sâu so với giá trị thật."
+      },
+      {
+        "color": "red",
+        "tag": "NẮM GIỮ DÀI HẠN",
+        "title": "Hạn chế lướt sóng",
+        "text": "Kiên trì đồng hành cùng doanh nghiệp tốt thay vì đảo hàng liên tục."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Bộ lọc thị trường",
+      "dành cho nhà đầu tư"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "Cơ hội mua khi cổ phiếu tốt bị <b>bán tháo quá đà</b>",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Biến cố ngắn hạn không làm đổi <b>nền tảng doanh nghiệp</b>",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Hành vi vội vã <b>tháo chạy cắt lỗ</b> ngay đáy",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Bài học xương máu",
+      "cho nhà đầu tư F0"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Chấp nhận rung lắc",
+        "text": "Chấp nhận <b>rung lắc ngắn hạn</b> là một phần tất yếu của cuộc chơi",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Tách bạch giá và giá trị",
+        "text": "Phân biệt rõ ràng giữa thị giá biến động và <b>giá trị nội tại</b>",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Tập trung dài hạn",
+        "text": "Rèn luyện tư duy <b>tập trung giá trị</b> thay vì dán mắt vào bảng điện",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Chấp nhận thua lỗ ngắn hạn để gặt hái thành quả dài hạn bền vững.",
+    "cta": "Theo dõi KenvinZone để đón xem các góc nhìn đầu tư thực chiến"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
