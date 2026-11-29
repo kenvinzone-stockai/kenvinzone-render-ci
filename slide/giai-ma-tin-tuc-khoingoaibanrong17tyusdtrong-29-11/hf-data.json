@@ -1,0 +1,203 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "29/11/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "CafeF",
+    "short": "CafeF",
+    "author": "Mai Chi",
+    "headline": "Khối ngoại bán ròng 17 tỷ USD trong 5 năm, Tổng Giám đốc Dragon Capital nói thẳng: Nhà đầu tư nước ngoài không hề ghét Việt Nam",
+    "date": "29/11/2026",
+    "url": "cafef.vn"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "XẢ RÒNG 17 TỶ USD",
+    "stamp_tone": "red",
+    "title_key": "17 TỶ USD",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "Khối ngoại xả ròng",
+      "17 TỶ USD vì sao?"
+    ],
+    "sub": "Dragon Capital hé lộ nghịch lý dòng tiền ngoại",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "Bán ròng 17 tỷ USD",
+        "tone": "down"
+      },
+      {
+        "icon": "↳",
+        "text": "Room ngoại chỉ 8%",
+        "tone": "gold"
+      },
+      {
+        "icon": "◆",
+        "text": "Dư địa tăng 20-30%",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Khối ngoại đã rút ròng khoảng <mark>17 tỷ USD</mark> trong năm năm qua, song Dragon Capital khẳng định khối ngoại <mark>không hề ghét Việt Nam</mark>."
+  },
+  "s2": {
+    "title_lines": [
+      "Quy mô rút vốn",
+      "lớn đến mức nào?"
+    ],
+    "stats": [
+      {
+        "value": 17,
+        "decimals": 0,
+        "unit": "tỷ USD",
+        "label": "Bán ròng lũy kế 5 năm",
+        "badge": "~20% Dự trữ ngoại hối",
+        "tone": "down",
+        "beat": 1
+      }
+    ],
+    "note": "Áp lực rút vốn liên tục tạo gánh nặng lớn lên thanh khoản thị trường chứng khoán"
+  },
+  "s3": {
+    "title_lines": [
+      "Nghịch lý dòng vốn",
+      "thể hiện ra sao?"
+    ],
+    "mode": "vs",
+    "lead": "Kinh tế thực bùng nổ — Chứng khoán bị rút vốn",
+    "bars": [],
+    "callout": {
+      "value": 8,
+      "suffix": "%",
+      "text": "Tỷ lệ sở hữu ngoại tại Việt Nam, thấp hơn nhiều so với khu vực",
+      "beat": 1
+    },
+    "vs": [
+      {
+        "label": "Vốn FDI thực tế",
+        "display": "Kỷ lục",
+        "tone": "up",
+        "note": "Điểm sáng thu hút sản xuất toàn cầu",
+        "beat": 1
+      },
+      {
+        "label": "Vốn FII chứng khoán",
+        "display": "-17 tỷ USD",
+        "tone": "down",
+        "note": "Rút ròng mạnh vì rào cản kỹ thuật",
+        "beat": 2
+      }
+    ]
+  },
+  "s4": {
+    "title_lines": [
+      "Rào cản nào",
+      "khiến khối ngoại rút?"
+    ],
+    "cards": [
+      {
+        "big": "Chưa nâng hạng",
+        "title": "Quy chế đầu tư",
+        "text": "Các quỹ lớn quy mô trên mười tỷ USD chưa được phép rót vốn"
+      },
+      {
+        "big": "8% vốn hóa",
+        "title": "Nghẽn trần sở hữu",
+        "text": "Thấp hơn mức 18% của Malaysia hay trên 20% của Thái Lan"
+      },
+      {
+        "big": "P/E dưới 15x",
+        "title": "Định giá lệch pha",
+        "text": "Cổ phiếu đầu ngành bị định giá như thể đang trong khủng hoảng"
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Nút thắt cấu trúc",
+      "nằm ở những đâu?"
+    ],
+    "lights": [
+      {
+        "color": "red",
+        "tag": "THỨ NHẤT",
+        "title": "Thiếu chuẩn chỉ số",
+        "text": "Chưa vào rổ chỉ số mới nổi khiến các quỹ toàn cầu bó tay"
+      },
+      {
+        "color": "yellow",
+        "tag": "THỨ HAI",
+        "title": "Kẹt trần sở hữu",
+        "text": "Giới hạn sở hữu nước ngoài khiến cổ phiếu tốt cạn room mua"
+      },
+      {
+        "color": "green",
+        "tag": "THỨ BA",
+        "title": "Kỳ vọng đảo chiều",
+        "text": "Khi lực bán ngoại cạn kiệt, định giá rẻ sẽ kích hoạt đà bật lại"
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Tín hiệu nào",
+      "cần phải theo dõi?"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "Định giá rẻ mở ra <b>dư địa hồi phục</b> từ 20 đến 30%",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Tiến trình nâng hạng cần thời gian để <b>gỡ rào cản</b> pháp lý",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Khối ngoại có thể còn bán ròng khiến <b>rung lắc ngắn hạn</b>",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư F0",
+      "nên hành động gì?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Tư duy dài hạn",
+        "text": "Tận dụng định giá thấp để <b>tích lũy cổ phiếu</b> đầu ngành",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Kiên nhẫn chờ sóng",
+        "text": "Theo dõi tiến độ nâng hạng và <b>giữ vị thế</b> bền bỉ",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Tránh lướt sóng vội",
+        "text": "Không hoảng loạn bán tháo theo <b>áp lực khối ngoại</b> mỗi phiên",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Định giá nén sâu chính là lò xo cho chu kỳ tăng trưởng mới",
+    "cta": "Theo dõi KenvinZone để cập nhật dòng tiền thị trường"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
