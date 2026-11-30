@@ -1,0 +1,222 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "30/11/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Duy Khánh",
+    "headline": "VN-Index thu hẹp đà giảm, nhóm cổ phiếu ngân hàng và chứng khoán khởi sắc",
+    "date": "30/11/2026",
+    "url": "https://moneyf.vn/vn-index-thu-hep-da-giam-nhom-co-phieu-ngan-hang-v-zia40cij"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "vs_clash",
+    "stamp": "HỒI HƠN 20 ĐIỂM",
+    "stamp_tone": "green",
+    "title_key": "20 ĐIỂM",
+    "visual": {
+      "items": [
+        {
+          "label": "VN30 & Bank",
+          "value": "+8 điểm",
+          "tone": "up"
+        },
+        {
+          "label": "VIC & VHM",
+          "value": "-9,5 điểm",
+          "tone": "down"
+        }
+      ]
+    },
+    "title_lines": [
+      "VN-Index rút chân",
+      "hồi hơn 20 ĐIỂM"
+    ],
+    "sub": "Ngân hàng và chứng khoán gánh chỉ số trước áp lực trụ Vin",
+    "chips": [
+      {
+        "icon": "↳",
+        "text": "Đáy 1.630 điểm",
+        "tone": "blue"
+      },
+      {
+        "icon": "↗",
+        "text": "VN30 tăng gần 8đ",
+        "tone": "up"
+      },
+      {
+        "icon": "↘",
+        "text": "GTGD 10.771 tỷ",
+        "tone": "down"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "VN-Index bất ngờ <mark>rút chân hồi hơn hai mươi điểm</mark> từ vùng đáy trong phiên chiều nhờ lực kéo từ nhóm ngân hàng và chứng khoán."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "phiên 30 tháng 11?"
+    ],
+    "stats": [
+      {
+        "value": 1652.64,
+        "decimals": 2,
+        "unit": "điểm",
+        "label": "VN-Index chốt phiên",
+        "badge": "-0,08%",
+        "tone": "gold",
+        "beat": 1
+      },
+      {
+        "value": 10771,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Giá trị khớp lệnh HOSE",
+        "badge": "-4,4%",
+        "tone": "down",
+        "beat": 2
+      }
+    ],
+    "note": "Chỉ số kiểm định lại vùng đáy cũ quanh 1.630 đến 1.650 điểm"
+  },
+  "s3": {
+    "title_lines": [
+      "Hai thái cực",
+      "đối đầu kịch tính?"
+    ],
+    "mode": "vs",
+    "lead": "Lực kéo nhóm VN30 đối đầu sức ép từ cổ phiếu họ Vin",
+    "callout": {
+      "value": 20,
+      "suffix": " mã",
+      "text": "cổ phiếu VN30 tăng giá chốt phiên",
+      "beat": 1
+    },
+    "vs": [
+      {
+        "label": "Rổ VN30",
+        "display": "+8 điểm",
+        "tone": "up",
+        "note": "FPT +3,8%, SAB +3%, VNM +2,9%",
+        "beat": 1
+      },
+      {
+        "label": "VIC & VHM",
+        "display": "-9,5 điểm",
+        "tone": "down",
+        "note": "VIC giảm 2,1% và VHM giảm 1,5%",
+        "beat": 2
+      }
+    ]
+  },
+  "s4": {
+    "title_lines": [
+      "Dòng tiền",
+      "chọn nhóm ngành nào?"
+    ],
+    "cards": [
+      {
+        "big": "Bank xanh",
+        "title": "BID, LPB, VPB",
+        "text": "BID tăng 2,9%, LPB tăng 2,7%, VPB tăng 2%, SHB dẫn đầu thanh khoản"
+      },
+      {
+        "big": "Chứng khoán",
+        "title": "SSI, VCI, VIX",
+        "text": "VCI tăng 2,2%, SSI tăng 1,1%, VIX khớp lệnh gần 20 triệu đơn vị"
+      },
+      {
+        "big": "+5,3%",
+        "title": "NVL hồi phục",
+        "text": "Khớp lệnh 10,5 triệu cổ phiếu, nhóm khu công nghiệp BCM, SZC khởi sắc"
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Đánh giá",
+      "ba mảng tác động?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "THẮNG THẾ",
+        "title": "Ngân hàng & VN30",
+        "text": "Lực cầu chủ động bắt đáy đẩy chỉ số hồi hơn 20 điểm từ đáy sâu nhất"
+      },
+      {
+        "color": "yellow",
+        "tag": "LƯU Ý",
+        "title": "Thanh khoản sụt giảm",
+        "text": "Giá trị giao dịch giảm về gần 10.700 tỷ, tâm lý nhà đầu tư còn thận trọng"
+      },
+      {
+        "color": "red",
+        "tag": "SỨC ÉP",
+        "title": "Cổ phiếu vốn hóa lớn",
+        "text": "Cặp đôi VIC và VHM lấy đi 9,5 điểm khiến chỉ số lỡ mốc tham chiếu"
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Bản chất nhịp hồi",
+      "đến từ đâu?"
+    ],
+    "chain": [
+      {
+        "title": "Vùng hỗ trợ",
+        "text": "Chỉ số chạm ngưỡng hỗ trợ mạnh kích hoạt <b>lực cầu bắt đáy</b>",
+        "beat": 1
+      },
+      {
+        "title": "Cột trụ dẫn dắt",
+        "text": "Nhóm ngân hàng phát tín hiệu <b>giữ nhịp thị trường</b> kịp thời",
+        "beat": 2
+      },
+      {
+        "title": "Tâm lý dè dặt",
+        "text": "Thanh khoản thấp cho thấy thị trường đang <b>dò đáy thận trọng</b>",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Hành động nào",
+      "cho nhà đầu tư F0?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Tránh đuổi giá cao",
+        "text": "Không vội vàng khi thanh khoản còn yếu và <b>hạn chế mua đuổi</b>",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Ưu tiên tiền mặt",
+        "text": "Chủ động kiểm soát tỷ trọng danh mục và <b>bảo toàn vốn an toàn</b>",
+        "beat": 2
+      },
+      {
+        "icon": "warn",
+        "title": "Theo dõi hỗ trợ",
+        "text": "Quan sát kỹ phản ứng ở mốc kỹ thuật để <b>chờ tín hiệu xác nhận</b>",
+        "beat": 3
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Một phiên rút chân giải tỏa tâm lý nhưng dòng tiền vẫn cần thêm thời gian thử thách.",
+    "cta": "Theo dõi KenvinZone để đón xem những góc nhìn bóc tách thị trường tiếp theo!"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
