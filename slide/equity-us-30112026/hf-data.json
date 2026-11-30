@@ -1,0 +1,144 @@
+{
+  "template": "equity-bias-hf",
+  "date": "30/11/2026",
+  "eyebrow": "⚡ DAILY BIAS · CHỨNG KHOÁN MỸ",
+  "title_html": "BIAS ĐỊNH LƯỢNG<br/>CHỨNG KHOÁN MỸ",
+  "date_prefix": "PHIÊN",
+  "cadence_word": "phiên",
+  "indices": [
+    {
+      "key": "spx",
+      "name": "S&P 500",
+      "ticker": "SPX",
+      "score": -10.6,
+      "day_score": -10.6,
+      "week_score": -12.7,
+      "regime": "GIẢM",
+      "score_change": 0.8,
+      "forces": [
+        {
+          "label": "Đồng USD",
+          "value": -6.58,
+          "color": "#ef4444"
+        },
+        {
+          "label": "Khẩu vị rủi ro",
+          "value": -4.79,
+          "color": "#f87171"
+        },
+        {
+          "label": "Độ rộng",
+          "value": 2.44,
+          "color": "#4ade80"
+        },
+        {
+          "label": "Quyền chọn",
+          "value": -1.48,
+          "color": "#fb923c"
+        },
+        {
+          "label": "Vị thế",
+          "value": -0.82,
+          "color": "#ef4444"
+        },
+        {
+          "label": "Thanh khoản",
+          "value": 0.6,
+          "color": "#38bdf8"
+        }
+      ],
+      "gamma": {
+        "underlying": "SPY",
+        "net_gex_m": -888.0,
+        "expected_move": 8.7,
+        "spot": 728.32,
+        "put": 675.0,
+        "flip": 737.27,
+        "call": 806.0
+      },
+      "divergence": {
+        "status": "ALIGNED",
+        "weeklyScore": -12.7,
+        "dailyScore": -10.6,
+        "rule": "DIVERGENCE when weekly and daily scores have opposite signs"
+      }
+    },
+    {
+      "key": "nas",
+      "name": "Nasdaq 100",
+      "ticker": "NASDAQ",
+      "score": -4.9,
+      "day_score": -4.9,
+      "week_score": -8.2,
+      "regime": "TRUNG LẬP",
+      "score_change": 4.4,
+      "forces": [
+        {
+          "label": "Đồng USD",
+          "value": -7.25,
+          "color": "#ef4444"
+        },
+        {
+          "label": "Khẩu vị rủi ro",
+          "value": -4.22,
+          "color": "#f87171"
+        },
+        {
+          "label": "Độ rộng",
+          "value": 2.14,
+          "color": "#4ade80"
+        },
+        {
+          "label": "Vị thế",
+          "value": 1.97,
+          "color": "#38bdf8"
+        },
+        {
+          "label": "Thanh khoản",
+          "value": 1.35,
+          "color": "#22d3ee"
+        },
+        {
+          "label": "Dòng tiền",
+          "value": -1.32,
+          "color": "#fb923c"
+        }
+      ],
+      "gamma": {
+        "underlying": "QQQ",
+        "net_gex_m": 207.0,
+        "expected_move": 11.8,
+        "spot": 650.99,
+        "put": 580.0,
+        "flip": 645.27,
+        "call": 675.0
+      },
+      "divergence": {
+        "status": "ALIGNED",
+        "weeklyScore": -8.2,
+        "dailyScore": -4.9,
+        "rule": "DIVERGENCE when weekly and daily scores have opposite signs"
+      }
+    }
+  ],
+  "divergence_tag": "S&P 500 và Nasdaq <b>đồng pha giảm nhẹ</b> trên cả khung ngày và tuần",
+  "scenarios": [
+    {
+      "pct": 50,
+      "color": "#fbbf24",
+      "name": "Đi ngang giằng co"
+    },
+    {
+      "pct": 30,
+      "color": "#f87171",
+      "name": "Áp lực giảm tiếp"
+    },
+    {
+      "pct": 20,
+      "color": "#4ade80",
+      "name": "Hồi phục kỹ thuật"
+    }
+  ],
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}

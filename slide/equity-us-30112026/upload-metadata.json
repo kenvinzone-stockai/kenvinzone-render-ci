@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq: Bias suy yếu, SPY dưới Gamma Flip | Bản tin định lượng",
+    "description": "📊 Bản tin Phân tích định lượng Chứng khoán Mỹ từ KenvinZone Analytics.\n\n🎯 TỔNG HỢP PHIÊN HÔM NAY:\n- S&P 500: Bias -10.6 (Giảm), SPY Net GEX âm -888M, dưới Gamma Flip 737.27.\n- Nasdaq: Bias -4.9 (Trung lập), QQQ Net GEX dương +207M, trên Gamma Flip 645.27.\n- Xu hướng chính: Áp lực từ sức mạnh đồng USD đè nặng lên thị trường, hai chỉ số tiếp tục đồng pha điều chỉnh nhẹ theo khung tuần.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Nội dung chỉ mang tính chất tham khảo dựa trên mô hình định lượng và KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "định lượng",
+      "gamma",
+      "spy",
+      "qqq",
+      "put wall",
+      "call wall",
+      "kenvinzone",
+      "aurora",
+      "phân tích kỹ thuật",
+      "đầu tư chứng khoán"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "30/11/2026"
+  }
+}
