@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "BIAS VÀNG TUẦN 30/11: ÁP LỰC USD & CHIẾN LƯỢC BIÊN GAMMA",
+    "description": "📊 BẢN TIN ĐỊNH LƯỢNG MARKET BIAS VÀNG (TUẦN 30/11/2026)\n\n1. ĐIỂM BIAS & CHẾ ĐỘ THỊ TRƯỜNG:\n• Điểm tổng: -14.80/100 (Chế độ GIẢM GIÁ)\n• Xu hướng: Duy trì vùng âm 3 tuần liên tiếp (-14.80 → -16.90 → -14.80)\n\n2. BÓC TÁCH 6 LỰC KÉO VĨ MÔ:\n🔻 Áp lực USD: -12.51 điểm (Lực cản lớn nhất)\n🔻 Dòng tiền & Xu hướng: -3.43 điểm\n🔻 Lãi suất thực: -2.87 điểm\n🔻 Yếu tố riêng của Vàng: -0.45 điểm\n🟢 Khẩu vị rủi ro: +2.57 điểm (Hệ thống tài chính ổn định)\n🟢 Thanh khoản M2: +2.05 điểm (Đỡ thanh khoản nền)\n\n3. CẤU TRÚC GAMMA (OPTIONS GLD & XAUUSD):\n• Net GEX: +2.5M USD (Vùng Gamma Dương → Kìm nén biến động)\n• Spot: GLD 367.82 (≈ 3.981.9 XAUUSD)\n• Gamma Flip: 365.0 (≈ 3.951.0 XAUUSD)\n• Put Wall (Hỗ trợ cứng): 360.0 (≈ 3.897.0 XAUUSD)\n• Call Wall (Kháng cự mạnh): 375.0 (≈ 4.060.0 XAUUSD)\n\n4. 3 KỊCH BẢN XÁC SUẤT TUẦN TỚI:\n🎯 55% Giằng co tích lũy: Dao động kìm kẹp giữa 360 và 375 (3.897 - 4.060)\n📉 30% Phá vỡ giảm: Thủng Put Wall 360 dưới áp lực của đồng USD\n📈 15% Bứt phá tăng: Vượt Call Wall 375 khi dòng tiền trú ẩn quay lại\n\n5. KẾ HOẠCH HÀNH ĐỘNG:\n• Giao dịch biên kẹp 360 - 375 GLD (≈ 3.897 - 4.060 XAUUSD)\n• Chỉ gia tăng tỷ trọng mua khi đóng cửa tuần vững trên Gamma Flip 365\n• Quản trị rủi ro chặt chẽ nếu xuyên thủng 360\n\n⚠️ Tuyên bố miễn trừ: Nội dung định lượng phục vụ mục đích thông tin và nghiên cứu, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#vang #gold #xauusd #giavang #phantichdinhluong #kenvinzone #aurora #marketbias",
+    "tags": [
+      "vàng",
+      "giá vàng",
+      "gold",
+      "xauusd",
+      "gld",
+      "phân tích định lượng",
+      "market bias",
+      "gamma",
+      "net gex",
+      "vĩ mô",
+      "nhận định vàng",
+      "kenvinzone",
+      "aurora"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "gold-daily-bias",
+    "date": "30/11/2026"
+  }
+}
