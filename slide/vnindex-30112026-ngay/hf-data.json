@@ -1,0 +1,256 @@
+{
+  "template": "vnindex-daily-hf",
+  "date": "30/11/2026",
+  "weekday": "Thứ Hai",
+  "handle": "@Kechuyen.Chungkhoan",
+  "score": 40,
+  "score_am": 44,
+  "status": "TRÁNH VÀO MỚI",
+  "status_pct": "55%",
+  "cover": {
+    "eyebrow": "Chứng khoán hôm nay",
+    "title_lines": [
+      "Rút chân 1652",
+      "chưa thoát đáy"
+    ],
+    "sub_html": "Hồi từ đáy <b>1639,28</b> lên <b>1652,53</b>, vol ratio chỉ <b>0,01</b>",
+    "chips": [
+      {
+        "icon": "📉",
+        "label": "VNI",
+        "value": "1652"
+      },
+      {
+        "icon": "◎",
+        "label": "Score",
+        "value": "40"
+      },
+      {
+        "icon": "⚡",
+        "label": "EMA20",
+        "value": "−47,6",
+        "hot": true
+      }
+    ],
+    "cta": "Rút chân thật hay bẫy giá?",
+    "stamp": "DƯỚI EMA200 D1"
+  },
+  "compare": [
+    {
+      "label": "Score",
+      "am": "44",
+      "pm": "40",
+      "delta": "−4",
+      "tone": "down"
+    },
+    {
+      "label": "Giá VNI",
+      "am": "1646,54",
+      "pm": "1652,53",
+      "delta": "+5,99",
+      "tone": "up"
+    },
+    {
+      "label": "Vol ratio",
+      "am": "0,67",
+      "pm": "0,01",
+      "delta": "giảm mạnh",
+      "tone": "down"
+    }
+  ],
+  "range_pill": "BIÊN 1638,18 – 1700,09 · thủng 1638,18 → về 1618–1630",
+  "journey": {
+    "axis": [
+      1630,
+      1660
+    ],
+    "path": [
+      {
+        "label": "Tham chiếu",
+        "price": 1653.9
+      },
+      {
+        "label": "11:01",
+        "price": 1646.54
+      },
+      {
+        "label": "15:01",
+        "price": 1652.53
+      }
+    ],
+    "resistance": {
+      "price": 1700.09,
+      "label": "Cản · EMA20 D1 1700,09"
+    },
+    "zone": {
+      "lo": 1638.18,
+      "hi": 1639.28,
+      "label": "Swing low 1638,18 · low phiên 1639,28"
+    },
+    "am_card": {
+      "time": "11:01 · SÁNG",
+      "meta": "Score 44 · Vol ×0,67",
+      "text": "Mở gap giảm về <b>1646,54</b>, test sát swing low 1644, dưới hệ EMA"
+    },
+    "warn_card": "Báo cáo sáng: thủng <b>1644,33</b> kèm volume gia tăng thì downtrend mở rộng",
+    "pm_card": {
+      "time": "15:01 · CHIỀU",
+      "meta": "Score 40 · Vol ×0,01",
+      "text": "Chốt <b>1652,53</b> — nhúng về 1639,28 rồi rút chân, thanh khoản mỏng"
+    },
+    "twist": "Rút chân hơn 13 điểm từ đáy nhưng thanh khoản mất hút, điểm số giảm về 40"
+  },
+  "subscores": [
+    {
+      "label": "Kỹ thuật",
+      "am": 12,
+      "pm": 12,
+      "max": 30
+    },
+    {
+      "label": "Timing",
+      "am": 8,
+      "pm": 8,
+      "max": 20
+    },
+    {
+      "label": "Dòng tiền",
+      "am": 9,
+      "pm": 6,
+      "max": 20
+    },
+    {
+      "label": "Sector",
+      "am": 7,
+      "pm": 6,
+      "max": 15
+    },
+    {
+      "label": "Rủi ro",
+      "am": 8,
+      "pm": 8,
+      "max": 15
+    }
+  ],
+  "subscore_note": "Dòng tiền −3, Sector −1, Kỹ thuật và Timing giữ nguyên → tổng −4",
+  "timeframes": [
+    {
+      "tf": "W1",
+      "name": "Tuần",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "EMA Full Bullish · RSI và MACD suy yếu"
+    },
+    {
+      "tf": "3D",
+      "name": "3 ngày",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "EMA Mixed · MACD bearish zone"
+    },
+    {
+      "tf": "D1",
+      "name": "Ngày",
+      "trend": "bearish",
+      "badge": "Bearish",
+      "detail": "RSI <b>34,22 → 35,22</b> · MACD hist −7,79 → −7,41"
+    },
+    {
+      "tf": "M15",
+      "name": "15 phút",
+      "trend": "neutral",
+      "badge": "Pin Bar",
+      "detail": "Bullish Pin Bar rút chân · volume cực thấp"
+    }
+  ],
+  "timeframe_note": "M15 rút chân nhưng vol ratio chiều chỉ 0,01 khiến tín hiệu phục hồi độ tin cậy thấp",
+  "levels": {
+    "axis": [
+      1630,
+      1755
+    ],
+    "price": 1652.53,
+    "price_label": "Giá chốt 1.652,53",
+    "items": [
+      {
+        "price": 1746.83,
+        "label": "EMA200 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1728.6,
+        "label": "EMA50 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1700.09,
+        "label": "EMA20 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1653.9,
+        "label": "Tham chiếu",
+        "kind": "res"
+      },
+      {
+        "price": 1639.28,
+        "label": "Low phiên",
+        "kind": "sup"
+      },
+      {
+        "price": 1638.18,
+        "label": "Swing low",
+        "kind": "sup",
+        "key": true
+      }
+    ],
+    "up": "Vượt lại 1700,09 kèm thanh khoản lớn",
+    "down": "Thủng 1638,18 → mở rộng về 1618–1630"
+  },
+  "scenarios": [
+    {
+      "pct": 40,
+      "tone": "up",
+      "name": "Hồi kỹ thuật ngắn hạn",
+      "desc": "Giữ vững <b>1638,18</b>, kiểm định lại <b>1662–1680</b>"
+    },
+    {
+      "pct": 40,
+      "tone": "down",
+      "name": "Tiếp tục giảm phá hỗ trợ",
+      "desc": "Thủng <b>1638,18</b> kèm volume → lùi về <b>1618–1630</b>"
+    },
+    {
+      "pct": 20,
+      "tone": "flat",
+      "name": "Đi ngang tích lũy đáy (suy luận)",
+      "desc": "Giằng co biên <b>1638–1655</b>, chờ dòng tiền xác nhận"
+    }
+  ],
+  "actions": [
+    {
+      "tone": "urgent",
+      "title": "Chưa mở vị thế mới",
+      "desc": "Tránh bắt dao rơi khi D1 Full Bearish, chờ tạo đáy tin cậy"
+    },
+    {
+      "tone": "urgent",
+      "title": "Hạ margin ngay",
+      "keyword": "GIẢM MARGIN",
+      "desc": "Ưu tiên tiền mặt, phòng ngừa force sell dây chuyền nếu gãy <b>1638</b>"
+    },
+    {
+      "tone": "positive",
+      "title": "Đang nắm giữ",
+      "desc": "Canh nhịp hồi kỹ thuật hạ tỷ trọng, stoploss chặt dưới <b>1638,18</b>"
+    }
+  ],
+  "outro": {
+    "up": "D1 vượt lại EMA20 quanh 1700 kèm volume đột biến",
+    "down": "Thủng swing low 1638,18 kèm volume lớn — xu hướng giảm mở rộng",
+    "promise": "Hẹn anh em trong bản tin ngày mai",
+    "follow_handle": "@kenvinzone"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}

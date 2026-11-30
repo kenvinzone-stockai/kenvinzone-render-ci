@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-30112026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt phiên rút chân lên 1652,53 điểm nhưng vẫn nằm dưới toàn bộ hệ thống EMA.",
+    "Thứ Hai ngày 30/11, điểm KenvinZone giảm từ 44 xuống 40 điểm, giữ nguyên nhãn Tránh Vào Mới với độ tin cậy 55%.",
+    "Buổi sáng, chỉ số mở gap giảm về 1646,54 điểm, thanh khoản èo uột với vol ratio chỉ đạt 0,67.",
+    "Ranh giới báo cáo sáng đặt ra là mốc 1644,33 điểm, nếu bị xuyên thủng đà giảm sẽ mở rộng sâu.",
+    "Buổi chiều, chỉ số nhúng sâu chạm 1639,28 điểm rồi mới bật lên, cách xa EMA20 tại 1700,09 điểm.",
+    "Điểm số ghi nhận dòng tiền trừ ba, sector trừ một, khiến điểm tổng lùi bốn điểm về mức 40.",
+    "RSI D1 dừng ở 35,22, MACD histogram âm 7,41, các khung lớn W1 và 3D tiếp tục suy yếu momentum.",
+    "Nến M15 rút chân pin bar nhưng khối lượng cực mỏng, mốc then chốt cần canh là swing low 1638,18 điểm.",
+    "Kịch bản phiên tới: 40% hồi kỹ thuật về 1662 đến 1680 điểm, 40% thủng đáy về 1618 đến 1630, 20% đi ngang tích lũy.",
+    "Khuyến nghị anh em chưa vội mở mới, chủ động giảm margin và hẹn gặp lại trong bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt phiên rút chân lên 1652,53 điểm nhưng vẫn nằm dưới toàn bộ hệ thống EMA.",
+      "Thứ Hai ngày 30/11, điểm KenvinZone giảm từ 44 xuống 40 điểm, giữ nguyên nhãn Tránh Vào Mới với độ tin cậy 55%.",
+      "Buổi sáng, chỉ số mở gap giảm về 1646,54 điểm, thanh khoản èo uột với vol ratio chỉ đạt 0,67.",
+      "Ranh giới báo cáo sáng đặt ra là mốc 1644,33 điểm, nếu bị xuyên thủng đà giảm sẽ mở rộng sâu.",
+      "Buổi chiều, chỉ số nhúng sâu chạm 1639,28 điểm rồi mới bật lên, cách xa EMA20 tại 1700,09 điểm.",
+      "Điểm số ghi nhận dòng tiền trừ ba, sector trừ một, khiến điểm tổng lùi bốn điểm về mức 40.",
+      "RSI D1 dừng ở 35,22, MACD histogram âm 7,41, các khung lớn W1 và 3D tiếp tục suy yếu momentum.",
+      "Nến M15 rút chân pin bar nhưng khối lượng cực mỏng, mốc then chốt cần canh là swing low 1638,18 điểm.",
+      "Kịch bản phiên tới: 40% hồi kỹ thuật về 1662 đến 1680 điểm, 40% thủng đáy về 1618 đến 1630, 20% đi ngang tích lũy.",
+      "Khuyến nghị anh em chưa vội mở mới, chủ động giảm margin và hẹn gặp lại trong bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
