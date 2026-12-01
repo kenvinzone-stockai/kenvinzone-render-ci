@@ -1,0 +1,7 @@
+S&P 500 và Nasdaq cùng ghi nhận trạng thái đồng pha nghiêng về chiều giảm với điểm Bias lần lượt là âm 8.1 và âm 7.4.
+Với S&P 500, sức ép lớn nhất đến từ Đồng USD âm 7.12 và Khẩu vị rủi ro âm 3.87, dù được Quyền chọn hỗ trợ nhẹ ở mức dương 2.44.
+Cấu trúc Gamma của SPY giữ Net GEX dương 657 triệu, thị giá 732.92 nằm trên Gamma Flip 719.57 trong vùng kẹp giữa Put Wall 705.0 và Call Wall 745.0 với biến động kỳ vọng 5.7 điểm.
+Tại sàn Nasdaq, áp lực đè nặng tương tự bởi Đồng USD âm 7.84 và Khẩu vị rủi ro âm 3.88, trong khi Vị thế đóng góp dương 1.97.
+Cấu trúc QQQ ghi nhận Net GEX dương 150 triệu, thị giá 658.15 neo trên Gamma Flip 645.67 nhưng đã tiệm cận Call Wall 660.0 với biên độ kỳ vọng 8.1 điểm.
+Sự đồng pha giảm ở cả khung tuần và ngày cho thấy phiên tới có năm mươi lăm phần trăm xác suất giằng co, hai mươi lăm phần trăm điều chỉnh sâu hơn và hai mươi phần trăm hồi phục kỹ thuật.
+Nhà đầu tư nên bám sát phản ứng quanh ngưỡng Gamma Flip và theo dõi KenvinZone cùng mô hình AURORA để cập nhật dòng tiền định lượng kịp thời.

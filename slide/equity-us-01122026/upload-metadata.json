@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq: Đồng pha giảm nhẹ, thử thách Gamma Flip | KenvinZone",
+    "description": "📊 Bản tin Phân tích Định lượng Chứng khoán Mỹ - KenvinZone Analytics\n\nTổng hợp dữ liệu phiên giao dịch hôm nay:\n🔹 S&P 500: Bias ngày -8.1 | Bias tuần -2.9 (Đồng pha giảm nhẹ). Đồng USD (-7.12) và Khẩu vị rủi ro (-3.87) là lực cản chính. SPY Net GEX +657M, nằm trên Flip 719.57, biên độ Put Wall 705.0 - Call Wall 745.0 (biến động kỳ vọng ±5.7).\n🔹 Nasdaq 100: Bias ngày -7.4 | Bias tuần -10.9 (Đồng pha giảm). Sức ép từ USD (-7.84) và Khẩu vị rủi ro (-3.88). QQQ Net GEX +150M, giá 658.15 sát Call Wall 660.0, Flip 645.67 (biến động kỳ vọng ±8.1).\n\n🎯 3 kịch bản phiên tới:\n- 55% Giằng co tích lũy quanh vùng hỗ trợ Gamma\n- 25% Rủi ro điều chỉnh kiểm định lại Gamma Flip\n- 20% Bật hồi kỹ thuật khi áp lực USD hạ nhiệt\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Nội dung chỉ nhằm mục đích cung cấp thông tin phân tích định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "kenvinzone",
+      "phân tích định lượng",
+      "gamma",
+      "net gex",
+      "spy",
+      "qqq",
+      "call wall",
+      "put wall",
+      "nhận định thị trường",
+      "chỉ số chứng khoán"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "01/12/2026"
+  }
+}
