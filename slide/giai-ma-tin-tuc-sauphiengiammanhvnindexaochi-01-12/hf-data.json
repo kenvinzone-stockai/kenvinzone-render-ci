@@ -1,0 +1,211 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "01/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Văn Mạnh",
+    "headline": "Sau phiên giảm mạnh, VN-Index đảo chiều tăng hơn 23 điểm",
+    "date": "01/12/2026",
+    "url": "https://moneyf.vn/sau-phien-giam-manh-vn-index-dao-chieu-tang-hon-23-3uokgj5o"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "liquidity_pump",
+    "stamp": "VN-INDEX +23 ĐIỂM",
+    "stamp_tone": "green",
+    "title_key": "23 ĐIỂM",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "VN-Index Đảo Chiều",
+      "Tăng Hơn 23 Điểm"
+    ],
+    "sub": "Lực cầu bắt đáy nhập cuộc mạnh mẽ ở nhóm ngân hàng và họ Vin",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "VN-Index 1.676 điểm",
+        "tone": "up"
+      },
+      {
+        "icon": "↳",
+        "text": "Bank & Vin dẫn sóng",
+        "tone": "gold"
+      },
+      {
+        "icon": "◆",
+        "text": "Khối ngoại -200 tỷ",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Sau nhịp rung lắc dữ dội, VN-Index bất ngờ <mark>bật tăng hơn hai mươi ba điểm</mark> nhờ dòng tiền bắt đáy nhập cuộc quyết liệt ở nhóm cổ phiếu trụ cột."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "hồi phục ra sao?"
+    ],
+    "stats": [
+      {
+        "value": 1676,
+        "decimals": 0,
+        "unit": "điểm",
+        "label": "VN-Index chốt phiên",
+        "badge": "+1,42%",
+        "tone": "up",
+        "beat": 1
+      },
+      {
+        "value": 179,
+        "decimals": 0,
+        "unit": "mã",
+        "label": "Độ rộng nghiêng bên mua",
+        "badge": "4 mã trần",
+        "tone": "gold",
+        "beat": 2
+      }
+    ],
+    "note": "Áp lực điều chỉnh đầu phiên nhanh chóng bị triệt tiêu bởi lực cầu giá thấp."
+  },
+  "s3": {
+    "title_lines": [
+      "Sự phân hóa",
+      "thể hiện thế nào?"
+    ],
+    "mode": "vs",
+    "lead": "Trụ kéo điểm — Khối ngoại xả hàng",
+    "vs": [
+      {
+        "label": "Cổ phiếu ngân hàng",
+        "display": "Bùng nổ",
+        "tone": "up",
+        "note": "SSB trần, TCB tăng hơn sáu phần trăm",
+        "beat": 1
+      },
+      {
+        "label": "Khối ngoại toàn sàn",
+        "display": "-200 tỷ",
+        "tone": "down",
+        "note": "Bán ròng mạnh VPB, FPT, HDB",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 23.4,
+      "suffix": "điểm",
+      "text": "Mức tăng ngoạn mục lấy lại mốc 1.670 điểm",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển",
+      "giữa các mảng?"
+    ],
+    "cards": [
+      {
+        "big": "+6,9%",
+        "title": "Nhóm ngân hàng",
+        "text": "SSB kịch trần, TCB nhảy vọt hơn sáu phần trăm, STB tăng bốn phẩy hai phần trăm."
+      },
+      {
+        "big": "+3,0%",
+        "title": "Hệ sinh thái Vin",
+        "text": "VIC tăng hơn ba phần trăm cùng VHM và VRE tạo lực đẩy tâm lý cực tốt."
+      },
+      {
+        "big": "-200 tỷ",
+        "title": "Giao dịch ngoại",
+        "text": "Tập trung bán ròng VPB và FPT dù gom mạnh TCB cùng MBB hơn trăm tỷ."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Động lực chính",
+      "đến từ đâu?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "DẪN DẮT",
+        "title": "Cổ phiếu vua",
+        "text": "Dòng tiền lớn kích hoạt lực mua quyết liệt tại các mã nhà băng đầu ngành."
+      },
+      {
+        "color": "yellow",
+        "tag": "PHÂN HÓA",
+        "title": "Bất động sản & dầu khí",
+        "text": "NVL, DIG hồi nhẹ nhưng NLG, TCH và nhóm dầu khí vẫn chịu sắc đỏ."
+      },
+      {
+        "color": "red",
+        "tag": "RỦI RO",
+        "title": "Áp lực rút vốn ngoại",
+        "text": "Đà bán ròng dai dẳng của khối ngoại vẫn là lực cản vô hình phía trên."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Tín hiệu đèn",
+      "báo hiệu điều gì?"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "Lực cầu bắt đáy giúp <b>hấp thụ lực bán</b> rất nhanh quanh vùng hỗ trợ.",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Thị trường vẫn còn phân hóa sâu sắc nên <b>tránh mua đuổi</b> giá cao.",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Khối ngoại vẫn xả ròng tạo ra <b>lực cản kỹ thuật</b> ở vùng cản trên.",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư F0",
+      "nên hành động sao?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Giữ kỷ luật",
+        "text": "Hãy tập trung <b>quản trị rủi ro</b> thay vì vội vàng fomo theo bảng điện.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Chọn lọc kỹ",
+        "text": "Ưu tiên doanh nghiệp có <b>kết quả kinh doanh tốt</b> và dòng tiền khỏe.",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Kiểm soát vốn",
+        "text": "Luôn duy trì <b>tỷ trọng an toàn</b> để chủ động ứng phó mọi kịch bản.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Một phiên hồi phục ấn tượng nhưng bản lĩnh quản trị vốn mới là chìa khóa dài hạn.",
+    "cta": "Theo dõi KenvinZone để cùng giải mã những nhịp đập thị trường tiếp theo"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
