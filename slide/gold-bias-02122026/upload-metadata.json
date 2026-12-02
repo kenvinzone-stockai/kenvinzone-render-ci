@@ -1,0 +1,27 @@
+{
+  "youtube": {
+    "title": "Dự Báo Giá Vàng 02/12/2026: Bias Giảm Mạnh, Gamma Kìm Nén",
+    "description": "📊 PHÂN TÍCH ĐỊNH LƯỢNG VÀNG — NGÀY 02/12/2026\n\n🎯 ĐIỂM BIAS TỔNG THỂ\n• Điểm Bias: -21.50 / 100 (Chế độ: GIẢM MẠNH)\n• Thay đổi: -0.90 điểm so với phiên trước\n• Xu hướng: Nối dài đà giảm 3 phiên liên tiếp (-17.20 ➔ -20.60 ➔ -21.50)\n\n⚖️ BẢN ĐỒ 6 LỰC KÉO\n• Áp lực USD: -14.72 điểm (áp lực tiêu cực lớn nhất)\n• Dòng tiền & Xu hướng: -4.53 điểm\n• Lãi suất thực: -2.61 điểm\n• Yếu tố riêng Vàng: -1.47 điểm\n• Thanh khoản M2: +2.44 điểm (nâng đỡ)\n• Khẩu vị rủi ro: +2.56 điểm (tín dụng ổn định)\n\n🛡️ CẤU TRÚC GAMMA & BIÊN ĐỘ GIAO DỊCH\n• Net GEX: +3.1 triệu USD (Gamma Dương ➔ Biến động co cụm/kìm nén)\n• Spot GLD: 330.62 (tương đương XAUUSD ≈ 3646.0, nằm trên Flip)\n• Gamma Flip: GLD 329.75 (≈ 3636.0 XAUUSD)\n• Call Wall: GLD 355.0 (≈ 3915.0 XAUUSD)\n• Put Wall: GLD 294.0 (≈ 3242.0 XAUUSD)\n\n🔮 3 KỊCH BẢN PHIÊN TỚI\n1. Giằng co kìm nén (55%): Dao động tích lũy trên Flip 329.75 dưới sự kìm hãm của Gamma dương.\n2. Phá vỡ giảm (30%): Đánh mất Gamma Flip 329.75 (≈ 3636.0), áp lực bán gia tăng nhanh chóng.\n3. Bứt phá hồi phục (15%): Lực đỡ M2 đẩy giá phục hồi hướng về Call Wall 355.0 (≈ 3915.0).\n\n📌 KẾ HOẠCH HÀNH ĐỘNG\n• Ưu tiên quan sát phòng thủ, kiên nhẫn chờ đợi tín hiệu xác nhận tại vùng mốc then chốt Gamma Flip 329.75.\n\n⚠️ TUYÊN BỐ MIỄN TRỪ TRÁCH NHIỆM: Bản tin phân tích định lượng dựa trên mô hình dữ liệu thị trường và quyền chọn, hoàn toàn KHÔNG phải lời khuyên đầu tư tài chính. Giao dịch luôn đi kèm rủi ro.\n\n#vang #gold #xauusd #giavang #phantichdinhluong #kenvinzone #aurora #nhandinhthitruong #trading",
+    "tags": [
+      "vàng",
+      "gold",
+      "xauusd",
+      "giá vàng hôm nay",
+      "nhận định giá vàng",
+      "phân tích định lượng",
+      "kenvinzone",
+      "aurora",
+      "đầu tư vàng",
+      "gamma",
+      "gld",
+      "chiến lược giao dịch"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "gold-daily-bias",
+    "date": "02/12/2026"
+  }
+}

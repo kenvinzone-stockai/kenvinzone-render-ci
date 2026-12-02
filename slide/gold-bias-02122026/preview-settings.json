@@ -1,0 +1,40 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Điểm Bias Vàng hôm nay giảm sâu xuống âm hai mươi mốt phẩy năm điểm, duy trì trạng thái GIẢM MẠNH phiên thứ ba liên tiếp.",
+    "Đà giảm bị chi phối bởi áp lực USD âm mười bốn phẩy bảy mươi hai điểm và dòng tiền rút ròng âm bốn phẩy năm mươi ba điểm.",
+    "Lực đỡ đối trọng là khẩu vị rủi ro và thanh khoản M2 đều dương hơn hai điểm, giúp thị trường tín dụng duy trì ổn định.",
+    "Net GEX dương ba phẩy một triệu USD giữ giá GLD 330.62 trên Gamma Flip 329.75, tạm thời kìm nén biến động giữa Put Wall 294 và Call Wall 355.",
+    "Phiên tới có năm mươi lăm phần trăm khả năng giằng co trong biên, ba mươi phần trăm phá vỡ giảm, và mười lăm phần trăm hồi phục.",
+    "Chiến lược ưu tiên quan sát trong biên độ, chỉ hành động khi giá phản ứng quanh Flip 329.75, hãy follow KenvinZone và AURORA để cập nhật realtime."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Điểm Bias Vàng hôm nay giảm sâu xuống âm hai mươi mốt phẩy năm điểm, duy trì trạng thái GIẢM MẠNH phiên thứ ba liên tiếp.",
+      "Đà giảm bị chi phối bởi áp lực USD âm mười bốn phẩy bảy mươi hai điểm và dòng tiền rút ròng âm bốn phẩy năm mươi ba điểm.",
+      "Lực đỡ đối trọng là khẩu vị rủi ro và thanh khoản M2 đều dương hơn hai điểm, giúp thị trường tín dụng duy trì ổn định.",
+      "Net GEX dương ba phẩy một triệu USD giữ giá GLD 330.62 trên Gamma Flip 329.75, tạm thời kìm nén biến động giữa Put Wall 294 và Call Wall 355.",
+      "Phiên tới có năm mươi lăm phần trăm khả năng giằng co trong biên, ba mươi phần trăm phá vỡ giảm, và mười lăm phần trăm hồi phục.",
+      "Chiến lược ưu tiên quan sát trong biên độ, chỉ hành động khi giá phản ứng quanh Flip 329.75, hãy follow KenvinZone và AURORA để cập nhật realtime."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
