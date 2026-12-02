@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq: Đồng pha chịu áp lực từ USD | Bản tin ngày KenvinZone",
+    "description": "📊 Bản tin Phân tích định lượng Chứng khoán Mỹ hàng ngày từ KenvinZone Analytics.\n\n📌 Tổng quan phiên giao dịch:\n- S&P 500: Bias ngày -7.5 (Giảm), chịu áp lực từ đồng USD và khẩu vị rủi ro. SPY duy trì Net GEX dương +1269M, nằm trên Gamma Flip 727.28.\n- Nasdaq 100: Bias ngày -6.8 (Trung lập), đồng pha suy yếu ở khung tuần và ngày. QQQ có Net GEX +237M, dao động trên Gamma Flip 659.52.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Nội dung chỉ nhằm mục đích cung cấp thông tin và phân tích định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "đầu tư chứng khoán",
+      "gamma",
+      "kenvinzone",
+      "aurora",
+      "spy",
+      "qqq",
+      "phân tích định lượng",
+      "options trading",
+      "tài chính mỹ",
+      "tin tức thị trường"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "02/12/2026"
+  }
+}

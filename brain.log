@@ -1,4 +1,4 @@
-  model khả dụng: ['gemini-2.5-flash', 'gemini-2.5-pro', 'gemma-4-26b-a4b-it', 'gemma-4-31b-it', 'gemini-flash-latest', 'gemini-flash-lite-latest'] -> chọn gemini-flash-latest
-=== [1/2] Gemini dựng deck VNINDEX 01/12/2026 (Thứ Ba) | model=gemini-flash-latest ===
-=== [2/2] Đã dựng vnindex-01122026-ngay ===
-PROJECT=vnindex-01122026-ngay
+  model khả dụng: ['gemma-4-26b-a4b-it', 'gemma-4-31b-it', 'gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest', 'gemini-2.5-pro'] -> chọn gemini-flash-latest
+=== [1/2] Gemini viết kịch bản CK Mỹ [daily] 02/12/2026 | SPX -7.5 GIẢM · NAS -6.8 TRUNG LẬP | model=gemini-flash-latest ===
+=== [2/2] Đã dựng equity-us-02122026 ===
+PROJECT=equity-us-02122026
