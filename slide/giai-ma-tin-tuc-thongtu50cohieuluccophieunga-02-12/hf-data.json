@@ -1,0 +1,209 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "02/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Văn Mạnh",
+    "headline": "Thông tư 50 có hiệu lực, cổ phiếu ngân hàng đồng loạt khởi sắc",
+    "date": "01/12/2026",
+    "url": "https://moneyf.vn/thong-tu-50-co-hieu-luc-co-phieu-ngan-hang-dong-lo-w9xpyvzg"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "liquidity_pump",
+    "stamp": "THÊM 183.000 TỶ VỐN",
+    "stamp_tone": "green",
+    "title_key": "183.000 TỶ",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "Thông tư 50 có hiệu lực",
+      "Bơm 183.000 tỷ dư địa tín dụng"
+    ],
+    "sub": "Trần LDR nâng lên 95%, cổ phiếu vua liệu có sóng lớn?",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "LDR nâng trần 95%",
+        "tone": "up"
+      },
+      {
+        "icon": "↳",
+        "text": "+183.000 tỷ tín dụng",
+        "tone": "gold"
+      },
+      {
+        "icon": "◆",
+        "text": "Phân hóa 26 nhà băng",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Thông tư 50 chính thức có hiệu lực, mở đường giải phóng <mark>183.000 tỷ đồng</mark> dư địa cho vay cho hệ thống ngân hàng niêm yết."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "hưng phấn ra sao?"
+    ],
+    "stats": [
+      {
+        "value": 183000,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Dư địa cho vay tăng thêm tại 26 ngân hàng",
+        "badge": "+1,2% quy mô",
+        "tone": "up",
+        "beat": 1
+      },
+      {
+        "value": 95,
+        "decimals": 0,
+        "unit": "%",
+        "label": "Trần tỷ lệ LDR mới thay vì 85%",
+        "badge": "Chuẩn mới",
+        "tone": "gold",
+        "beat": 2
+      }
+    ],
+    "note": "VN-Index bật tăng hơn 10 điểm ngay phiên đầu tháng nhờ lực kéo nhóm ngân hàng."
+  },
+  "s3": {
+    "title_lines": [
+      "Sự phân hóa",
+      "thể hiện ra sao?"
+    ],
+    "mode": "bars",
+    "lead": "Khả năng hưởng lợi không cào bằng",
+    "bars": [
+      {
+        "label": "Top mở rộng (BIDV, VCB, MBB...)",
+        "display": "+15 nhà băng",
+        "value": 15,
+        "beat": 1
+      },
+      {
+        "label": "Bị thu hẹp dư địa",
+        "display": "11 nhà băng",
+        "value": -11,
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 58,
+      "suffix": "%",
+      "text": "tỷ lệ ngân hàng đủ lực nới hạn mức",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển",
+      "giữa các mảng?"
+    ],
+    "cards": [
+      {
+        "big": "Nâng trần 95%",
+        "title": "Tỷ lệ LDR",
+        "text": "Gỡ nút thắt huy động vốn cho các ngân hàng thương mại tư nhân lớn."
+      },
+      {
+        "big": "Basel III",
+        "title": "Chuẩn thanh khoản",
+        "text": "Khuyến khích áp dụng sớm hai chỉ tiêu LCR và NSFR từ tháng 12 năm 2026."
+      },
+      {
+        "big": "Giảm về 20%",
+        "title": "Tiền gửi Kho bạc",
+        "text": "Kho bạc Nhà nước bị hạ tỷ lệ tính vào nguồn vốn, ép ngân hàng quốc doanh."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Ai thắng",
+      "ai thua?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "THẮNG THẾ",
+        "title": "Ngân hàng tư nhân dồi dào vốn",
+        "text": "Techcombank, MB, VPBank rộng cửa mở rộng tín dụng sinh lời cao."
+      },
+      {
+        "color": "yellow",
+        "tag": "LƯU Ý",
+        "title": "Nhóm quốc doanh lớn",
+        "text": "Vietcombank, BIDV chịu áp lực giảm trừ nguồn vốn Kho bạc Nhà nước."
+      },
+      {
+        "color": "red",
+        "tag": "KHÓ KHĂN",
+        "title": "Ngân hàng quy mô nhỏ",
+        "text": "Mười một ngân hàng yếu thanh khoản có nguy cơ bị siết chặt dư nợ."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Vì sao",
+      "phân hóa lớn vậy?"
+    ],
+    "chain": [
+      {
+        "title": "Công thức mới",
+        "text": "Quy định siết chặt buộc các nhà băng phải <b>tái cấu trúc nguồn vốn</b>.",
+        "beat": 1
+      },
+      {
+        "title": "Động lực áp dụng",
+        "text": "Ngân hàng quốc doanh ít mặn mà vì <b>hụt tiền gửi Kho bạc</b>.",
+        "beat": 2
+      },
+      {
+        "title": "Hiệu ứng thị trường",
+        "text": "Dòng tiền chỉ chọn mã có <b>bộ đệm an toàn vốn</b> dày dặn.",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư",
+      "nên làm gì?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Chọn đúng đầu ngành",
+        "text": "Tập trung cổ phiếu có room tín dụng rộng để <b>đón sóng phân hóa</b>.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Theo dõi thanh khoản",
+        "text": "Quan sát kỹ phản ứng dòng tiền lớn thay vì <b>mua đuổi hưng phấn</b>.",
+        "beat": 2
+      },
+      {
+        "icon": "warn",
+        "title": "Tránh bẫy tin tức",
+        "text": "Cẩn trọng cổ phiếu nhỏ thiếu thanh khoản cần <b>quản trị rủi ro</b>.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Chính sách mới mở dư địa nhưng chỉ kẻ mạnh vốn mới thực sự hưởng lợi.",
+    "cta": "Theo dõi KenvinZone để cùng đón bắt nhịp đập thị trường!"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
