@@ -13,17 +13,17 @@
   "hook": {
     "eyebrow": "Chuyện Chứng Khoán",
     "theme_variant": "shock_alert",
-    "stamp": "32 QUỸ MỞ ĐỀU LỖ",
+    "stamp": "32 QUỸ MỞ ĐỀU ÂM",
     "stamp_tone": "red",
     "title_key": "HƠN 20%",
     "visual": {
       "items": []
     },
     "title_lines": [
-      "32 QUỸ MỞ BÁO LỖ",
+      "32 QUỸ MỞ LỖ NẶNG",
       "CÓ QUỸ GIẢM HƠN 20%"
     ],
-    "sub": "Toàn bộ quỹ mở chủ động đều âm sau 11 tháng",
+    "sub": "Sau 11 tháng đầy sóng gió, không một quỹ mở nào giữ được sắc xanh.",
     "chips": [
       {
         "icon": "↘",
@@ -32,19 +32,19 @@
       },
       {
         "icon": "↳",
-        "text": "Quỹ kém nhất -20,1%",
+        "text": "Kém nhất -20,1%",
         "tone": "down"
       },
       {
         "icon": "◆",
-        "text": "P/E 2027 ~7,1x",
+        "text": "32/32 quỹ âm",
         "tone": "gold"
       }
     ]
   },
   "s1": {
     "title": "Tin hôm nay ta giải mã",
-    "summary_html": "Sau 3 tháng giảm liên tiếp, <mark>toàn bộ 32 quỹ mở</mark> đều ghi nhận hiệu suất âm sau 11 tháng đầu năm 2026, với mức giảm sâu nhất lên tới 20,1%."
+    "summary_html": "Thị trường trải qua 3 tháng lao dốc liên tiếp khiến <mark>toàn bộ 32 quỹ mở</mark> trong khảo sát đều ghi nhận hiệu suất âm sau 11 tháng năm 2026."
   },
   "s2": {
     "title_lines": [
@@ -53,25 +53,34 @@
     ],
     "stats": [
       {
-        "value": -7.4,
-        "decimals": 1,
-        "unit": "%",
-        "label": "VN-Index từ đầu năm",
-        "badge": "3 tháng giảm liên tiếp",
-        "tone": "down",
-        "beat": 1
-      },
-      {
         "value": 32,
         "decimals": 0,
         "unit": "quỹ",
-        "label": "Quỹ mở ghi nhận âm",
+        "label": "Ghi nhận hiệu suất âm",
         "badge": "100% khảo sát",
-        "tone": "down",
+        "tone": "red",
+        "beat": 1
+      },
+      {
+        "value": -7.4,
+        "decimals": 1,
+        "unit": "%",
+        "label": "VN-Index 11 tháng",
+        "badge": "Mất gần 180 điểm",
+        "tone": "gold",
+        "beat": 2
+      },
+      {
+        "value": 11500,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Khối ngoại bán ròng",
+        "badge": "Riêng tháng 11",
+        "tone": "red",
         "beat": 2
       }
     ],
-    "note": "Rổ VN30 cũng ghi nhận mức sụt giảm mạnh 13,3% trong 11 tháng."
+    "note": "Áp lực rút vốn của khối ngoại cùng thanh khoản cạn kiệt kéo tụt thành quả của toàn thị trường."
   },
   "s3": {
     "title_lines": [
@@ -79,18 +88,18 @@
       "thể hiện ra sao?"
     ],
     "mode": "bars",
-    "lead": "Chênh lệch hiệu suất tới 19,1 điểm %",
+    "lead": "Khoảng cách giữa hai đầu bảng lên tới 19,1 điểm %",
     "bars": [
       {
         "label": "TBLF (SGI)",
         "display": "-1,0%",
-        "value": -1,
+        "value": -1.0,
         "beat": 1
       },
       {
         "label": "VNDAF",
         "display": "-6,0%",
-        "value": -6,
+        "value": -6.0,
         "beat": 1
       },
       {
@@ -113,80 +122,80 @@
       }
     ],
     "callout": {
-      "value": 5,
-      "suffix": "quỹ",
-      "text": "Số quỹ hiếm hoi có kết quả tốt hơn VN-Index",
+      "value": 19.1,
+      "suffix": "%",
+      "text": "Khoảng cách hiệu suất giữa quỹ dẫn đầu và quỹ cuối bảng",
       "beat": 1
     }
   },
   "s4": {
     "title_lines": [
-      "Góc nhìn từ",
-      "các nhà quản lý?"
+      "Dịch chuyển",
+      "giữa các mảng?"
     ],
     "cards": [
       {
-        "big": "SGI Capital",
-        "title": "Cơ hội chọn lọc",
-        "text": "Cổ phiếu tốt và xấu cùng giảm tạo cơ hội tích lũy tài sản giá rẻ."
+        "big": "-1,0%",
+        "title": "SGI Capital TBLF",
+        "text": "Quỹ dẫn đầu danh sách nhờ giữ tỷ trọng tiền mặt và kiểm soát tốt rủi ro."
       },
       {
-        "big": "7,1 lần",
-        "title": "P/E dự phóng 2027",
-        "text": "Pyn Elite đánh giá định giá danh mục đang rất hấp dẫn theo lịch sử."
+        "big": "-11% đến -17%",
+        "title": "Nhóm quỹ ngoại",
+        "text": "JPMorgan, Vietnam Holding và Pyn Elite đều chìm sâu trong vùng âm hai chữ số."
       },
       {
-        "big": "10 năm",
-        "title": "Tầm nhìn dài hạn",
-        "text": "Khuyến nghị ưu tiên top 10 doanh nghiệp có dòng tiền và sức mạnh cốt lõi."
+        "big": "-20,1%",
+        "title": "KDEF chốt đáy",
+        "text": "Quỹ ghi nhận mức giảm sâu nhất thị trường sau giai đoạn lao dốc kéo dài."
       }
     ]
   },
   "s5": {
     "title_lines": [
-      "Tín hiệu nào",
-      "cần quan sát?"
+      "Ai thắng",
+      "ai thua?"
     ],
     "lights": [
       {
         "color": "green",
-        "tag": "THẮNG THẾ",
-        "title": "Định giá lịch sử",
-        "text": "Cổ phiếu đầu ngành chiết khấu mở ra cơ hội tích sản dài hạn."
+        "tag": "ĐỠ ÁP LỰC",
+        "title": "Top 5 quỹ vượt trội",
+        "text": "TBLF, BMFF, MBVF, VNDAF và LHCDF là nhóm hiếm hoi giảm ít hơn chỉ số VN-Index."
       },
       {
         "color": "yellow",
-        "tag": "LƯU Ý",
-        "title": "Chi phí vốn cao",
-        "text": "Thanh khoản thấp và khối ngoại bán ròng vẫn tạo sức ép."
+        "tag": "CHỊU NHIỆT",
+        "title": "Các quỹ lớn trong nước",
+        "text": "VinaCapital, SSIAM và Dragon Capital ghi nhận mức âm diện rộng từ 8% đến hơn 19%."
       },
       {
         "color": "red",
-        "tag": "KHÓ KHĂN",
-        "title": "Đòn bẩy ngắn hạn",
-        "text": "Rủi ro lớn khi cố bắt đáy các mã đầu cơ kém chất lượng."
+        "tag": "SỨC ÉP NẶNG",
+        "title": "Toàn bộ quỹ ngoại",
+        "text": "Khối ngoại hụt hơi do nắm giữ tỷ trọng lớn cổ phiếu chịu đợt điều chỉnh định giá sâu."
       }
     ]
   },
   "s6": {
     "title_lines": [
-      "Vì sao",
-      "quỹ chịu áp lực?"
+      "Góc nhìn quỹ",
+      "lý giải ra sao?"
     ],
     "chain": [
       {
-        "title": "Dòng vốn rút",
-        "text": "Khối ngoại duy trì <b>áp lực bán ròng</b> lớn.",
+        "title": "Cơ hội chọn lọc",
+        "text": "Cổ phiếu tốt xấu cùng giảm giúp <b>chọn lọc tài sản</b>.",
         "beat": 1
       },
       {
-        "title": "Vĩ mô thận trọng",
-        "text": "Môi trường thanh khoản yếu và <b>chi phí vốn cao</b>.",
+        "title": "Kỳ vọng vĩ mô",
+        "text": "Kỳ vọng thế giới <b>hạ nhiệt lạm phát</b> để mở rộng vốn.",
         "beat": 2
       },
       {
-        "title": "Thử thách chọn lọc",
-        "text": "Nhà đầu tư cẩn trọng khi <b>lựa chọn doanh nghiệp</b>.",
+        "title": "Định giá rẻ",
+        "text": "Định giá P/E về 7,1 lần mở ra <b>kịch bản tích cực</b>.",
         "beat": 2
       }
     ]
@@ -199,28 +208,28 @@
     "items": [
       {
         "icon": "check",
-        "title": "Tích lũy từng phần",
-        "text": "Kiên nhẫn <b>tích lũy cổ phiếu</b> tốt theo từng phần.",
+        "title": "Ưu tiên chất lượng",
+        "text": "Tập trung vào <b>doanh nghiệp dòng tiền mạnh</b> và quản trị tốt.",
         "beat": 1
       },
       {
         "icon": "check",
-        "title": "Nền tảng vững vàng",
-        "text": "Ưu tiên doanh nghiệp có lợi thế và <b>dòng tiền mạnh</b>.",
+        "title": "Bảo vệ vốn",
+        "text": "Duy trì danh mục ở <b>tỷ trọng an toàn</b>, hạn chế vay nợ.",
         "beat": 2
       },
       {
         "icon": "warn",
-        "title": "Kiểm soát tỷ trọng",
-        "text": "Chủ động <b>quản trị rủi ro</b> và giữ tỷ trọng an toàn.",
+        "title": "Tránh vội vã",
+        "text": "Kiên nhẫn <b>chờ đợi cơ hội</b> khi thanh khoản toàn thị trường cạn.",
         "beat": 2
       }
     ]
   },
   "outro": {
     "tag": "Giải Mã Chứng Khoán",
-    "closing": "Thị trường phân hóa sâu là thời điểm vàng để đãi cát tìm vàng.",
-    "cta": "Theo dõi KenvinZone để đón nhận góc nhìn đầu tư thực chiến"
+    "closing": "Khi cả chuyên gia quản lý quỹ cũng chịu lỗ, kỷ luật quản trị vốn chính là tấm lá chắn lớn nhất.",
+    "cta": "Theo dõi để giải mã tin tiếp theo"
   },
   "audio_offset": 1.0,
   "outro_hold": 3.6
