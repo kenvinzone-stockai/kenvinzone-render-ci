@@ -1,0 +1,40 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Điểm Bias Vàng hôm nay ở mức âm hai mươi lăm phẩy ba điểm, duy trì chế độ GIẢM MẠNH sau ba phiên liên tiếp đi xuống.",
+    "Áp lực kéo giá chính đến từ USD âm mười bảy phẩy bảy mươi tám điểm, cùng dòng tiền âm ba phẩy năm mươi lăm điểm.",
+    "Lực đỡ đối trọng là M2 dương hai phẩy bốn mươi tư và khẩu vị rủi ro dương một phẩy năm mươi mốt điểm, tín dụng chưa căng thẳng.",
+    "Net GEX dương hai mươi ba phẩy hai triệu USD kìm nén dao động, khi giá GLD 335.41 nằm trên Call Wall 330.0 và Gamma Flip 323.92.",
+    "Kịch bản phiên tới gồm năm mươi lăm phần trăm tích lũy quanh Call Wall, ba mươi phần trăm chỉnh về Flip, và mười lăm phần trăm tăng tiếp.",
+    "Nhà đầu tư nên giữ trung tính, canh chốt lời ngắn hạn và theo dõi sát hệ thống AURORA cùng KenvinZone."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Điểm Bias Vàng hôm nay ở mức âm hai mươi lăm phẩy ba điểm, duy trì chế độ GIẢM MẠNH sau ba phiên liên tiếp đi xuống.",
+      "Áp lực kéo giá chính đến từ USD âm mười bảy phẩy bảy mươi tám điểm, cùng dòng tiền âm ba phẩy năm mươi lăm điểm.",
+      "Lực đỡ đối trọng là M2 dương hai phẩy bốn mươi tư và khẩu vị rủi ro dương một phẩy năm mươi mốt điểm, tín dụng chưa căng thẳng.",
+      "Net GEX dương hai mươi ba phẩy hai triệu USD kìm nén dao động, khi giá GLD 335.41 nằm trên Call Wall 330.0 và Gamma Flip 323.92.",
+      "Kịch bản phiên tới gồm năm mươi lăm phần trăm tích lũy quanh Call Wall, ba mươi phần trăm chỉnh về Flip, và mười lăm phần trăm tăng tiếp.",
+      "Nhà đầu tư nên giữ trung tính, canh chốt lời ngắn hạn và theo dõi sát hệ thống AURORA cùng KenvinZone."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
