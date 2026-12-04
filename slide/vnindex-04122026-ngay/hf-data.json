@@ -1,0 +1,256 @@
+{
+  "template": "vnindex-daily-hf",
+  "date": "04/12/2026",
+  "weekday": "Thứ Sáu",
+  "handle": "@Kechuyen.Chungkhoan",
+  "score": 39,
+  "score_am": 43,
+  "status": "TRÁNH VÀO MỚI",
+  "status_pct": "62%",
+  "cover": {
+    "eyebrow": "Chứng khoán hôm nay",
+    "title_lines": [
+      "Hồi lên 1659",
+      "thanh khoản cạn kiệt"
+    ],
+    "sub_html": "Bật tăng gần <b>9</b> điểm nhưng vol ratio chỉ đạt <b>0,01</b>",
+    "chips": [
+      {
+        "icon": "📈",
+        "label": "VNI",
+        "value": "1659,54"
+      },
+      {
+        "icon": "◎",
+        "label": "Score",
+        "value": "39"
+      },
+      {
+        "icon": "⚡",
+        "label": "EMA20",
+        "value": "−28,3",
+        "hot": true
+      }
+    ],
+    "cta": "Hồi phục kỹ thuật hay bẫy tăng giá?",
+    "stamp": "DƯỚI TOÀN BỘ EMA D1"
+  },
+  "compare": [
+    {
+      "label": "Score",
+      "am": "43",
+      "pm": "39",
+      "delta": "−4",
+      "tone": "down"
+    },
+    {
+      "label": "Giá VNI",
+      "am": "1650,81",
+      "pm": "1659,54",
+      "delta": "+8,73",
+      "tone": "up"
+    },
+    {
+      "label": "Vol ratio",
+      "am": "1,16",
+      "pm": "0,01",
+      "delta": "suy yếu mạnh",
+      "tone": "down"
+    }
+  ],
+  "range_pill": "BIÊN 1644,00 – 1687,84 · thủng 1644 → về 1610–1626",
+  "journey": {
+    "axis": [
+      1630,
+      1700
+    ],
+    "path": [
+      {
+        "label": "Tham chiếu",
+        "price": 1649.74
+      },
+      {
+        "label": "11:01",
+        "price": 1650.81
+      },
+      {
+        "label": "15:01",
+        "price": 1659.54
+      }
+    ],
+    "resistance": {
+      "price": 1687.84,
+      "label": "Cản · EMA20 D1 1687,84"
+    },
+    "zone": {
+      "lo": 1644.0,
+      "hi": 1654.55,
+      "label": "Hỗ trợ 1644 · đáy phiên chiều 1654,55"
+    },
+    "am_card": {
+      "time": "11:01 · SÁNG",
+      "meta": "Score 43 · Vol ×1,16",
+      "text": "Giá <b>1650,81</b> giằng co, D1 Full Bearish dưới toàn bộ EMA"
+    },
+    "warn_card": "Báo cáo sáng: thủng <b>1648,62</b> kèm volume lớn sẽ kích hoạt bán tháo",
+    "pm_card": {
+      "time": "15:01 · CHIỀU",
+      "meta": "Score 39 · Vol ×0,01",
+      "text": "Chốt <b>1659,54</b> — bật từ 1654,55 nhưng thanh khoản cạn kiệt bất thường"
+    },
+    "twist": "Giá bật tăng gần 9 điểm nhưng điểm số giảm vì dòng tiền mất hút với vol ratio chỉ 0,01"
+  },
+  "subscores": [
+    {
+      "label": "Kỹ thuật",
+      "am": 10,
+      "pm": 12,
+      "max": 30
+    },
+    {
+      "label": "Timing",
+      "am": 8,
+      "pm": 8,
+      "max": 20
+    },
+    {
+      "label": "Dòng tiền",
+      "am": 11,
+      "pm": 5,
+      "max": 20
+    },
+    {
+      "label": "Sector",
+      "am": 6,
+      "pm": 6,
+      "max": 15
+    },
+    {
+      "label": "Rủi ro",
+      "am": 8,
+      "pm": 8,
+      "max": 15
+    }
+  ],
+  "subscore_note": "Kỹ thuật +2, Dòng tiền −6 → tổng giảm 4 điểm",
+  "timeframes": [
+    {
+      "tf": "W1",
+      "name": "Tuần",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "EMA Full Bullish · RSI và MACD vào Bearish Zone"
+    },
+    {
+      "tf": "3D",
+      "name": "3 ngày",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "Trend Bullish · EMA Mixed · MACD Bearish"
+    },
+    {
+      "tf": "D1",
+      "name": "Ngày",
+      "trend": "bearish",
+      "badge": "Bearish",
+      "detail": "RSI <b>37,46 → 40,12</b> · MACD hist −3,38 → −2,83"
+    },
+    {
+      "tf": "M15",
+      "name": "15 phút",
+      "trend": "neutral",
+      "badge": "Pin Bar",
+      "detail": "Bullish Pin Bar vùng hỗ trợ · Low Volume thiếu xác nhận"
+    }
+  ],
+  "timeframe_note": "Khung ngày nằm dưới cả ba đường EMA, nhịp hồi chiều thiếu thanh khoản bảo trợ",
+  "levels": {
+    "axis": [
+      1620,
+      1750
+    ],
+    "price": 1659.54,
+    "price_label": "Giá chốt 1.659,54",
+    "items": [
+      {
+        "price": 1743.57,
+        "label": "EMA200 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1718.97,
+        "label": "EMA50 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1687.84,
+        "label": "EMA20 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1669.0,
+        "label": "Kháng cự phiên trước",
+        "kind": "res"
+      },
+      {
+        "price": 1654.55,
+        "label": "Đáy phiên chiều",
+        "kind": "sup"
+      },
+      {
+        "price": 1644.0,
+        "label": "Swing low then chốt",
+        "kind": "sup",
+        "key": true
+      }
+    ],
+    "up": "Đóng D1 vượt 1687,84 kèm thanh khoản bùng nổ",
+    "down": "Mất swing low 1644,00 → trôi về 1610–1626"
+  },
+  "scenarios": [
+    {
+      "pct": 55,
+      "tone": "down",
+      "name": "Hồi thất bại, thủng hỗ trợ (suy luận)",
+      "desc": "Mất mốc <b>1644</b> → lùi sâu về <b>1610–1626</b>"
+    },
+    {
+      "pct": 35,
+      "tone": "flat",
+      "name": "Đi ngang tích lũy (suy luận)",
+      "desc": "Dao động trong biên <b>1644–1662</b> chờ dòng tiền"
+    },
+    {
+      "pct": 10,
+      "tone": "up",
+      "name": "Bứt phá lấy lại EMA20 (suy luận)",
+      "desc": "Vượt cản <b>1669</b> hướng tới EMA20 D1 <b>1687,84</b>"
+    }
+  ],
+  "actions": [
+    {
+      "tone": "urgent",
+      "title": "Tránh mua mới",
+      "desc": "Không mở vị thế khi D1 còn downtrend và vol ratio chỉ <b>0,01</b>"
+    },
+    {
+      "tone": "neutral",
+      "title": "Đang nắm giữ",
+      "desc": "Canh nhịp hồi hạ tỷ trọng, đặt dừng lỗ tuyệt đối dưới mốc <b>1644</b>"
+    },
+    {
+      "tone": "urgent",
+      "title": "Quản trị margin",
+      "keyword": "HẠ HẾT MARGIN",
+      "desc": "Giảm ngay đòn bẩy với cổ phiếu dưới EMA200 để phòng ngừa giải chấp"
+    }
+  ],
+  "outro": {
+    "up": "D1 vượt 1669 và đóng trên EMA20 1687,84 kèm thanh khoản lớn",
+    "down": "Đóng cửa thủng mốc swing low 1644 kèm áp lực bán tăng",
+    "promise": "Hẹn anh em bản tin tổng hợp thứ Hai tuần sau",
+    "follow_handle": "@kenvinzone"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}

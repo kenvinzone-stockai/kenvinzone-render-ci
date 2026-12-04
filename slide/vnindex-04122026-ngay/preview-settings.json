@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-04122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt tuần hồi phục lên 1659,54 điểm, tăng gần chín điểm từ sáng nhưng thanh khoản lại cạn kiệt bất thường.",
+    "Thứ Sáu ngày 04/12, điểm KenvinZone giảm từ 43 xuống 39 điểm, giữ nguyên khuyến nghị tránh vào mới với độ tin cậy 62%.",
+    "Buổi sáng chỉ số giằng co quanh 1650,81, vol ratio đạt 1,16 và chịu áp lực nén Bollinger Band trên khung M15.",
+    "Ranh giới sáng đặt ra là vùng hỗ trợ 1648,62 và mốc swing low 1633,49 nhằm tránh kích hoạt làn sóng bán tháo.",
+    "Buổi chiều chỉ số bật từ đáy 1654,55 lên 1659,54, nhưng vẫn nằm sâu dưới đường EMA20 ngày ở 1687,84.",
+    "Điểm kỹ thuật cộng hai nhưng dòng tiền bị trừ sáu điểm do vol ratio tụt dốc về mức 0,01, khiến tổng điểm giảm bốn.",
+    "Chỉ số RSI ngày nhích lên 40,12, MACD âm 2,83, trong khi khung tuần và ba ngày đều cho thấy đà tăng đang suy yếu.",
+    "Khung M15 xuất hiện nến pin bar rút chân tại hỗ trợ nhưng khối lượng quá thấp, mốc swing low 1644 cần được theo dõi sát.",
+    "Kịch bản phiên tới nghiêng 55% hồi phục thất bại lùi về 1610–1626; 35% đi ngang 1644–1662; 10% vượt cản hướng lên 1687.",
+    "Anh em tuyệt đối chưa mở mua mới, ưu tiên hạ margin bảo toàn vốn và hẹn gặp lại trong bản tin tổng hợp thứ Hai tuần sau."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt tuần hồi phục lên 1659,54 điểm, tăng gần chín điểm từ sáng nhưng thanh khoản lại cạn kiệt bất thường.",
+      "Thứ Sáu ngày 04/12, điểm KenvinZone giảm từ 43 xuống 39 điểm, giữ nguyên khuyến nghị tránh vào mới với độ tin cậy 62%.",
+      "Buổi sáng chỉ số giằng co quanh 1650,81, vol ratio đạt 1,16 và chịu áp lực nén Bollinger Band trên khung M15.",
+      "Ranh giới sáng đặt ra là vùng hỗ trợ 1648,62 và mốc swing low 1633,49 nhằm tránh kích hoạt làn sóng bán tháo.",
+      "Buổi chiều chỉ số bật từ đáy 1654,55 lên 1659,54, nhưng vẫn nằm sâu dưới đường EMA20 ngày ở 1687,84.",
+      "Điểm kỹ thuật cộng hai nhưng dòng tiền bị trừ sáu điểm do vol ratio tụt dốc về mức 0,01, khiến tổng điểm giảm bốn.",
+      "Chỉ số RSI ngày nhích lên 40,12, MACD âm 2,83, trong khi khung tuần và ba ngày đều cho thấy đà tăng đang suy yếu.",
+      "Khung M15 xuất hiện nến pin bar rút chân tại hỗ trợ nhưng khối lượng quá thấp, mốc swing low 1644 cần được theo dõi sát.",
+      "Kịch bản phiên tới nghiêng 55% hồi phục thất bại lùi về 1610–1626; 35% đi ngang 1644–1662; 10% vượt cản hướng lên 1687.",
+      "Anh em tuyệt đối chưa mở mua mới, ưu tiên hạ margin bảo toàn vốn và hẹn gặp lại trong bản tin tổng hợp thứ Hai tuần sau."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
