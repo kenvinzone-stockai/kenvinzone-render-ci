@@ -1,0 +1,131 @@
+{
+  "template": "intermarket-weekly-hf",
+  "date": "04/12/2026",
+  "eyebrow": "⚡ WEEKLY · LIÊN THỊ TRƯỜNG",
+  "title_html": "TỔNG KẾT ĐỊNH LƯỢNG<br/>LIÊN THỊ TRƯỜNG",
+  "date_prefix": "TUẦN · dữ liệu đến",
+  "composite": {
+    "score": -19.0,
+    "regime": "GIẢM"
+  },
+  "assets": [
+    {
+      "key": "spx",
+      "name": "S&P 500",
+      "ticker": "SPX",
+      "accent": "#38bdf8",
+      "score": -13.4,
+      "regime": "GIẢM",
+      "top": {
+        "label": "Đồng USD",
+        "value": -8.87
+      },
+      "support": {
+        "label": "Độ rộng TT",
+        "value": 1.99
+      },
+      "drag": {
+        "label": "Đồng USD",
+        "value": -8.87
+      },
+      "gamma_neg": true,
+      "expected_move": 7.2
+    },
+    {
+      "key": "nas",
+      "name": "Nasdaq 100",
+      "ticker": "NASDAQ",
+      "accent": "#a78bfa",
+      "score": -15.7,
+      "regime": "GIẢM",
+      "top": {
+        "label": "Đồng USD",
+        "value": -9.77
+      },
+      "support": {
+        "label": "Độ rộng TT",
+        "value": 1.88
+      },
+      "drag": {
+        "label": "Đồng USD",
+        "value": -9.77
+      },
+      "gamma_neg": true,
+      "expected_move": 10.4
+    },
+    {
+      "key": "gold",
+      "name": "Vàng",
+      "ticker": "XAUUSD",
+      "accent": "#fbbf24",
+      "score": -28.0,
+      "regime": "GIẢM",
+      "top": {
+        "label": "Đồng USD",
+        "value": -17.78
+      },
+      "support": {
+        "label": "Khẩu vị rủi ro",
+        "value": 1.44
+      },
+      "drag": {
+        "label": "Đồng USD",
+        "value": -17.78
+      },
+      "gamma_neg": false,
+      "expected_move": 5.7
+    }
+  ],
+  "macro": [
+    {
+      "label": "Đồng USD",
+      "value": -12.14,
+      "color": "#ef4444"
+    },
+    {
+      "label": "Lãi suất thực",
+      "value": -4.15,
+      "color": "#f87171"
+    },
+    {
+      "label": "Vị thế",
+      "value": -1.95,
+      "color": "#fb923c"
+    },
+    {
+      "label": "Độ rộng TT",
+      "value": 1.15,
+      "color": "#4ade80"
+    },
+    {
+      "label": "Khẩu vị rủi ro",
+      "value": -0.43,
+      "color": "#ef4444"
+    },
+    {
+      "label": "Dòng tiền",
+      "value": -0.42,
+      "color": "#f87171"
+    }
+  ],
+  "rotation_tag": "Dòng tiền xoay trục sang <b>phòng thủ</b>, thận trọng chờ đợi tín hiệu từ đồng USD.",
+  "scenarios": [
+    {
+      "pct": 50,
+      "color": "#fbbf24",
+      "name": "Giằng co biên hẹp"
+    },
+    {
+      "pct": 30,
+      "color": "#f87171",
+      "name": "Áp lực USD tiếp diễn"
+    },
+    {
+      "pct": 20,
+      "color": "#4ade80",
+      "name": "USD hạ nhiệt phục hồi"
+    }
+  ],
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
