@@ -1,0 +1,209 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "07/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "Đầu tư Chứng khoán",
+    "short": "ĐTCK",
+    "author": "Hoàng Anh",
+    "headline": "Chứng khoán phái sinh sôi động trở lại, giao dịch hợp đồng tương lai VN30 tăng 9,21%",
+    "date": "07/12/2026",
+    "url": "tinnhanhchungkhoan.vn/chung-khoan-phai-sinh-soi-dong-tro-lai-post402785.html"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "liquidity_pump",
+    "stamp": "PHÁI SINH +9,21%",
+    "stamp_tone": "green",
+    "title_key": "+9,21%",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "Phái sinh sôi động",
+      "Giao dịch tăng +9,21%"
+    ],
+    "sub": "Thanh khoản hợp đồng tương lai VN30 bứt phá trong tháng 11",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "VN30: 215.369 HĐ/phiên",
+        "tone": "up"
+      },
+      {
+        "icon": "↳",
+        "text": "GTGD: 39.065 tỷ/phiên",
+        "tone": "gold"
+      },
+      {
+        "icon": "↘",
+        "text": "VN100: -41,51%",
+        "tone": "down"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Thị trường phái sinh tháng mười một ghi nhận thanh khoản <mark>hợp đồng VN30 phục hồi mạnh mẽ</mark>, trái ngược với sự ảm đạm ở nhóm VN100."
+  },
+  "s2": {
+    "title_lines": [
+      "Thanh khoản VN30",
+      "phục hồi ra sao?"
+    ],
+    "stats": [
+      {
+        "value": 215369,
+        "decimals": 0,
+        "unit": "HĐ",
+        "label": "Khối lượng bình quân/phiên",
+        "badge": "+9,21% MoM",
+        "tone": "gold",
+        "beat": 1
+      },
+      {
+        "value": 39065,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Giá trị danh nghĩa/phiên",
+        "badge": "+5,37% MoM",
+        "tone": "gold",
+        "beat": 2
+      }
+    ],
+    "note": "Số liệu thống kê tháng 11/2026 từ Sở Giao dịch Chứng khoán Hà Nội (HNX)"
+  },
+  "s3": {
+    "mode": "bars",
+    "title_lines": [
+      "Sự lệch pha",
+      "giữa các sản phẩm"
+    ],
+    "lead": "VN30 áp đảo tuyệt đối — VN100 sụt giảm sâu",
+    "bars": [
+      {
+        "label": "VN30",
+        "display": "+9,21%",
+        "value": 9.21,
+        "beat": 1
+      },
+      {
+        "label": "VN100",
+        "display": "-41,51%",
+        "value": -41.51,
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 105,
+      "suffix": " HĐ",
+      "text": "VN100 chỉ đạt 105 hợp đồng mỗi phiên",
+      "beat": 2
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Cơ cấu dòng tiền",
+      "ai đang nắm giữ?"
+    ],
+    "cards": [
+      {
+        "big": "1,35%",
+        "title": "Khối tự doanh",
+        "text": "Tỷ trọng co hẹp từ 1,8% tháng trước xuống 1,35%"
+      },
+      {
+        "big": "3,45%",
+        "title": "Khối ngoại",
+        "text": "Nhà đầu tư nước ngoài giảm tỷ trọng tham gia"
+      },
+      {
+        "big": ">95%",
+        "title": "Cá nhân trong nước",
+        "text": "Dòng tiền nhỏ lẻ chi phối hầu hết thanh khoản"
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Bức tranh chung",
+      "ba điểm cốt lõi"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "ĐIỂM SÁNG",
+        "title": "Thanh khoản VN30",
+        "text": "Quy mô giao dịch danh nghĩa đạt hơn ba mươi chín nghìn tỷ đồng mỗi phiên"
+      },
+      {
+        "color": "yellow",
+        "tag": "LƯU Ý",
+        "title": "Cơ cấu tham gia",
+        "text": "Khối ngoại và tự doanh thu hẹp, thị trường phụ thuộc lớn vào cá nhân"
+      },
+      {
+        "color": "red",
+        "tag": "ẢM ĐẠM",
+        "title": "VN100 & Trái phiếu",
+        "text": "VN100 giảm sâu, phái sinh trái phiếu chính phủ không có giao dịch"
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Giải mã tín hiệu",
+      "thị trường lúc này?"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "Thanh khoản tăng phản ánh nhu cầu <b>phòng vệ rủi ro</b> cơ sở",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Thanh khoản danh nghĩa tăng nhưng <b>khối lượng mở</b> tăng chậm",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Sân chơi vắng tổ chức khiến biên độ <b>biến động giật cục</b>",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư F0",
+      "cần hành động gì?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Quan sát kỹ cơ sở",
+        "text": "Theo dõi phái sinh để nhận biết <b>tâm lý ngắn hạn</b>",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Kỷ luật dừng lỗ",
+        "text": "Chủ động kiểm soát vị thế và <b>quản trị rủi ro</b>",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Tránh lạm dụng",
+        "text": "Không biến phái sinh thành nơi <b>đặt cược cảm xúc</b>",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Phái Sinh",
+    "closing": "Phái sinh là tấm gương phản chiếu tâm lý phòng vệ, không phải sòng bạc ngắn hạn.",
+    "cta": "Theo dõi KenvinZone để cập nhật dòng tiền chứng khoán"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
