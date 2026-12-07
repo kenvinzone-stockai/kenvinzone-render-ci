@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-07122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt phiên ngày 07/12 tại 1657,1 điểm, phục hồi nhẹ từ đáy phiên nhưng vẫn nằm dưới toàn bộ các đường trung bình động.",
+    "Thứ Hai ngày 07/12, điểm KenvinZone dừng ở mức 44 điểm với trạng thái Tránh vào mới cùng độ tin cậy 62%.",
+    "Thị trường chịu áp lực bán ngay từ đầu tuần khi chỉ số rơi về đáy phiên 1652,77 điểm với thanh khoản suy kiệt.",
+    "Mốc then chốt được đặt ra tại swing low 1650,72 điểm, nếu thủng mốc này kèm volume lớn thì nhịp hồi hoàn toàn vô hiệu.",
+    "Phiên chiều ghi nhận nỗ lực rút chân lên 1657,1 điểm nhưng vẫn chưa thể vượt qua giá đóng cửa hôm trước 1659,55 và còn cách xa EMA20.",
+    "Điểm số kỹ thuật chỉ đạt mười hai, dòng tiền và timing tám điểm, rủi ro mười điểm, phản ánh sự thận trọng cao độ.",
+    "Chỉ số D1 Full Bearish dưới EMA20 1684,98, RSI chỉ 39,76 và MACD hist âm sâu âm hai phẩy không một.",
+    "Khung M15 xuất hiện nến Doji thanh khoản thấp thể hiện sự lưỡng lự, cần đặc biệt canh mốc swing low 1650,72 điểm.",
+    "Phiên tới, 50% kịch bản hồi thất bại về 1633–1648, 35% đi ngang 1648–1662, và 15% hồi phục vượt cản.",
+    "Nhà đầu tư nên tạm dừng mua mới, khẩn trương hạ margin bảo toàn vốn và hẹn anh em ở bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt phiên ngày 07/12 tại 1657,1 điểm, phục hồi nhẹ từ đáy phiên nhưng vẫn nằm dưới toàn bộ các đường trung bình động.",
+      "Thứ Hai ngày 07/12, điểm KenvinZone dừng ở mức 44 điểm với trạng thái Tránh vào mới cùng độ tin cậy 62%.",
+      "Thị trường chịu áp lực bán ngay từ đầu tuần khi chỉ số rơi về đáy phiên 1652,77 điểm với thanh khoản suy kiệt.",
+      "Mốc then chốt được đặt ra tại swing low 1650,72 điểm, nếu thủng mốc này kèm volume lớn thì nhịp hồi hoàn toàn vô hiệu.",
+      "Phiên chiều ghi nhận nỗ lực rút chân lên 1657,1 điểm nhưng vẫn chưa thể vượt qua giá đóng cửa hôm trước 1659,55 và còn cách xa EMA20.",
+      "Điểm số kỹ thuật chỉ đạt mười hai, dòng tiền và timing tám điểm, rủi ro mười điểm, phản ánh sự thận trọng cao độ.",
+      "Chỉ số D1 Full Bearish dưới EMA20 1684,98, RSI chỉ 39,76 và MACD hist âm sâu âm hai phẩy không một.",
+      "Khung M15 xuất hiện nến Doji thanh khoản thấp thể hiện sự lưỡng lự, cần đặc biệt canh mốc swing low 1650,72 điểm.",
+      "Phiên tới, 50% kịch bản hồi thất bại về 1633–1648, 35% đi ngang 1648–1662, và 15% hồi phục vượt cản.",
+      "Nhà đầu tư nên tạm dừng mua mới, khẩn trương hạ margin bảo toàn vốn và hẹn anh em ở bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
