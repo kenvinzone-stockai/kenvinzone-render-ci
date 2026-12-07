@@ -1,0 +1,40 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Điểm Bias Vàng tuần này ở mức âm hai mươi hai phẩy chín điểm, xác nhận chế độ Giảm Mạnh sau ba tuần suy yếu liên tiếp.",
+    "Lực cản chính đè nặng từ áp lực USD âm mười lăm phẩy tám, lãi suất thực âm sáu phẩy tám cùng dòng tiền âm ba phẩy một điểm.",
+    "Đối trọng hỗ trợ đến từ khẩu vị rủi ro dương hai phẩy không và M2 dương một phẩy hai, cho thấy tín dụng vẫn ổn định.",
+    "Net GEX dương hai mươi sáu phẩy bốn triệu USD giữ GLD 346.91 kìm nén giữa Put Wall 341 và Call Wall 355, trên mốc Flip.",
+    "Tuần tới ghi nhận sáu mươi phần trăm kịch bản giằng co trong biên, hai mươi lăm phần trăm thủng đáy và mười lăm phần trăm hồi phục.",
+    "Khuyến nghị giữ trung tính, phòng thủ quanh Put Wall 341 và hãy follow KenvinZone cùng AURORA để cập nhật định lượng mới nhất."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Điểm Bias Vàng tuần này ở mức âm hai mươi hai phẩy chín điểm, xác nhận chế độ Giảm Mạnh sau ba tuần suy yếu liên tiếp.",
+      "Lực cản chính đè nặng từ áp lực USD âm mười lăm phẩy tám, lãi suất thực âm sáu phẩy tám cùng dòng tiền âm ba phẩy một điểm.",
+      "Đối trọng hỗ trợ đến từ khẩu vị rủi ro dương hai phẩy không và M2 dương một phẩy hai, cho thấy tín dụng vẫn ổn định.",
+      "Net GEX dương hai mươi sáu phẩy bốn triệu USD giữ GLD 346.91 kìm nén giữa Put Wall 341 và Call Wall 355, trên mốc Flip.",
+      "Tuần tới ghi nhận sáu mươi phần trăm kịch bản giằng co trong biên, hai mươi lăm phần trăm thủng đáy và mười lăm phần trăm hồi phục.",
+      "Khuyến nghị giữ trung tính, phòng thủ quanh Put Wall 341 và hãy follow KenvinZone cùng AURORA để cập nhật định lượng mới nhất."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
