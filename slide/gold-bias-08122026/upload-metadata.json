@@ -1,0 +1,29 @@
+{
+  "youtube": {
+    "title": "VÀNG: BIAS GIẢM MẠNH NHƯNG GAMMA KÌM NÉN | 08/12/2026",
+    "description": "📊 PHÂN TÍCH ĐỊNH LƯỢNG BIAS VÀNG NGÀY 08/12/2026 TỪ KENVINZONE ANALYTICS\n\n🎯 1. TỔNG QUAN MARKET BIAS\n• Điểm Bias tổng: -24.30 / 100 (Chế độ: GIẢM MẠNH)\n• Biến động phiên: +4.50 điểm\n• Xu hướng 3 phiên: -31.40 → -28.90 → -24.30 (Đà giảm thu hẹp dần)\n\n⚡ 2. ĐỘNG LỰC 6 LỰC KÉO\n• Áp lực USD: -13.65 điểm 🔴 (Áp lực bán mạnh nhất)\n• Lãi suất thực: -7.74 điểm 🔴\n• Dòng tiền & xu hướng: -3.52 điểm 🔴\n• Yếu tố riêng của Vàng: -0.80 điểm 🔴\n• Khẩu vị rủi ro: +2.29 điểm 🟢\n• Thanh khoản M2: +1.60 điểm 🟢\n→ Khẩu vị rủi ro và M2 dương cho thấy hệ thống tín dụng chưa căng thẳng.\n\n🧱 3. CẤU TRÚC GAMMA (GLD & XAUUSD)\n• Net GEX: +55.1M USD (Gamma dương → kìm nén biến động)\n• Spot: GLD 346.38 · XAUUSD ≈ 3805.6 (Nằm trên Gamma Flip)\n• Gamma Flip: GLD 331.55 · ≈ 3643.0\n• Put Wall: GLD 328.0 · ≈ 3604.0\n• Call Wall: GLD 374.0 · ≈ 4109.0\n\n🎲 4. BA KỊCH BẢN PHIÊN TỚI\n• Kịch bản Base (55%): Giằng co trong biên 328.0–374.0 GLD (≈3604.0–4109.0 XAUUSD).\n• Kịch bản Down (30%): USD mạnh kéo thủng Put Wall 328.0 (≈3604.0) mở rộng đà bán.\n• Kịch bản Up (15%): Nhu cầu trú ẩn đẩy giá bứt phá Call Wall 374.0 (≈4109.0).\n\n🧭 5. KẾ HOẠCH HÀNH ĐỘNG\n• Giữ trung tính quan sát trong biên độ hiện tại.\n• Chỉ giải ngân thăm dò khi giá giữ vững trên Gamma Flip 331.55 (≈3643.0).\n• Cắt giảm rủi ro ngay nếu đóng cửa dưới Put Wall 328.0 (≈3604.0).\n\n⚠️ Tuyên bố miễn trừ: Video chỉ mang tính chất thông tin và phân tích định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#vang #gold #xauusd #giavang #phantichdinhluong #kenvinzone",
+    "tags": [
+      "vàng",
+      "gold",
+      "xauusd",
+      "giá vàng hôm nay",
+      "nhận định giá vàng",
+      "phân tích định lượng",
+      "market bias",
+      "gld",
+      "net gex",
+      "gamma flip",
+      "put wall",
+      "call wall",
+      "kenvinzone",
+      "aurora"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "gold-daily-bias",
+    "date": "08/12/2026"
+  }
+}
