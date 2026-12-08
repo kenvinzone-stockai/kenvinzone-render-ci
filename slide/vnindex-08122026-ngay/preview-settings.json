@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-08122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt phiên giảm sâu về 1642,36, dù bật nhẹ từ đáy nhưng vẫn nằm dưới toàn bộ các đường EMA quan trọng.",
+    "Thứ Ba ngày 08/12, điểm KenvinZone lùi về mức 38 điểm với khuyến nghị tránh vào mới chiếm 62%.",
+    "Phiên sáng chỉ số chịu áp lực xả mạnh từ mốc tham chiếu 1657,8 khi dòng tiền lớn chủ động rút lui.",
+    "Ranh giới hỗ trợ then chốt được đặt tại đáy hai mươi nến 1636,17, nếu đánh mất sẽ mở rộng biên độ giảm.",
+    "Buổi chiều mốc này tạm thời được giữ với đáy phiên 1637,77, nhưng giá vẫn cách EMA20 tới hơn 38 điểm.",
+    "Kỹ thuật và dòng tiền đồng loạt bị trừ điểm, kéo điểm số chung giảm về vùng tiêu cực.",
+    "Chỉ số RSI D1 rơi xuống 36,6 cùng MACD hist âm 2,2, báo hiệu quán tính bán vẫn đang làm chủ cuộc chơi.",
+    "Khung M15 xuất hiện nến Doji lưỡng lự với thanh khoản cực thấp, tiềm ẩn bẫy tăng giá nếu vội vàng bắt đáy.",
+    "Kịch bản phiên tới nghiêng 50% khả năng thủng 1636,17 về 1620, 30% hồi kỹ thuật và 20% đi ngang tích lũy.",
+    "Nhà đầu tư tuyệt đối không mở mua mới, chủ động hạ hết margin và hẹn gặp lại anh em trong bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt phiên giảm sâu về 1642,36, dù bật nhẹ từ đáy nhưng vẫn nằm dưới toàn bộ các đường EMA quan trọng.",
+      "Thứ Ba ngày 08/12, điểm KenvinZone lùi về mức 38 điểm với khuyến nghị tránh vào mới chiếm 62%.",
+      "Phiên sáng chỉ số chịu áp lực xả mạnh từ mốc tham chiếu 1657,8 khi dòng tiền lớn chủ động rút lui.",
+      "Ranh giới hỗ trợ then chốt được đặt tại đáy hai mươi nến 1636,17, nếu đánh mất sẽ mở rộng biên độ giảm.",
+      "Buổi chiều mốc này tạm thời được giữ với đáy phiên 1637,77, nhưng giá vẫn cách EMA20 tới hơn 38 điểm.",
+      "Kỹ thuật và dòng tiền đồng loạt bị trừ điểm, kéo điểm số chung giảm về vùng tiêu cực.",
+      "Chỉ số RSI D1 rơi xuống 36,6 cùng MACD hist âm 2,2, báo hiệu quán tính bán vẫn đang làm chủ cuộc chơi.",
+      "Khung M15 xuất hiện nến Doji lưỡng lự với thanh khoản cực thấp, tiềm ẩn bẫy tăng giá nếu vội vàng bắt đáy.",
+      "Kịch bản phiên tới nghiêng 50% khả năng thủng 1636,17 về 1620, 30% hồi kỹ thuật và 20% đi ngang tích lũy.",
+      "Nhà đầu tư tuyệt đối không mở mua mới, chủ động hạ hết margin và hẹn gặp lại anh em trong bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
