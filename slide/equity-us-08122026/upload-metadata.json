@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq Đồng Pha Giảm: Phân Tích Định Lượng & Gamma Phiên Tới",
+    "description": "📊 Bản tin Phân tích định lượng Chứng khoán Mỹ hôm nay từ KenvinZone Analytics:\n\nS&P 500 và Nasdaq đang phát đi tín hiệu đồng pha giảm trên cả khung ngày và khung tuần. Áp lực vĩ mô từ đồng USD mạnh và lãi suất Fed đang đè nặng lên thị trường, trong khi cấu trúc Gamma của cả SPY và QQQ đều nằm dưới mức Gamma Flip với Net GEX âm, cảnh báo biên độ biến động tiếp tục gia tăng.\n\n📌 Tóm tắt số liệu định lượng:\n- S&P 500 (SPX): Bias ngày -13.6 | Bias tuần -14.3 | Net GEX SPY -508M | Spot 721.14 | Flip 727.2\n- Nasdaq 100 (QQQ): Bias ngày -14.9 | Bias tuần -16.9 | Net GEX QQQ -388M | Spot 644.16 | Flip 661.37\n\n⚠️ Lưu ý: Nội dung chỉ nhằm mục đích cung cấp thông tin định lượng tham khảo, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "đầu tư chứng khoán",
+      "kenvinzone",
+      "aurora",
+      "phân tích định lượng",
+      "gamma",
+      "spy",
+      "qqq",
+      "gex",
+      "quyền chọn",
+      "tin tức thị trường"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "08/12/2026"
+  }
+}
