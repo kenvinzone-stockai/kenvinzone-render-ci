@@ -1,4 +1,5 @@
   model khả dụng: ['gemma-4-26b-a4b-it', 'gemma-4-31b-it', 'gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest', 'gemini-2.5-pro'] -> chọn gemini-flash-latest
-=== [1/2] Gemini dựng deck VNINDEX 08/12/2026 (Thứ Ba) | model=gemini-flash-latest ===
-=== [2/2] Đã dựng vnindex-08122026-ngay ===
-PROJECT=vnindex-08122026-ngay
+=== [1/2] Gemini viết kịch bản CK Mỹ [daily] 09/12/2026 | SPX -13.6 GIẢM · NAS -14.9 GIẢM | model=gemini-flash-latest ===
+  validate: script 264 từ — QUÁ DÀI; cắt còn ≤ 190 từ
+=== [2/2] Đã dựng equity-us-09122026 ===
+PROJECT=equity-us-09122026
