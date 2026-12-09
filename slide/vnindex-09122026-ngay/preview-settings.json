@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-09122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt ngày bật nảy lên 1671, tăng hơn hai mươi sáu điểm từ sáng nhưng khựng lại sát cản EMA20.",
+    "Thứ Tư ngày 09/12, điểm KenvinZone nhích từ 47 lên 48, giữ nguyên nhãn Watchlist theo dõi với độ tin cậy 55%.",
+    "Phiên sáng, chỉ số giằng co ở 1644,53 với thanh khoản yếu khi vol ratio chỉ đạt 0,63 quanh vùng hỗ trợ 1636.",
+    "Ranh giới then chốt đặt ra là swing low 1632, nếu thủng với khối lượng lớn thì nhịp hồi sẽ vô hiệu.",
+    "Buổi chiều, mốc đáy giữ vững, giá tăng vọt lên 1671 nhưng vẫn chưa thể lấy lại EMA20 tại 1680.",
+    "Điểm rủi ro cộng một trong khi kỹ thuật và dòng tiền đi ngang, đưa tổng điểm tăng nhẹ một điểm lên 48.",
+    "Chỉ báo RSI ngày hồi lên 45,51, MACD âm 0,11, trong khi khung tuần và 3 ngày vẫn duy trì tín hiệu suy yếu.",
+    "Đồ thị M15 xuất hiện pin bar nhưng RSI ngắn hạn đã quá mua kèm khối lượng thấp chưa được xác nhận.",
+    "Phiên tới, 45% nghiêng về kịch bản hạ nhiệt lùi về 1648, 35% tiếp tục test 1680, và 20% bứt phá EMA20.",
+    "Nhà đầu tư chưa vội mở mua mới, hạn chế dùng margin và hẹn anh em ở bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt ngày bật nảy lên 1671, tăng hơn hai mươi sáu điểm từ sáng nhưng khựng lại sát cản EMA20.",
+      "Thứ Tư ngày 09/12, điểm KenvinZone nhích từ 47 lên 48, giữ nguyên nhãn Watchlist theo dõi với độ tin cậy 55%.",
+      "Phiên sáng, chỉ số giằng co ở 1644,53 với thanh khoản yếu khi vol ratio chỉ đạt 0,63 quanh vùng hỗ trợ 1636.",
+      "Ranh giới then chốt đặt ra là swing low 1632, nếu thủng với khối lượng lớn thì nhịp hồi sẽ vô hiệu.",
+      "Buổi chiều, mốc đáy giữ vững, giá tăng vọt lên 1671 nhưng vẫn chưa thể lấy lại EMA20 tại 1680.",
+      "Điểm rủi ro cộng một trong khi kỹ thuật và dòng tiền đi ngang, đưa tổng điểm tăng nhẹ một điểm lên 48.",
+      "Chỉ báo RSI ngày hồi lên 45,51, MACD âm 0,11, trong khi khung tuần và 3 ngày vẫn duy trì tín hiệu suy yếu.",
+      "Đồ thị M15 xuất hiện pin bar nhưng RSI ngắn hạn đã quá mua kèm khối lượng thấp chưa được xác nhận.",
+      "Phiên tới, 45% nghiêng về kịch bản hạ nhiệt lùi về 1648, 35% tiếp tục test 1680, và 20% bứt phá EMA20.",
+      "Nhà đầu tư chưa vội mở mua mới, hạn chế dùng margin và hẹn anh em ở bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}

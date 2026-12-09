@@ -1,0 +1,160 @@
+ KenvinZone
+Phân tích chiến lược VNINDEX · HoSE
+● Tự động
+VNINDEX    09/12/2026 15:01
+⚡ Quan điểm nhanh
+VNINDEX đang hồi phục mạnh từ đáy ngắn hạn 1636-1638 lên vùng 1671, nhưng
+cấu trúc D1 vẫn bearish với giá dưới toàn bộ EMA20/50/200 D1. Đà tăng hiện
+tại mang tính bật nảy kỹ thuật trong xu hướng giảm trung hạn, RSI M5/H1 đã
+quá mua, rủi ro điều chỉnh ngắn hạn cao dù momentum intraday còn tích cực.
+48
+/ 100 điểm
+Watchlist
+55%
+Kỹ thuật
+14/30
+D1 Full Bearish EMA align, giá dưới EMA200 D1 - cấu trúc trung hạn vẫn yếu
+dù có nhịp hồi ngắn hạn
+Timing
+8/20
+RSI M5/H1 overbought, giá sát kháng cự 20-bar high, timing vào lệnh mới kém
+hấp dẫn do T+2 risk
+Dòng tiền
+9/20
+Volume=0 trong dữ liệu, M15 ghi nhận Low Volume - thiếu xác nhận dòng tiền
+mạnh cho nhịp tăng
+Sector
+7/15
+Không có dữ liệu sector cụ thể để đánh giá độ lan tỏa dòng tiền
+Rủi ro
+10/15
+Không có catalyst chính sách lớn trong dữ liệu, rủi ro chủ yếu đến từ kỹ
+thuật và margin call vùng kháng cự
+🇻🇳 Bối cảnh thị trường
+Chỉ số đóng cửa phiên chiều gần vùng cao nhất 20 phiên (1672.33), tăng mạnh
+so với đáy tuần 1636-1638, nhưng vẫn nằm dưới toàn bộ hệ thống EMA trên
+khung D1 (EMA20 1680, EMA50 1712, EMA200 1741), cho thấy đây là nhịp hồi
+trong downtrend trung hạn chưa được xác nhận đảo chiều.
+🔑 Vĩ mô & Catalyst
+Phục hồi kỹ thuật sau vùng đáy ngắn hạn
+Giá bật từ 1636-1638 lên 1671, mức tăng hơn 2% trong vài phiên, thanh khoản
+chưa được xác nhận rõ ràng do Vol=0 trên dữ liệu webhook
+Phục hồi kỹ thuật sau vùng đáy ngắn hạn
+Giá bật từ 1636-1638 lên 1671, mức tăng hơn 2% trong vài phiên, thanh khoản
+chưa được xác nhận rõ ràng do Vol=0 trên dữ liệu webhook
+Áp lực kháng cự EMA trung hạn D1
+Giá đang tiệm cận EMA20 D1 (1680) từ dưới lên, đây là vùng kháng cự động
+quan trọng cần vượt qua để đổi cấu trúc xu hướng
+📊 Phân tích đa khung thời gian
+📅 Weekly (W1)
+W1 trend bullish nhưng RSI đang ở bearish zone và MACD bias bearish - tín
+hiệu suy yếu momentum dài hạn dù xu hướng chính chưa gãy. Đây là cảnh báo
+sớm về khả năng điều chỉnh sâu hơn nếu không có dòng tiền lớn quay lại.
+📐 3 ngày (3D)
+3D ema align Mixed, RSI bearish zone, MACD bearish - xác nhận thêm sự suy
+yếu của xu hướng tăng trung hạn. Cấu trúc 3D đang trong giai đoạn chuyển
+tiếp, chưa rõ ràng hướng đi tiếp theo.
+📈 Daily (D1)
+D1 là khung quan trọng nhất hiện tại: trend bearish, ema align Full
+Bearish, giá dưới toàn bộ EMA20/50/200, RSI thực 45.51 (neutral, chưa
+oversold), MACD hist âm -0.11. Đây là bức tranh rõ ràng cho thấy xu hướng
+giảm trung hạn vẫn đang chi phối, nhịp hồi hiện tại chỉ là technical bounce
+chưa đủ sức phá vỡ cấu trúc giảm.
+⚡ M15
+M15 cho tín hiệu bullish với cấu trúc mixed/range, BB expansion trending,
+bullish pin bar xuất hiện nhưng RSI đã vào vùng overbought và volume thấp -
+đây là tín hiệu cảnh báo đà tăng có thể hụt hơi sớm, không nên dùng làm cơ
+sở entry mới ở vùng giá hiện tại.
+💰 Dòng tiền & Thanh khoản
+Dữ liệu volume=0 và vol ratio=0 khiến không thể đánh giá chính xác dòng
+tiền thực tế trong phiên. Tuy nhiên vol label M15 ghi nhận Low Volume trong
+nhịp tăng - đây là dấu hiệu thiếu xác nhận từ dòng tiền lớn, nhịp hồi có
+thể thiếu bền vững và dễ đảo chiều khi gặp kháng cự EMA D1.
+🔄 Sector Rotation
+🟢 Dẫn dắt
+Dữ liệu sector không được cung cấp trong webhook này
+🔵 Đang hút tiền
+🟡 Tăng nóng
+🔴 Nên tránh
+👁 Góc nhìn
+🏦 Quỹ / Tổ chức
+Với cấu trúc D1 bearish rõ ràng và giá chưa vượt được cụm kháng cự EMA20/50
+D1 (1680-1712), dòng tiền tổ chức nhiều khả năng đang đứng ngoài quan sát
+hoặc giải ngân thận trọng ở vùng hỗ trợ, chưa đẩy mạnh mua đuổi khi RSI
+ngắn hạn đã quá mua.
+👤 Trader cá nhân
+Nhà đầu tư cá nhân cần cẩn trọng với tâm lý FOMO khi giá tăng nhanh từ đáy,
+đặc biệt khi RSI M5 đã 76 (overbought) và volume thấp - rủi ro bull trap
+trong phiên chiều là hiện hữu, đặc biệt với vị thế margin mới mở.
+📋 Ma trận kịch bản
+KB1 35%
+Tiếp tục hồi phục test kháng cự EMA20 D1
+Điều kiện kích hoạt
+Giá giữ vững trên 1665 (prev day high) và thanh khoản cải thiện rõ rệt
+phiên tới
+Mục tiêu
+1680-1690
+KB1 35%
+Tiếp tục hồi phục test kháng cự EMA20 D1
+Điều kiện kích hoạt
+Giá giữ vững trên 1665 (prev day high) và thanh khoản cải thiện rõ rệt
+phiên tới
+Mục tiêu
+1680-1690
+KB2 45%
+Điều chỉnh về vùng hỗ trợ sau overbought ngắn hạn
+Điều kiện kích hoạt
+RSI M5/H1 hạ nhiệt, giá mất mốc 1665 và lùi về kiểm tra 1648-1652
+Mục tiêu
+1638-1648
+⏱ Chiến lược theo chân trời
+📍 Hôm nay
+Phiên chiều giá đóng cửa sát đỉnh 20 phiên nhưng RSI ngắn hạn overbought,
+khuyến nghị không mua đuổi, quan sát phản ứng tại 1672 kháng cự gần
+📆 Trong tuần
+Theo dõi khả năng giá chinh phục EMA20 D1 (1680) - nếu thất bại, kịch bản
+điều chỉnh về 1638-1648 có xác suất cao hơn
+🎯 Trung hạn
+Xu hướng D1 vẫn bearish cho đến khi giá đóng cửa vượt EMA50 D1 (1712) kèm
+thanh khoản xác nhận, trước đó mọi nhịp tăng chỉ nên xem là hồi kỹ thuật
+✅ Checklist hành động nhanh
+1
+Theo dõi giá có giữ được trên 1665 (prev day high) vào đầu phiên tới không
+2
+Theo dõi giá có giữ được trên 1665 (prev day high) vào đầu phiên tới không
+3
+Quan sát volume thực tế phiên tới để xác nhận dòng tiền có quay lại hay
+không
+4
+Chú ý phản ứng giá tại kháng cự EMA20 D1 vùng 1680
+5
+Kiểm tra RSI H1/M15 có hạ nhiệt về vùng trung tính trước khi cân nhắc entry
+mới
+🎯 Kế hoạch hành động
+🎯 Vị thế mới
+Không mở vị thế mới ở vùng giá hiện tại do RSI ngắn hạn quá mua và D1 vẫn
+trong xu hướng giảm, chờ tín hiệu xác nhận rõ ràng hơn
+📦 Đang nắm giữ
+Nếu đang nắm giữ từ vùng đáy 1636-1640, có thể cân nhắc chốt lời một phần
+tại kháng cự 1672-1680 để bảo toàn lợi nhuận
+⚠️ Margin
+Hạn chế tăng margin ở vùng giá hiện tại, ưu tiên giảm tỷ trọng đòn bẩy khi
+RSI ngắn hạn đã quá mua và D1 chưa đổi xu hướng
+✅ Nhóm ưu tiên
+Chưa đủ dữ liệu sector để xác định nhóm ngành ưu tiên cụ thể
+🚫 Tránh FOMO
+Chưa đủ dữ liệu sector để xác định nhóm ngành cần tránh cụ thể
+⏳ Đang chờ
+Xác nhận thanh khoản thực tế và phản ứng giá tại vùng kháng cự EMA20 D1
+1680 trước khi ra quyết định hành động tiếp theo
+🔼 Thesis mạnh lên khi
+Giá đóng cửa D1 vượt EMA20 D1 (1680) kèm thanh khoản đột biến và độ rộng
+thị trường cải thiện
+🔽 Thesis vô hiệu khi
+Giá mất mốc 1648 (swing high cũ) và quay lại test 1636-1638, xác nhận nhịp
+hồi thất bại
+Báo cáo dựa trên dữ liệu kỹ thuật tự động. Không phải khuyến nghị đầu tư
+chính thức. Nhà đầu tư tự chịu trách nhiệm quyết định.
+📊 Xem Dashboard đầy đủ tại KenvinZone
+<https://kenvinzone-stockai.github.io/vnindex-report-daily/>
+kenvinzone.com · Báo cáo tự động mỗi phiên
