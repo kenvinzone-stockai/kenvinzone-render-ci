@@ -1,0 +1,42 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#7dd3fc",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "S&P 500 và Nasdaq đồng thuận suy yếu với điểm Bias lần lượt là -13.5 và -13.8, tiếp tục duy trì trạng thái đồng pha giảm cùng khung tuần.",
+    "Áp lực của S&P 500 đến từ sức ép áp đảo của Đồng USD âm 6.68, Khẩu vị rủi ro âm 2.24 và Lãi suất Fed âm 2.13.",
+    "Cấu trúc SPY có Net GEX âm 888 triệu, giá 724.75 nằm dưới Gamma Flip 732.39, kẹp giữa Put Wall 730.0 và Call Wall 760.0 với biến động kỳ vọng cộng trừ 7.7.",
+    "Chỉ số Nasdaq chịu mức điểm âm 13.8 do lực cản nặng nề từ Đồng USD âm 7.36 và Fed âm 5.10 lấn át phần hỗ trợ từ Vị thế dương 2.59.",
+    "Về Gamma, QQQ duy trì Net GEX âm 15 triệu, giá 653.69 nằm dưới Gamma Flip 654.28, dao động giữa Put Wall 627.0 và Call Wall 650.0 cùng biên độ cộng trừ 11.2.",
+    "Trước tín hiệu đồng pha tiêu cực, phiên tới dự kiến có năm mươi phần trăm xác suất giằng co giảm, ba mươi lăm phần trăm điều chỉnh sâu và mười lăm phần trăm hồi phục kỹ thuật.",
+    "Nhà đầu tư nên chủ động quản trị rủi ro tại các mốc cản và bấm theo dõi KenvinZone cùng hệ thống AURORA để cập nhật dữ liệu định lượng mới nhất."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "S&P 500 và Nasdaq đồng thuận suy yếu với điểm Bias lần lượt là -13.5 và -13.8, tiếp tục duy trì trạng thái đồng pha giảm cùng khung tuần.",
+      "Áp lực của S&P 500 đến từ sức ép áp đảo của Đồng USD âm 6.68, Khẩu vị rủi ro âm 2.24 và Lãi suất Fed âm 2.13.",
+      "Cấu trúc SPY có Net GEX âm 888 triệu, giá 724.75 nằm dưới Gamma Flip 732.39, kẹp giữa Put Wall 730.0 và Call Wall 760.0 với biến động kỳ vọng cộng trừ 7.7.",
+      "Chỉ số Nasdaq chịu mức điểm âm 13.8 do lực cản nặng nề từ Đồng USD âm 7.36 và Fed âm 5.10 lấn át phần hỗ trợ từ Vị thế dương 2.59.",
+      "Về Gamma, QQQ duy trì Net GEX âm 15 triệu, giá 653.69 nằm dưới Gamma Flip 654.28, dao động giữa Put Wall 627.0 và Call Wall 650.0 cùng biên độ cộng trừ 11.2.",
+      "Trước tín hiệu đồng pha tiêu cực, phiên tới dự kiến có năm mươi phần trăm xác suất giằng co giảm, ba mươi lăm phần trăm điều chỉnh sâu và mười lăm phần trăm hồi phục kỹ thuật.",
+      "Nhà đầu tư nên chủ động quản trị rủi ro tại các mốc cản và bấm theo dõi KenvinZone cùng hệ thống AURORA để cập nhật dữ liệu định lượng mới nhất."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}

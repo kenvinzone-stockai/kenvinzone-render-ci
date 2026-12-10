@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq Đồng Pha Giảm: Phân Tích Bias & Cấu Trúc Gamma Ngày",
+    "description": "📊 Phân tích định lượng chứng khoán Mỹ hôm nay từ KenvinZone Analytics:\n\nS&P 500 và Nasdaq tiếp tục trạng thái suy yếu đồng thuận trên cả khung ngày và khung tuần. Cấu trúc Net GEX âm trên cả SPY và QQQ đang mở ra kịch bản biến động mở rộng trong phiên tới.\n\n📌 TỔNG HỢP CHỈ SỐ:\n• S&P 500: Bias ngày -13.5 | SPY Net GEX: -888M (Dưới Gamma Flip 732.39)\n• Nasdaq: Bias ngày -13.8 | QQQ Net GEX: -15M (Dưới Gamma Flip 654.28)\n• Tác động lớn nhất: Sức ép từ Đồng USD và Lãi suất Fed\n\n🎯 KỊCH BẢN PHIÊN TỚI:\n1. 50% Đi ngang giằng co xu hướng giảm\n2. 35% Áp lực bán gia tăng kiểm định hỗ trợ sâu\n3. 15% Xuất hiện nhịp hồi phục kỹ thuật ngắn hạn\n\n⚠️ LƯU Ý: Bản tin chỉ mang tính chất tham khảo số liệu định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "kenvinzone",
+      "aurora",
+      "gamma",
+      "net gex",
+      "spy",
+      "qqq",
+      "put wall",
+      "call wall",
+      "gamma flip",
+      "phân tích định lượng"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "10/12/2026"
+  }
+}
