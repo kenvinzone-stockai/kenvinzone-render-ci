@@ -1,4 +1,4 @@
   model khả dụng: ['gemma-4-26b-a4b-it', 'gemma-4-31b-it', 'gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest', 'gemini-2.5-pro'] -> chọn gemini-flash-latest
-=== [1/2] Gemini viết kịch bản Vàng [daily] 10/12/2026 | score=-23.60 GIẢM MẠNH | gamma=DƯƠNG +19.3M | model=gemini-flash-latest ===
-=== [2/2] Đã dựng gold-bias-10122026 ===
-PROJECT=gold-bias-10122026
+=== [1/2] Gemini dựng deck VNINDEX 10/12/2026 (Thứ Năm) | model=gemini-flash-latest ===
+=== [2/2] Đã dựng vnindex-10122026-ngay ===
+PROJECT=vnindex-10122026-ngay
