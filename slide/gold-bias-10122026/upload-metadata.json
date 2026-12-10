@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "VÀNG: BIAS GIẢM MẠNH -23.60 | BẪY GAMMA GHIM GIÁ 10/12/2026",
+    "description": "📊 PHÂN TÍCH ĐỊNH LƯỢNG BIAS VÀNG (GOLD / XAUUSD) NGÀY 10/12/2026\n\n🎯 ĐIỂM BIAS VÀNG:\n• Điểm Bias tổng: -23.60 / 100 (Chế độ: GIẢM MẠNH)\n• Thay đổi: +0.70 điểm so với phiên trước\n• Xu hướng 3 phiên: Đi ngang tại vùng âm sâu (-24.30 ➔ -24.30 ➔ -23.60)\n\n⚡ 6 LỰC KÉO ĐỊNH LƯỢNG:\n• Áp lực USD: -13.81 (Đè nặng tiêu cực)\n• Lãi suất thực: -7.74 (Bất lợi)\n• Dòng tiền & xu hướng: -2.56 (Rút ròng nhẹ)\n• Yếu tố riêng của Vàng: -0.98\n• Thanh khoản M2: +1.60 (Hỗ trợ nhẹ)\n• Khẩu vị rủi ro: +1.94 (Tín dụng ổn định, chưa căng thẳng)\n\n🧱 CẤU TRÚC GAMMA (GLD & XAUUSD):\n• Net GEX: +19.3 triệu USD (Trạng thái Gamma dương ➔ Kìm nén biên độ dao động)\n• Spot: GLD 352.71 (≈ 3853.2 XAUUSD) — nằm trên Gamma Flip\n• Gamma Flip: GLD 345.48 (≈ 3774.0 XAUUSD)\n• Put Wall: GLD 330.0 (≈ 3605.0 XAUUSD)\n• Call Wall: GLD 366.0 (≈ 3998.0 XAUUSD)\n\n🔮 3 KỊCH BẢN PHIÊN TỚI:\n1. Kịch bản cơ sở (60%): Dao động kìm nén trong biên GLD 330.0–366.0 (≈ 3605.0–3998.0 XAUUSD).\n2. Kịch bản tiêu cực (25%): Thủng Gamma Flip 345.48 (≈ 3774.0 XAUUSD) đẩy giá rơi về Put Wall 330.0.\n3. Kịch bản hồi phục (15%): Nỗ lực kiểm định Call Wall 366.0 (≈ 3998.0 XAUUSD).\n\n📌 KẾ HOẠCH HÀNH ĐỘNG:\n• Giữ vị thế trung tính, hạn chế FOMO vị thế mua đuổi khi Bias vẫn âm sâu.\n• Chú ý ngưỡng Gamma Flip 345.48 để bảo toàn vốn.\n\n⚠️ DISCLAIMER: Phân tích dựa trên mô hình định lượng và dữ liệu Gamma Options mang tính chất tham khảo, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#vang #gold #xauusd #giavang #phantichdinhluong #kenvinzone",
+    "tags": [
+      "vàng",
+      "gold",
+      "xauusd",
+      "giá vàng",
+      "phân tích định lượng",
+      "kenvinzone",
+      "aurora",
+      "market bias",
+      "gamma options",
+      "put wall",
+      "call wall",
+      "gamma flip",
+      "net gex"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "gold-daily-bias",
+    "date": "10/12/2026"
+  }
+}
