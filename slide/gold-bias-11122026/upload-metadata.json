@@ -1,0 +1,29 @@
+{
+  "youtube": {
+    "title": "Bias Vàng 11/12: GIẢM MẠNH - Gamma âm khuếch đại rủi ro",
+    "description": "📊 BẢN TIN ĐỊNH LƯỢNG BIAS VÀNG (GOLD / XAUUSD / GLD) - Ngày 11/12/2026\n\n1️⃣ ĐIỂM BIAS TỔNG THỂ\n• Điểm Bias: -22.50/100 (Chế độ: GIẢM MẠNH)\n• Lịch sử: 09/12 (-24.30) → 10/12 (-23.60) → 11/12 (-22.50)\n\n2️⃣ ĐÓNG GÓP 6 LỰC KÉO\n• Áp lực USD: -13.81\n• Lãi suất thực: -6.13\n• Dòng tiền & Xu hướng: -2.56\n• Yếu tố riêng của Vàng: -1.23\n• Khẩu vị rủi ro: +2.05\n• Thanh khoản M2: +1.59\n\n3️⃣ CẤU TRÚC GAMMA (OPTIONS EXPOSURE)\n• Net GEX: -24.7 triệu USD (Gamma Âm → Biến động khuếch đại)\n• Spot GLD: 338.14 (XAUUSD ≈ 3853.2) - Nằm dưới Gamma Flip\n• Gamma Flip: 339.66 (≈ 3870.0)\n• Put Wall: 307.0 (≈ 3498.0)\n• Call Wall: 350.0 (≈ 3988.0)\n\n4️⃣ 3 KỊCH BẢN PHIÊN TỚI\n📉 Kịch bản Giảm tiếp (55%): Áp lực bán duy trì dưới Flip 339.66, kiểm định các mốc sâu hơn về Put Wall 307.0.\n⚖️ Kịch bản Giằng co (30%): Dao động mạnh vùng 335–340 GLD (≈ 3820–3870 XAUUSD).\n📈 Kịch bản Hồi phục (15%): Breakout qua 339.66 hướng về Call Wall 350.0.\n\n5️⃣ KẾ HOẠCH HÀNH ĐỘNG\n• Tránh bắt dao rơi khi giá đang nằm trong vùng Gamma âm.\n• Chờ đợi tín hiệu đóng cửa vững vàng trên Gamma Flip 339.66 (≈ 3870.0).\n• Quản trị rủi ro chặt chẽ, đề phòng biến động trượt giá.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Bản tin định lượng chỉ mang tính chất thông tin tham khảo, không phải lời khuyên đầu tư tài chính.\n\n#vang #gold #xauusd #giavang #phantichdinhluong #kenvinzone",
+    "tags": [
+      "vàng",
+      "gold",
+      "xauusd",
+      "gld",
+      "giá vàng hôm nay",
+      "phân tích vàng",
+      "phân tích định lượng",
+      "kenvinzone",
+      "aurora",
+      "market bias",
+      "gamma options",
+      "net gex",
+      "chứng khoán",
+      "đầu tư vàng"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "gold-daily-bias",
+    "date": "11/12/2026"
+  }
+}
