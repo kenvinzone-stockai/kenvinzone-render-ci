@@ -1,0 +1,42 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#7dd3fc",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Hôm nay, S&P 500 ghi nhận Bias âm 12.9 và Nasdaq âm 13.8, xác nhận tín hiệu đồng pha giảm trên toàn thị trường.",
+    "Ở S&P 500, áp lực giảm điểm bị chi phối chính bởi sức mạnh đồng USD âm 6.68, khẩu vị rủi ro âm 2.59 và quyền chọn âm 1.80 điểm.",
+    "Cấu trúc Gamma của SPY tiếp tục âm 2559 triệu với giá 703.5 dưới Gamma Flip 723.5, dao động giữa Put Wall 685.0 và Call Wall 745.0 kèm biên độ kỳ vọng 9.7 điểm.",
+    "Với Nasdaq, sắc đỏ áp đảo do đồng USD kéo giảm 7.36 điểm, lãi suất Fed âm 4.16 điểm cùng khẩu vị rủi ro âm 2.05 điểm.",
+    "Phía QQQ ghi nhận Net GEX âm 1602 triệu, giá 632.6 nằm dưới Gamma Flip 655.1, kẹp giữa Put Wall 640.0 và Call Wall 660.0 với biến động kỳ vọng 11.7 điểm.",
+    "Sự đồng pha giảm giữa khung tuần và ngày dự báo phiên tới có năm mươi lăm phần trăm giằng co giảm, ba mươi phần trăm áp lực bán mở rộng và mười lăm phần trăm hồi phục kỹ thuật.",
+    "Hãy ưu tiên quản trị rủi ro khi thị trường ở vùng Gamma âm và theo dõi KenvinZone cùng AURORA để nhận cảnh báo định lượng kịp thời."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Hôm nay, S&P 500 ghi nhận Bias âm 12.9 và Nasdaq âm 13.8, xác nhận tín hiệu đồng pha giảm trên toàn thị trường.",
+      "Ở S&P 500, áp lực giảm điểm bị chi phối chính bởi sức mạnh đồng USD âm 6.68, khẩu vị rủi ro âm 2.59 và quyền chọn âm 1.80 điểm.",
+      "Cấu trúc Gamma của SPY tiếp tục âm 2559 triệu với giá 703.5 dưới Gamma Flip 723.5, dao động giữa Put Wall 685.0 và Call Wall 745.0 kèm biên độ kỳ vọng 9.7 điểm.",
+      "Với Nasdaq, sắc đỏ áp đảo do đồng USD kéo giảm 7.36 điểm, lãi suất Fed âm 4.16 điểm cùng khẩu vị rủi ro âm 2.05 điểm.",
+      "Phía QQQ ghi nhận Net GEX âm 1602 triệu, giá 632.6 nằm dưới Gamma Flip 655.1, kẹp giữa Put Wall 640.0 và Call Wall 660.0 với biến động kỳ vọng 11.7 điểm.",
+      "Sự đồng pha giảm giữa khung tuần và ngày dự báo phiên tới có năm mươi lăm phần trăm giằng co giảm, ba mươi phần trăm áp lực bán mở rộng và mười lăm phần trăm hồi phục kỹ thuật.",
+      "Hãy ưu tiên quản trị rủi ro khi thị trường ở vùng Gamma âm và theo dõi KenvinZone cùng AURORA để nhận cảnh báo định lượng kịp thời."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
