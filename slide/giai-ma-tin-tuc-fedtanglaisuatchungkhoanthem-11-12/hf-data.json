@@ -1,0 +1,215 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "11/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "Tin Nhanh Chứng Khoán",
+    "short": "TNCK",
+    "author": "Hồng Ân",
+    "headline": "Fed tăng lãi suất, chứng khoán thêm áp lực",
+    "date": "11/12/2026",
+    "url": "tinnhanhchungkhoan.vn/fed-tang-lai-suat-chung-khoan-them-ap-luc-post402991.html"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "FED TĂNG LÃI SUẤT",
+    "stamp_tone": "red",
+    "title_key": "4 - 4,25%",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "Fed tăng lãi suất",
+      "lên mức 4 - 4,25%"
+    ],
+    "sub": "Áp lực tỷ giá và dòng vốn ngoại đè nặng thị trường",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "Lãi suất 4 - 4,25%",
+        "tone": "up"
+      },
+      {
+        "icon": "↘",
+        "text": "Bán ròng 137.000 tỷ",
+        "tone": "down"
+      },
+      {
+        "icon": "◆",
+        "text": "VN-Index gặp khó",
+        "tone": "gold"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Cục Dự trữ Liên bang Mỹ Fed vừa quyết định <mark>tăng lãi suất thêm hai mươi lăm điểm cơ bản</mark>, khiến thị trường chứng khoán Việt Nam đối mặt thêm áp lực điều chỉnh ngắn hạn."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "áp lực đến đâu?"
+    ],
+    "stats": [
+      {
+        "value": 4.25,
+        "decimals": 2,
+        "unit": "%",
+        "label": "Trần lãi suất Fed",
+        "badge": "+25 bps",
+        "tone": "gold",
+        "beat": 1
+      },
+      {
+        "value": 137000,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Khối ngoại bán ròng",
+        "badge": "Lũy kế 2026",
+        "tone": "red",
+        "beat": 2
+      }
+    ],
+    "note": "Biểu đồ dot-plot còn để ngỏ thêm hai đợt tăng lãi suất trong năm 2027."
+  },
+  "s3": {
+    "title_lines": [
+      "Lịch sử thị trường",
+      "chứng minh điều gì?"
+    ],
+    "mode": "bars",
+    "lead": "Hiệu suất VN-Index sau các lần Fed tăng lãi suất",
+    "bars": [
+      {
+        "label": "Sau 5 phiên",
+        "display": "-0,68%",
+        "value": -0.68,
+        "beat": 1
+      },
+      {
+        "label": "Sau 10 phiên",
+        "display": "-1,30%",
+        "value": -1.3,
+        "beat": 1
+      },
+      {
+        "label": "Sau 20 phiên",
+        "display": "-1,77%",
+        "value": -1.77,
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 17,
+      "suffix": " lần",
+      "text": "Thống kê giai đoạn 2017 - 2026 từ ABS",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Ngành nào",
+      "bị tác động mạnh?"
+    ],
+    "cards": [
+      {
+        "big": "-3,55%",
+        "title": "Công ty chứng khoán",
+        "text": "Độ nhạy cao nhất với dòng tiền và mặt bằng lãi suất"
+      },
+      {
+        "big": "-1,85%",
+        "title": "Bất động sản",
+        "text": "Chịu áp lực chi phí vốn vay và thanh khoản tài sản"
+      },
+      {
+        "big": "-0,99%",
+        "title": "Ngân hàng",
+        "text": "Mức giảm nhẹ hơn nhờ bộ đệm thanh khoản và định giá"
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Bức tranh",
+      "phân hóa ra sao?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "PHÒNG THỦ",
+        "title": "Thuốc lá & Công nghệ",
+        "text": "Tăng nhẹ nhờ nhu cầu ổn định và ít đòn bẩy nợ"
+      },
+      {
+        "color": "yellow",
+        "tag": "THEO DÕI",
+        "title": "Ngân hàng & Xuất khẩu",
+        "text": "Hưởng lợi từ tỷ giá nhưng biên lãi ròng chịu thử thách"
+      },
+      {
+        "color": "red",
+        "tag": "SUY YẾU",
+        "title": "Dầu khí & Tài chính",
+        "text": "Thiết bị dầu khí giảm sâu hơn sáu phần trăm sau hai mươi phiên"
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Đánh giá",
+      "ba tín hiệu đèn?"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "Định giá thị trường mở ra cơ hội <b>tích lũy từng phần</b>",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Cần theo dõi tốc độ <b>giải ngân đầu tư công</b> nội địa",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Khối ngoại có thể tiếp tục <b>bán ròng kéo dài</b> trên sàn",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư F0",
+      "hành động thế nào?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "So sánh lợi suất",
+        "text": "Tận dụng định giá hấp dẫn để <b>tích lũy cổ phiếu</b> dài hạn",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Kiểm soát đòn bẩy",
+        "text": "Tuyệt đối không lạm dụng nợ vay khi <b>mặt bằng lãi suất</b> neo cao",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Quản trị rủi ro",
+        "text": "Hạn chế mua đuổi nhóm cổ phiếu có <b>độ nhạy cao</b> với lãi suất",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Lãi suất tăng là thử thách ngắn hạn nhưng cũng tạo điểm vào hợp lý cho nhà đầu tư kiên nhẫn.",
+    "cta": "Theo dõi KenvinZone để cập nhật dòng tiền thông minh mỗi ngày"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
