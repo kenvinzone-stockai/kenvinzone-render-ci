@@ -1,0 +1,215 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "11/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "Đầu tư Chứng khoán",
+    "short": "ĐTCK",
+    "author": "Lạc Nhạn",
+    "headline": "VN-Index giảm gần 12 điểm, lùi về ngưỡng 1.660 điểm",
+    "date": "11/12/2026",
+    "url": "tinnhanhchungkhoan.vn/post403035"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "MỐC 1.660 ĐIỂM",
+    "stamp_tone": "red",
+    "title_key": "-12 ĐIỂM",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "VN-Index GIẢM GẦN -12 ĐIỂM",
+      "HỖ TRỢ 1.660 CÓ GIỮ NỔI?"
+    ],
+    "sub": "Áp lực xả nhóm vốn hóa lớn đè nặng phiên cuối tuần",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "VN-Index -11,93 điểm",
+        "tone": "down"
+      },
+      {
+        "icon": "↳",
+        "text": "HOSE 13.915 tỷ đồng",
+        "tone": "blue"
+      },
+      {
+        "icon": "◆",
+        "text": "198 mã giảm / 115 mã tăng",
+        "tone": "gold"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "VN-Index chịu áp lực bán mạnh trong phiên chiều, rơi gần <mark>mười hai điểm</mark> về sát mốc <mark>một nghìn sáu trăm sáu mươi điểm</mark>."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "áp lực ra sao?"
+    ],
+    "stats": [
+      {
+        "value": 1660.1,
+        "decimals": 1,
+        "unit": "điểm",
+        "label": "VN-Index đóng cửa",
+        "badge": "-0,71%",
+        "tone": "down",
+        "beat": 1
+      },
+      {
+        "value": 13915,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Thanh khoản HOSE",
+        "badge": "+42% GT",
+        "tone": "gold",
+        "beat": 2
+      }
+    ],
+    "note": "Độ rộng nghiêng hẳn về bên bán với 198 mã giảm so với 115 mã tăng."
+  },
+  "s3": {
+    "title_lines": [
+      "Sự phân hóa",
+      "thể hiện ra sao?"
+    ],
+    "mode": "bars",
+    "lead": "Sắc đỏ áp đảo rổ bluechip",
+    "bars": [
+      {
+        "label": "BSR & GAS",
+        "display": "-3%",
+        "value": -3,
+        "beat": 1
+      },
+      {
+        "label": "MWG, HPG, VRE",
+        "display": "-2%",
+        "value": -2,
+        "beat": 1
+      },
+      {
+        "label": "PNJ (Đi ngược)",
+        "display": "+6,7%",
+        "value": 6.7,
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 23,
+      "suffix": " mã",
+      "text": "Nhóm vốn hóa lớn chìm trong sắc đỏ đè nặng chỉ số",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển",
+      "dòng tiền thế nào?"
+    ],
+    "cards": [
+      {
+        "big": "5.968 tỷ",
+        "title": "Thỏa thuận HOSE",
+        "text": "Đóng góp hơn hai trăm hai mươi bảy triệu đơn vị giao dịch"
+      },
+      {
+        "big": "28,4 triệu cp",
+        "title": "SHB dẫn đầu",
+        "text": "Khớp lệnh đột biến nhưng thị giá chỉ neo tại giá tham chiếu"
+      },
+      {
+        "big": "1.755,3 điểm",
+        "title": "Phái sinh trượt dốc",
+        "text": "Hợp đồng tương lai giảm mười bốn phẩy bảy điểm tạo áp lực lớn"
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Ai thắng",
+      "ai thua?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "ĐIỂM SÁNG ĐƠN LẺ",
+        "title": "Bán lẻ và ngách nhỏ",
+        "text": "Cổ phiếu PNJ chạm trần đi kèm nhóm vốn hóa siêu nhỏ duy trì sắc tím"
+      },
+      {
+        "color": "yellow",
+        "tag": "GIẰNG CO MẠNH",
+        "title": "Sàn HNX và UpCoM",
+        "text": "Biên độ dao động hẹp khi chỉ số UpCoM nhích nhẹ còn HNX điều chỉnh nhẹ"
+      },
+      {
+        "color": "red",
+        "tag": "BỊ XẢ MẠNH",
+        "title": "Trụ lớn và dầu khí",
+        "text": "Cặp đôi BSR, GAS dẫn đầu đà giảm kéo tụt điểm số chung"
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Đèn tín hiệu",
+      "nói lên điều gì?"
+    ],
+    "chain": [
+      {
+        "title": "Tín hiệu hồi phục",
+        "text": "Ngưỡng MA10 vẫn ghi nhận <b>lực cầu hãm đà rơi</b>.",
+        "beat": 1
+      },
+      {
+        "title": "Thanh khoản thận trọng",
+        "text": "Dòng tiền lớn tiếp tục <b>chờ lý do nhập cuộc</b>.",
+        "beat": 2
+      },
+      {
+        "title": "Sức ép lan rộng",
+        "text": "Phe bán áp đảo khiến thị trường <b>rung lắc biên độ hẹp</b>.",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Hành động nào",
+      "cho nhà đầu tư?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Giữ kỷ luật",
+        "text": "Nhà đầu tư nên ưu tiên <b>bảo toàn vốn</b> trong nhịp chỉnh.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Quản trị rủi ro",
+        "text": "Hạn chế mua đuổi và chủ động <b>hạ tỷ trọng đòn bẩy</b>.",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Lọc cơ hội",
+        "text": "Chỉ quan sát các mã khỏe có <b>câu chuyện riêng biệt</b>.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Mốc 1.660 điểm liệu có tiếp tục là tấm đệm vững chắc trong tuần tới?",
+    "cta": "Theo dõi KenvinZone để cập nhật nhịp đập thị trường mỗi ngày"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
