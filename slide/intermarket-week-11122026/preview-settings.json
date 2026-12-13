@@ -1,0 +1,44 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Cả ba tài sản cốt lõi S&P 500, Nasdaq và Vàng đều chịu sức ép giảm với điểm composite đạt âm 12.7, báo hiệu giai đoạn đầy thử thách.",
+    "Về vĩ mô, đồng USD là lực cản mạnh nhất toàn thị trường với mức kéo âm 8.64 điểm, lấn át hoàn toàn lực đỡ khiêm tốn từ lãi suất thực.",
+    "S&P 500 chịu mức điểm âm 15.0 dưới áp lực lớn nhất từ USD âm 6.22, trong bối cảnh Gamma âm kích hoạt biến động mở rộng.",
+    "Nasdaq ghi nhận điểm tuần âm 11.7 do sức ép từ USD âm 6.85 lấn át hoàn toàn mức hỗ trợ 1.91 của lãi suất thực.",
+    "Vàng đạt điểm tuần âm 11.4 khi chịu cản nặng nề từ USD âm 12.86 dù vẫn có trợ lực từ khẩu vị rủi ro 2.18.",
+    "Dòng tiền hiện đang có xu hướng rút khỏi các nhóm tài sản tấn công để chuyển sang phòng thủ và quan sát hành động của đồng bạc xanh.",
+    "Kịch bản tuần tới gồm: năm mươi phần trăm xác suất giằng co tích lũy, ba mươi phần trăm tiếp tục điều chỉnh và hai mươi phần trăm bật tăng kỹ thuật.",
+    "Nhà đầu tư nên ưu tiên bảo toàn vốn, kiên nhẫn giao dịch theo biên độ và theo dõi KenvinZone cùng AURORA để nhận tín hiệu định lượng chuẩn xác!"
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Cả ba tài sản cốt lõi S&P 500, Nasdaq và Vàng đều chịu sức ép giảm với điểm composite đạt âm 12.7, báo hiệu giai đoạn đầy thử thách.",
+      "Về vĩ mô, đồng USD là lực cản mạnh nhất toàn thị trường với mức kéo âm 8.64 điểm, lấn át hoàn toàn lực đỡ khiêm tốn từ lãi suất thực.",
+      "S&P 500 chịu mức điểm âm 15.0 dưới áp lực lớn nhất từ USD âm 6.22, trong bối cảnh Gamma âm kích hoạt biến động mở rộng.",
+      "Nasdaq ghi nhận điểm tuần âm 11.7 do sức ép từ USD âm 6.85 lấn át hoàn toàn mức hỗ trợ 1.91 của lãi suất thực.",
+      "Vàng đạt điểm tuần âm 11.4 khi chịu cản nặng nề từ USD âm 12.86 dù vẫn có trợ lực từ khẩu vị rủi ro 2.18.",
+      "Dòng tiền hiện đang có xu hướng rút khỏi các nhóm tài sản tấn công để chuyển sang phòng thủ và quan sát hành động của đồng bạc xanh.",
+      "Kịch bản tuần tới gồm: năm mươi phần trăm xác suất giằng co tích lũy, ba mươi phần trăm tiếp tục điều chỉnh và hai mươi phần trăm bật tăng kỹ thuật.",
+      "Nhà đầu tư nên ưu tiên bảo toàn vốn, kiên nhẫn giao dịch theo biên độ và theo dõi KenvinZone cùng AURORA để nhận tín hiệu định lượng chuẩn xác!"
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
