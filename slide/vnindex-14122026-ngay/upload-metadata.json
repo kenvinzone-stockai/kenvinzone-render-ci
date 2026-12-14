@@ -1,0 +1,29 @@
+{
+  "youtube": {
+    "title": "Nhìn lại chỉ số kỹ thuật, dòng tiền và kịch bản hướng đi chỉ số chứng khoán VNINDEX ngày 14/12",
+    "description": "📊 TỔNG HỢP VNINDEX HÔM NAY 14/12/2026 - KENVINZONE ANALYTICS\n\nVNINDEX kết phiên quanh mốc 1662 điểm, ghi nhận nỗ lực rút chân nhẹ nhưng cấu trúc kỹ thuật trên khung ngày D1 vẫn duy trì xu hướng giảm khi giá nằm dưới toàn bộ các đường EMA quan trọng.\n\n📍 HÀNH TRÌNH CẢ NGÀY:\n- Buổi sáng (11:01): Điểm số 42/100. VNINDEX neo ở 1675,08 điểm, mấp mé EMA20 D1 (1677,28). Tuy nhiên Vol Ratio chỉ đạt 0,58 cho thấy lực cầu thăm dò rất thận trọng.\n- Buổi chiều (15:01): Điểm số tăng lên 45/100. Giá thoái lui về 1662 điểm. Dữ liệu khối lượng cuối phiên ghi nhận bằng 0 khiến độ tin cậy của nhịp rút chân giảm đi đáng kể.\n\n🔢 5 THÀNH PHẦN ĐIỂM SỐ:\n- Kỹ thuật: 14/30 (D1 Full Bearish EMA Align)\n- Timing: 8/20 (Nến Pin Bar M15 trên nền thanh khoản yếu)\n- Dòng tiền: 6/20 (Vol ratio ghi nhận 0, thiếu lực đẩy)\n- Sector: 7/15 (+1 so với sáng, độ rộng phân hóa)\n- Rủi ro: 10/15 (+2 so với sáng, chưa có catalyst mới)\n👉 Tổng điểm: 45/100 (Nhãn: WATCHLIST — THEO DÕI, độ tin cậy 55%)\n\n📈 PHÂN TÍCH ĐA KHUNG THỜI GIAN:\n- W1 / 3D: Cấu trúc dài hạn giữ trend Bullish nhưng RSI đã rơi vào Bearish Zone, MACD cảnh báo đà tăng suy yếu.\n- D1: Bearish rõ nét, Below All EMAs (1676 / 1707 / 1739). RSI lùi về 43,31, MACD Histogram thu hẹp còn 2,03.\n- M15: Range giằng co, xuất hiện Bullish Pin Bar nhưng volume thiếu hụt.\n\n🎯 VÙNG GIÁ CHỐT NGÀY:\n- Kháng cự: 1676 (EMA20 D1) — 1707 (EMA50 D1) — 1739 (EMA200 D1)\n- Hỗ trợ: 1660 (Tham chiếu) — 1655 (Prev day low) — 1646 (Low 20 bar)\n\n📋 KỊCH BẢN PHIÊN TỚI:\n- KB1 (45%): Giảm tiếp tục theo trend D1 Bearish, thủng 1655 tìm về hỗ trợ 1646 hoặc sâu hơn.\n- KB2 (35%): Hồi phục kỹ thuật tiếp diễn, giữ trên 1660 và bứt phá vùng 1673-1677 hướng lên 1677-1685.\n- KB3 (20% - suy luận): Đi ngang tích lũy biên hẹp 1655-1676 chờ dòng tiền xác nhận.\n\n⚡ KẾ HOẠCH HÀNH ĐỘNG:\n- Vị thế mới: Chưa mở vị thế mua mới khi chưa vượt EMA20 D1 kèm thanh khoản lớn.\n- Đang nắm giữ: Có thể giữ quan sát, đặt stop loss chặt dưới 1655.\n- Margin: Chủ động hạ tỷ trọng margin, ưu tiên quản trị rủi ro.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Bản tin được tổng hợp tự động dựa trên dữ liệu kỹ thuật, mang tính chất tham khảo góc nhìn, KHÔNG phải lời khuyên đầu tư tài chính.\n\nHẹn gặp lại anh em trong bản tin ngày mai!\n#giaimachungkhoan #kechuyenchungkhoan #xuhuongchungkhoan #vnindex #chungkhoan #phantichkythuat",
+    "tags": [
+      "vnindex",
+      "chứng khoán",
+      "chứng khoán hôm nay",
+      "nhận định thị trường",
+      "phân tích kỹ thuật",
+      "kenvinzone",
+      "kể chuyện chứng khoán",
+      "đầu tư chứng khoán",
+      "cổ phiếu",
+      "vnindex hôm nay",
+      "xu hướng vnindex",
+      "tin chứng khoán",
+      "hạ margin",
+      "ema20"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "vnindex-daily",
+    "date": "14/12/2026"
+  }
+}
