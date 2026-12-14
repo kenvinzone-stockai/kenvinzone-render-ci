@@ -1,0 +1,29 @@
+{
+  "youtube": {
+    "title": "BIAS VÀNG TUẦN 14/12: CHẾ ĐỘ GIẢM GIÁ · NET GEX KÌM NÉN BIẾN ĐỘNG",
+    "description": "📊 BẢN TIN ĐỊNH LƯỢNG BIAS VÀNG TUẦN (14/12/2026) - KENVINZONE ANALYTICS\n\n1. TỔNG QUAN MARKET BIAS:\n• Điểm Bias: -8.40 / 100 (Chế độ: GIẢM GIÁ)\n• Xu hướng 3 tuần: 30/11 (-14.80) ➔ 07/12 (-22.90) ➔ 14/12 (-8.40)\n\n2. BÓC TÁCH 6 LỰC KÉO VĨ MÔ:\n• Áp lực USD: -13.42 điểm (Lực đè chính)\n• Dòng tiền & Xu hướng: -3.04 điểm\n• Yếu tố riêng Vàng: -0.34 điểm\n• Lãi suất thực: +2.90 điểm\n• Thanh khoản M2: +2.64 điểm\n• Khẩu vị rủi ro: +2.19 điểm (Hệ thống tài chính ổn định, chưa căng thẳng tín dụng)\n\n3. CẤU TRÚC GAMMA OPTIONS (GLD & XAUUSD):\n• Net GEX: +9.1 triệu USD (Gamma dương ➔ Dao động bị kìm nén trong biên)\n• Spot: GLD 340.79 · XAUUSD ≈ 3762.3 (Trên Gamma Flip)\n• Gamma Flip: GLD 333.48 · XAUUSD ≈ 3682.0\n• Put Wall: GLD 340.0 · XAUUSD ≈ 3754.0\n• Call Wall: GLD 362.0 · XAUUSD ≈ 3996.0\n\n4. BA KỊCH BẢN TUẦN TỚI:\n🎯 Kịch bản 1 (60%): Giằng co trong biên 340.0 - 362.0 GLD (≈ 3754.0 - 3996.0 XAUUSD).\n🎯 Kịch bản 2 (25%): USD duy trì sức ép, thủng Put Wall 340.0 kiểm định Gamma Flip 333.48.\n🎯 Kịch bản 3 (15%): Lãi suất thực hỗ trợ, bật tăng hướng tới Call Wall 362.0.\n\n5. KẾ HOẠCH HÀNH ĐỘNG:\n• Giữ vị thế trung tính, hạn chế giao dịch đuổi khi giá nằm sát Put Wall 340.0.\n• Chỉ cân nhắc tích lũy khi phản ứng giữ vững hỗ trợ và có tín hiệu dòng tiền quay lại.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Bản tin phục vụ mục đích cung cấp dữ liệu định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#vang #gold #xauusd #giavang #phantichdinhluong #kenvinzone",
+    "tags": [
+      "vàng",
+      "gold",
+      "xauusd",
+      "giá vàng",
+      "phân tích vàng",
+      "nhận định vàng",
+      "dự báo giá vàng",
+      "market bias",
+      "kenvinzone",
+      "vĩ mô",
+      "options gamma",
+      "gld",
+      "đầu tư vàng",
+      "kinh tế vĩ mô"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "gold-daily-bias",
+    "date": "14/12/2026"
+  }
+}

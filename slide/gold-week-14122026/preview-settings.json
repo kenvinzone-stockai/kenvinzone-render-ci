@@ -1,0 +1,40 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Điểm Bias Vàng tuần này đạt âm tám phẩy bốn điểm, duy trì chế độ Giảm Giá dù đã hồi nhẹ sau hai tuần tiêu cực.",
+    "Lực cản lớn nhất vẫn đến từ áp lực USD kéo giảm mạnh mười ba phẩy bốn điểm cùng dòng tiền tiếp tục thoái lui.",
+    "Đối trọng nâng đỡ đến từ lãi suất thực, thanh khoản M2 và khẩu vị rủi ro đều dương cho thấy tín dụng vĩ mô chưa căng.",
+    "Cấu trúc Gamma ghi nhận Net GEX dương chín phẩy một triệu USD, giá GLD 340.79 nằm trên Gamma Flip nhưng sát ngay Put Wall 340.0 khiến biến động bị kìm nén.",
+    "Tuần tới dự báo sáu mươi phần trăm giằng co biên độ 340.0 đến 362.0, hai mươi lăm phần trăm giảm thủng đáy, và mười lăm phần trăm hồi phục.",
+    "Nhà đầu tư nên ưu tiên quan sát biên 3754 đến 3996 XAUUSD, chờ giá giữ vững Put Wall trước khi mở vị thế mới và hãy theo dõi KenvinZone cùng AURORA."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Điểm Bias Vàng tuần này đạt âm tám phẩy bốn điểm, duy trì chế độ Giảm Giá dù đã hồi nhẹ sau hai tuần tiêu cực.",
+      "Lực cản lớn nhất vẫn đến từ áp lực USD kéo giảm mạnh mười ba phẩy bốn điểm cùng dòng tiền tiếp tục thoái lui.",
+      "Đối trọng nâng đỡ đến từ lãi suất thực, thanh khoản M2 và khẩu vị rủi ro đều dương cho thấy tín dụng vĩ mô chưa căng.",
+      "Cấu trúc Gamma ghi nhận Net GEX dương chín phẩy một triệu USD, giá GLD 340.79 nằm trên Gamma Flip nhưng sát ngay Put Wall 340.0 khiến biến động bị kìm nén.",
+      "Tuần tới dự báo sáu mươi phần trăm giằng co biên độ 340.0 đến 362.0, hai mươi lăm phần trăm giảm thủng đáy, và mười lăm phần trăm hồi phục.",
+      "Nhà đầu tư nên ưu tiên quan sát biên 3754 đến 3996 XAUUSD, chờ giá giữ vững Put Wall trước khi mở vị thế mới và hãy theo dõi KenvinZone cùng AURORA."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
