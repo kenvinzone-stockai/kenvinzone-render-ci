@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq: Đồng pha giảm khi SPY và QQQ dưới Gamma Flip",
+    "description": "📊 Bản tin Phân tích Định lượng Chứng khoán Mỹ - Cập nhật dữ liệu Bias & Gamma mới nhất từ KenvinZone Analytics.\n\n🎯 Điểm nhấn hôm nay:\n- S&P 500: Bias -12.6 (Giảm) | Gamma SPY: Net GEX -5M, Spot 705.29 dưới Flip 705.41, Put Wall 680.0, Call Wall 723.0.\n- Nasdaq 100: Bias -9.8 (Giảm) | Gamma QQQ: Net GEX -18M, Spot 640.57 dưới Flip 642.1, Put Wall 600.0, Call Wall 660.0.\n- Trạng thái: Cả hai chỉ số đồng pha suy yếu trên khung ngày và tuần, chịu áp lực chính từ đà tăng của Đồng USD.\n\n⚖️ Xác suất kịch bản phiên tới:\n- 50% Giằng co nghiêng giảm\n- 30% Tiếp đà điều chỉnh\n- 20% Hồi phục kỹ thuật\n\n⚠️ Khuyến cáo: Nội dung video mang tính chất tham khảo định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "qqq",
+      "spy",
+      "gamma flip",
+      "net gex",
+      "put wall",
+      "call wall",
+      "kenvinzone",
+      "aurora",
+      "phân tích định lượng",
+      "nhận định thị trường"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "14/12/2026"
+  }
+}

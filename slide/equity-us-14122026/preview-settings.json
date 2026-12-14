@@ -1,0 +1,42 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#7dd3fc",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "S&P 500 và Nasdaq bước vào phiên với Bias lần lượt là -12.6 và -9.8 ở trạng thái giảm, đồng pha suy yếu trên cả khung ngày lẫn tuần.",
+    "Ở S&P 500, áp lực bán chi phối mạnh bởi sức ép từ Đồng USD -6.41, Khẩu vị rủi ro -3.46 cùng Độ rộng thị trường -1.93.",
+    "Cấu trúc Gamma của SPY ghi nhận Net GEX âm -5 triệu với giá 705.29 nằm dưới Gamma Flip 705.41, bị kẹp giữa Put Wall 680.0 và Call Wall 723.0 cùng biến động kỳ vọng ±8.6 điểm.",
+    "Đối với Nasdaq, chỉ số tiếp tục chịu lực cản lớn nhất từ Đồng USD -7.06, Khẩu vị rủi ro -2.42 và Độ rộng thị trường -1.77.",
+    "Về quyền chọn, QQQ đối mặt rủi ro biến động khi Net GEX âm -18 triệu, thị giá 640.57 thấp hơn Gamma Flip 642.1, dao động giữa Put Wall 600.0 và Call Wall 660.0 với biên độ kỳ vọng ±10.3 điểm.",
+    "Tín hiệu đồng pha giảm cảnh báo phiên tới có năm mươi phần trăm xác suất giằng co nghiêng giảm, ba mươi phần trăm tiếp đà điều chỉnh và hai mươi phần trăm hồi phục kỹ thuật.",
+    "Nhà đầu tư nên thận trọng quan sát các mốc hỗ trợ và theo dõi KenvinZone cùng AURORA để cập nhật phân tích định lượng mới nhất."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "S&P 500 và Nasdaq bước vào phiên với Bias lần lượt là -12.6 và -9.8 ở trạng thái giảm, đồng pha suy yếu trên cả khung ngày lẫn tuần.",
+      "Ở S&P 500, áp lực bán chi phối mạnh bởi sức ép từ Đồng USD -6.41, Khẩu vị rủi ro -3.46 cùng Độ rộng thị trường -1.93.",
+      "Cấu trúc Gamma của SPY ghi nhận Net GEX âm -5 triệu với giá 705.29 nằm dưới Gamma Flip 705.41, bị kẹp giữa Put Wall 680.0 và Call Wall 723.0 cùng biến động kỳ vọng ±8.6 điểm.",
+      "Đối với Nasdaq, chỉ số tiếp tục chịu lực cản lớn nhất từ Đồng USD -7.06, Khẩu vị rủi ro -2.42 và Độ rộng thị trường -1.77.",
+      "Về quyền chọn, QQQ đối mặt rủi ro biến động khi Net GEX âm -18 triệu, thị giá 640.57 thấp hơn Gamma Flip 642.1, dao động giữa Put Wall 600.0 và Call Wall 660.0 với biên độ kỳ vọng ±10.3 điểm.",
+      "Tín hiệu đồng pha giảm cảnh báo phiên tới có năm mươi phần trăm xác suất giằng co nghiêng giảm, ba mươi phần trăm tiếp đà điều chỉnh và hai mươi phần trăm hồi phục kỹ thuật.",
+      "Nhà đầu tư nên thận trọng quan sát các mốc hỗ trợ và theo dõi KenvinZone cùng AURORA để cập nhật phân tích định lượng mới nhất."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
