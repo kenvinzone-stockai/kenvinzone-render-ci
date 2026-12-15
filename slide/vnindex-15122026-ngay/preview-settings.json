@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-15122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt phiên tại 1658,86 điểm, tiếp tục giằng co dưới toàn bộ hệ thống EMA khung ngày.",
+    "Thứ Ba ngày 15/12, điểm KenvinZone giảm từ 48 điểm buổi sáng xuống 45 điểm buổi chiều, giữ nhãn Theo dõi.",
+    "Phiên sáng chỉ số test vùng 1652 đến 1662 trong trạng thái vol ratio chỉ đạt 0,37 cực kỳ ảm đạm.",
+    "Báo cáo sáng đặt ranh giới hỗ trợ then chốt tại 1652,12 và vô hiệu nếu thủng tiếp 1646,6.",
+    "Chiều nay mốc 1652 vẫn được giữ nhưng chỉ số bị kẹp chặt dưới EMA20 tại 1674,44.",
+    "Về thành phần, Kỹ thuật giảm hai điểm, Sector giảm một điểm, đưa tổng điểm lùi về 45.",
+    "RSI khung ngày đạt 42,58 cùng MACD hist 2,16 phản ánh đà rơi chững lại nhưng xu hướng vẫn yếu.",
+    "Khung 15 phút đang nén chặt trong dải Bollinger Bands, mốc swing low 1654,36 là ngưỡng quyết định.",
+    "Kịch bản nghiêng 40% breakdown về 1640–1646, 30% bứt phá lên 1674–1680 và 30% tiếp tục đi ngang.",
+    "Nhà đầu tư nên hạ margin, chưa mở mua mới và hẹn gặp lại anh em trong bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt phiên tại 1658,86 điểm, tiếp tục giằng co dưới toàn bộ hệ thống EMA khung ngày.",
+      "Thứ Ba ngày 15/12, điểm KenvinZone giảm từ 48 điểm buổi sáng xuống 45 điểm buổi chiều, giữ nhãn Theo dõi.",
+      "Phiên sáng chỉ số test vùng 1652 đến 1662 trong trạng thái vol ratio chỉ đạt 0,37 cực kỳ ảm đạm.",
+      "Báo cáo sáng đặt ranh giới hỗ trợ then chốt tại 1652,12 và vô hiệu nếu thủng tiếp 1646,6.",
+      "Chiều nay mốc 1652 vẫn được giữ nhưng chỉ số bị kẹp chặt dưới EMA20 tại 1674,44.",
+      "Về thành phần, Kỹ thuật giảm hai điểm, Sector giảm một điểm, đưa tổng điểm lùi về 45.",
+      "RSI khung ngày đạt 42,58 cùng MACD hist 2,16 phản ánh đà rơi chững lại nhưng xu hướng vẫn yếu.",
+      "Khung 15 phút đang nén chặt trong dải Bollinger Bands, mốc swing low 1654,36 là ngưỡng quyết định.",
+      "Kịch bản nghiêng 40% breakdown về 1640–1646, 30% bứt phá lên 1674–1680 và 30% tiếp tục đi ngang.",
+      "Nhà đầu tư nên hạ margin, chưa mở mua mới và hẹn gặp lại anh em trong bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}

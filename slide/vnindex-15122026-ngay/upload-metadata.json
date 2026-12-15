@@ -1,0 +1,27 @@
+{
+  "youtube": {
+    "title": "Nhìn lại chỉ số kỹ thuật, dòng tiền và kịch bản hướng đi chỉ số chứng khoán VNINDEX ngày 15/12",
+    "description": "Phân tích kỹ thuật chuyên sâu chỉ số VNINDEX phiên giao dịch ngày 15/12/2026 từ hệ thống KenvinZone Analytics 📊\n\n📌 HÀNH TRÌNH CẢ NGÀY:\n- Phiên sáng (11:01): Điểm KenvinZone đạt 48/100, thanh khoản rất thấp với Vol ratio vỏn vẹn 0,37. Giá dao động quanh 1658, test hỗ trợ 1652,12.\n- Phiên chiều (15:01): Điểm KenvinZone tụt nhẹ về 45/100, thanh khoản cải thiện lên Vol ratio 0,68 nhưng vẫn ở mức thấp. Giá đóng cửa 1658,86, nằm dưới toàn bộ các đường EMA D1.\n\n🎯 5 THÀNH PHẦN ĐIỂM SỐ:\n- Kỹ thuật: 12/30 (giảm 2 điểm so với sáng)\n- Timing: 8/20 (đi ngang)\n- Dòng tiền: 9/20 (đi ngang)\n- Sector: 6/15 (giảm 1 điểm)\n- Rủi ro: 10/15 (đi ngang)\n\n📈 PHÂN TÍCH ĐA KHUNG THỜI GIAN:\n- W1: EMA Full Bullish nhưng RSI và MACD đã chuyển tín hiệu cảnh báo suy yếu đà tăng dài hạn.\n- 3D: EMA Mixed, tiếp tục nhịp điều chỉnh trung hạn sau sóng tăng.\n- D1: Full Bearish, giá 1658,86 nằm dưới EMA20 (1674,44), EMA50 (1704,82), EMA200 (1737,98). RSI ở mức 42,58; MACD hist dương nhẹ 2,16.\n- M15: Trạng thái Range/Neutral, Bollinger Bands đang nén chặt (squeeze) chuẩn bị bung nến định hướng.\n\n📍 VÙNG GIÁ QUAN TRỌNG CHỐT PHIÊN:\n- Kháng cự: 1664,74 (Swing high) ➔ 1674,44 (EMA20 D1) ➔ 1704,82 (EMA50 D1)\n- Hỗ trợ: 1654,36 (Swing low then chốt) ➔ 1646,6 (Đáy phiên trước) ➔ 1640\n\n📋 MA TRẬN KỊCH BẢN PHIÊN TỚI:\n- KB1 (40%): Breakdown dưới 1654,36 kèm volume bán xác nhận, chỉ số lùi về vùng 1640–1646.\n- KB2 (30%): Breakout vượt 1664,74 với thanh khoản đột biến, hồi phục kiểm định EMA20 vùng 1674–1680.\n- KB3 (30% - suy luận): Tiếp tục giằng co tích lũy trong biên độ nén hẹp 1654–1665.\n\n💡 KẾ HOẠCH HÀNH ĐỘNG:\n- Vị thế mới: Chưa mở mua mới khi cấu trúc D1 vẫn bearish và thanh khoản yếu.\n- Đang nắm giữ: Quản trị rủi ro chặt chẽ, đặt stop loss dưới 1654,36, tuyệt đối không gồng lỗ.\n- Margin: Chủ động hạ tỷ trọng vay để bảo toàn vốn.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Video và nội dung phân tích dựa trên dữ liệu kỹ thuật tự động từ KenvinZone, chỉ mang tính chất tham khảo, KHÔNG phải lời khuyên đầu tư tài chính. Nhà đầu tư tự chịu trách nhiệm với quyết định giải ngân của mình.\n\n🔔 Đừng quên bấm Like, Đăng ký kênh và Hẹn anh em trong bản tin ngày mai!\n\n#giaimachungkhoan #kechuyenchungkhoan #xuhuongchungkhoan #vnindex #chungkhoan #phantichkythuat",
+    "tags": [
+      "vnindex",
+      "chứng khoán",
+      "chungkhoan",
+      "phân tích kỹ thuật",
+      "kenvinzone",
+      "kể chuyện chứng khoán",
+      "nhận định thị trường",
+      "vnindex hôm nay",
+      "đầu tư chứng khoán",
+      "chứng khoán hàng ngày",
+      "cổ phiếu",
+      "tín hiệu kỹ thuật"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "vnindex-daily",
+    "date": "15/12/2026"
+  }
+}
