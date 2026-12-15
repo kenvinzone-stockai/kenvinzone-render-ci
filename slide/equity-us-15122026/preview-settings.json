@@ -1,0 +1,42 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#7dd3fc",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "S&P 500 ghi nhận điểm Bias âm 12.6 và Nasdaq ở mức âm 9.8, phát đi tín hiệu đồng pha nghiêng về chiều giảm trên cả hai khung thời gian.",
+    "Với S&P 500, áp lực giảm điểm bị chi phối mạnh nhất bởi đồng USD âm 6.41 cùng khẩu vị rủi ro âm 3.46 và độ rộng thị trường âm 1.93 điểm.",
+    "Cấu trúc Gamma của SPY ghi nhận Net GEX âm 515 triệu với thị giá 697.43 nằm dưới Gamma Flip 703.49, dao động giữa Put Wall 690.0 và Call Wall 720.0 cùng biên độ kỳ vọng cộng trừ 8.1 điểm.",
+    "Bên phía Nasdaq, chỉ số tiếp tục suy yếu chủ yếu do sức ép từ đồng USD âm 7.06 và khẩu vị rủi ro suy giảm âm 2.42 điểm.",
+    "Về Gamma của QQQ, Net GEX âm 252 triệu và thị giá 631.8 nằm dưới Gamma Flip 640.53, kẹp giữa Put Wall 545.0 và Call Wall 655.0 với biến động kỳ vọng cộng trừ 9.9 điểm.",
+    "Do cả hai chỉ số đồng pha giảm, phiên tới thị trường nghiêng năm mươi phần trăm kịch bản giằng co giảm nhẹ, ba mươi phần trăm thủng sâu hỗ trợ và hai mươi phần trăm hồi phục kỹ thuật.",
+    "Nhà đầu tư nên kiên nhẫn quan sát các mốc hỗ trợ trọng yếu và đừng quên theo dõi KenvinZone cùng AURORA để nắm bắt cập nhật mới nhất."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "S&P 500 ghi nhận điểm Bias âm 12.6 và Nasdaq ở mức âm 9.8, phát đi tín hiệu đồng pha nghiêng về chiều giảm trên cả hai khung thời gian.",
+      "Với S&P 500, áp lực giảm điểm bị chi phối mạnh nhất bởi đồng USD âm 6.41 cùng khẩu vị rủi ro âm 3.46 và độ rộng thị trường âm 1.93 điểm.",
+      "Cấu trúc Gamma của SPY ghi nhận Net GEX âm 515 triệu với thị giá 697.43 nằm dưới Gamma Flip 703.49, dao động giữa Put Wall 690.0 và Call Wall 720.0 cùng biên độ kỳ vọng cộng trừ 8.1 điểm.",
+      "Bên phía Nasdaq, chỉ số tiếp tục suy yếu chủ yếu do sức ép từ đồng USD âm 7.06 và khẩu vị rủi ro suy giảm âm 2.42 điểm.",
+      "Về Gamma của QQQ, Net GEX âm 252 triệu và thị giá 631.8 nằm dưới Gamma Flip 640.53, kẹp giữa Put Wall 545.0 và Call Wall 655.0 với biến động kỳ vọng cộng trừ 9.9 điểm.",
+      "Do cả hai chỉ số đồng pha giảm, phiên tới thị trường nghiêng năm mươi phần trăm kịch bản giằng co giảm nhẹ, ba mươi phần trăm thủng sâu hỗ trợ và hai mươi phần trăm hồi phục kỹ thuật.",
+      "Nhà đầu tư nên kiên nhẫn quan sát các mốc hỗ trợ trọng yếu và đừng quên theo dõi KenvinZone cùng AURORA để nắm bắt cập nhật mới nhất."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
