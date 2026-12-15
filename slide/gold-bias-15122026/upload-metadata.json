@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "Vàng Bias Giảm Mạnh 15/12: Gamma Âm Khuếch Đại Rủi Ro",
+    "description": "📊 Bản tin Phân tích Định lượng Vàng ngày 15/12/2026 từ KenvinZone Analytics.\n\n🎯 ĐIỂM BIAS TỔNG THỂ\n• Điểm Bias: -16.60 / 100 (Chế độ: GIẢM MẠNH)\n• Diễn biến 3 phiên: 10/12 (-23.60) ➔ 11/12 (-22.50) ➔ 15/12 (-16.60)\n\n⚡ 6 LỰC KÉO ĐỊNH LƯỢNG\n• Áp lực USD: -13.26 điểm (Sức ép chủ đạo)\n• Dòng tiền & Xu hướng: -3.05 điểm\n• Lãi suất thực: -2.23 điểm\n• Yếu tố riêng của Vàng: -0.73 điểm\n• Thanh khoản M2: +3.07 điểm (Hỗ trợ)\n• Khẩu vị rủi ro: +2.36 điểm (Tín dụng ổn định, chưa có áp lực giải chấp)\n\n🔬 CẤU TRÚC GAMMA (GLD & XAUUSD)\n• Net GEX: -0.6 triệu USD (Gamma âm ➔ biến động bị khuếch đại)\n• Spot GLD: 335.36 (XAUUSD ≈ 3762.3) - Nằm dưới Gamma Flip\n• Gamma Flip: GLD 335.53 (≈ 3764.0)\n• Put Wall: GLD 336.0 (≈ 3770.0)\n• Call Wall: GLD 343.0 (≈ 3848.0)\n\n🎲 3 KỊCH BẢN PHIÊN TỚI\n1. Kịch bản cơ sở (55%): Giằng co dưới cản Put Wall 336.0 (≈ 3770.0), dao động hẹp quanh 335.36.\n2. Kịch bản giảm (30%): USD đè nặng, Gamma âm kích hoạt đà rơi sâu thủng mốc 335.\n3. Kịch bản hồi phục (15%): Vượt ngược lên trên Gamma Flip 335.53 (≈ 3764.0) để hướng lên Call Wall 343.0.\n\n🛡️ CHIẾN LƯỢC HÀNH ĐỘNG\n• Ưu tiên phòng thủ: Giữ tỷ trọng an toàn khi giá còn nằm dưới 336.0 GLD.\n• Điều kiện mua lại: Chờ đóng nến thuyết phục trên Gamma Flip 335.53.\n• Rủi ro cần tránh: Tránh bắt đáy vội vã trong vùng Gamma âm.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Bản tin phục vụ mục đích cung cấp dữ liệu định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#vang #gold #xauusd #giavang #phantichdinhluong #kenvinzone",
+    "tags": [
+      "vàng",
+      "gold",
+      "xauusd",
+      "giá vàng hôm nay",
+      "phân tích vàng",
+      "định lượng vàng",
+      "kenvinzone",
+      "aurora",
+      "bias vàng",
+      "gamma gex",
+      "đầu tư vàng",
+      "chiến lược vàng",
+      "thị trường vàng"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "gold-daily-bias",
+    "date": "15/12/2026"
+  }
+}
