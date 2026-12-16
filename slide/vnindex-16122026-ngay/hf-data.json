@@ -1,0 +1,256 @@
+{
+  "template": "vnindex-daily-hf",
+  "date": "16/12/2026",
+  "weekday": "Thứ Tư",
+  "handle": "@Kechuyen.Chungkhoan",
+  "score": 44,
+  "score_am": 54,
+  "status": "WATCHLIST — THEO DÕI",
+  "status_pct": "55%",
+  "cover": {
+    "eyebrow": "Chứng khoán hôm nay",
+    "title_lines": [
+      "Lùi về 1657",
+      "dưới hệ EMA"
+    ],
+    "sub_html": "Giảm <b>5</b> điểm từ sáng, cách EMA20 D1 <b>15,14</b> điểm",
+    "chips": [
+      {
+        "icon": "📉",
+        "label": "VNI",
+        "value": "1657,69"
+      },
+      {
+        "icon": "◎",
+        "label": "Score",
+        "value": "44"
+      },
+      {
+        "icon": "⚡",
+        "label": "EMA20",
+        "value": "−15,14",
+        "hot": true
+      }
+    ],
+    "cta": "Hồi phục hay tiếp tục giảm?"
+  },
+  "compare": [
+    {
+      "label": "Score",
+      "am": "54",
+      "pm": "44",
+      "delta": "−10",
+      "tone": "down"
+    },
+    {
+      "label": "Giá VNI",
+      "am": "1662,71",
+      "pm": "1657,69",
+      "delta": "−5,02",
+      "tone": "down"
+    },
+    {
+      "label": "Vol ratio",
+      "am": "1,56",
+      "pm": "0",
+      "delta": "ghi bằng 0",
+      "tone": "flat"
+    }
+  ],
+  "range_pill": "BIÊN 1653,75 – 1672,83 · thủng 1655,63 → về 1648–1653",
+  "journey": {
+    "axis": [
+      1645,
+      1680
+    ],
+    "path": [
+      {
+        "label": "Sáng 11:01",
+        "price": 1662.71
+      },
+      {
+        "label": "Chiều 15:01",
+        "price": 1657.69
+      }
+    ],
+    "resistance": {
+      "price": 1672.83,
+      "label": "Cản · EMA20 D1 1672,83"
+    },
+    "zone": {
+      "lo": 1655.63,
+      "hi": 1665.98,
+      "label": "Swing low 1655,63 · Cản 1665,98"
+    },
+    "am_card": {
+      "time": "11:01 · SÁNG",
+      "meta": "Score 54 · Vol ×1,56",
+      "text": "Giá <b>1662,71</b> nỗ lực test cản 1663 nhưng vẫn dưới toàn bộ EMA D1"
+    },
+    "warn_card": "Báo cáo sáng: thủng <b>1647,82</b> hoặc 1648,64 xác nhận tiếp diễn downtrend",
+    "pm_card": {
+      "time": "15:01 · CHIỀU",
+      "meta": "Score 44 · Vol ghi 0",
+      "text": "Chốt <b>1657,69</b> — Pin Bar M15 nảy yếu tại swing low 1655,63, chưa vượt cản"
+    },
+    "twist": "Điểm số sụt 10 điểm, nỗ lực hồi sáng tan biến khi giá lùi sâu dưới EMA20"
+  },
+  "subscores": [
+    {
+      "label": "Kỹ thuật",
+      "am": 14,
+      "pm": 12,
+      "max": 30
+    },
+    {
+      "label": "Timing",
+      "am": 10,
+      "pm": 8,
+      "max": 20
+    },
+    {
+      "label": "Dòng tiền",
+      "am": 13,
+      "pm": 8,
+      "max": 20
+    },
+    {
+      "label": "Sector",
+      "am": 8,
+      "pm": 6,
+      "max": 15
+    },
+    {
+      "label": "Rủi ro",
+      "am": 9,
+      "pm": 10,
+      "max": 15
+    }
+  ],
+  "subscore_note": "Dòng tiền −5, Kỹ thuật −2, Timing −2, Sector −2, Rủi ro +1 → tổng −10",
+  "timeframes": [
+    {
+      "tf": "W1",
+      "name": "Tuần",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "Trend tăng nhưng RSI vào Bearish Zone, MACD suy yếu"
+    },
+    {
+      "tf": "3D",
+      "name": "3 ngày",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "RSI Bearish Zone · MACD Bearish · bước vào nhịp chỉnh"
+    },
+    {
+      "tf": "D1",
+      "name": "Ngày",
+      "trend": "bearish",
+      "badge": "Bearish",
+      "detail": "RSI <b>43,84 → 42,16</b> · MACD hist 2,51 → 2,19 · Below All EMAs"
+    },
+    {
+      "tf": "M15",
+      "name": "15 phút",
+      "trend": "bearish",
+      "badge": "Pin Bar",
+      "detail": "Pin Bar rút chân gần hỗ trợ nhưng volume thấp"
+    }
+  ],
+  "timeframe_note": "Cấu trúc D1 Full Bearish hoàn toàn áp đảo nhịp nảy ngắn hạn M15",
+  "levels": {
+    "axis": [
+      1645,
+      1740
+    ],
+    "price": 1657.69,
+    "price_label": "Giá chốt 1.657,69",
+    "items": [
+      {
+        "price": 1737.18,
+        "label": "EMA200 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1702.96,
+        "label": "EMA50 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1672.83,
+        "label": "EMA20 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1665.98,
+        "label": "Prev day high",
+        "kind": "res"
+      },
+      {
+        "price": 1655.63,
+        "label": "Swing low M15",
+        "kind": "sup",
+        "key": true
+      },
+      {
+        "price": 1653.75,
+        "label": "Low 20 bar",
+        "kind": "sup"
+      },
+      {
+        "price": 1648.64,
+        "label": "Prev day low",
+        "kind": "sup"
+      }
+    ],
+    "up": "Đóng D1 vượt dứt khoát 1672,83 kèm thanh khoản đột biến",
+    "down": "Thủng 1655,63 và 1648,64 → tiếp diễn đà giảm về 1640–1645"
+  },
+  "scenarios": [
+    {
+      "pct": 45,
+      "tone": "down",
+      "name": "Test EMA20 thất bại, tiếp tục giảm",
+      "desc": "Hồi lên <b>1665–1673</b> không qua EMA20 D1 <b>1672,83</b> → về <b>1648–1653</b>"
+    },
+    {
+      "pct": 35,
+      "tone": "flat",
+      "name": "Đi ngang tích lũy trong biên",
+      "desc": "Dao động tích lũy biên <b>1653–1667</b> với thanh khoản thấp"
+    },
+    {
+      "pct": 20,
+      "tone": "up",
+      "name": "Bứt phá lấy lại EMA20 D1 (suy luận)",
+      "desc": "Đóng nến vượt mạnh <b>1672,83</b> kèm volume bùng nổ"
+    }
+  ],
+  "actions": [
+    {
+      "tone": "urgent",
+      "title": "Chưa mở vị thế mới",
+      "desc": "Chờ giá đóng cửa vượt lại EMA20 D1 <b>1672,83</b> và volume xác nhận"
+    },
+    {
+      "tone": "positive",
+      "title": "Đang nắm giữ",
+      "desc": "Giữ tỷ trọng an toàn, đặt stop loss chặt dưới <b>1653,75</b>"
+    },
+    {
+      "tone": "urgent",
+      "title": "Margin",
+      "keyword": "HẠ MARGIN",
+      "desc": "Nên giảm tỷ lệ đòn bẩy, phòng ngừa rủi ro ép bán"
+    }
+  ],
+  "outro": {
+    "up": "D1 đóng cửa vượt rõ 1672,83 kèm volume tăng mở rộng",
+    "down": "Thủng swing low 1655,63 và prev day low 1648,64 — thesis vô hiệu",
+    "promise": "Hẹn anh em ở bản tin nhận định ngày mai",
+    "follow_handle": "@kenvinzone"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
