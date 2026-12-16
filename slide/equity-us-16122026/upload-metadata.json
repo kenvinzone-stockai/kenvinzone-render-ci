@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq Đồng Pha Giảm: Gamma SPY & QQQ Âm | Bản Tin Ngày",
+    "description": "📊 Bản tin Phân tích Định lượng Chứng khoán Mỹ - KenvinZone Analytics\n\nToàn cảnh phiên giao dịch ghi nhận sự đồng pha giảm mạnh giữa S&P 500 và Nasdaq:\n🔹 S&P 500: Bias ngày -16.6 (Tuần -12.5) | SPY Net GEX âm -639M, Spot 688.57 dưới Gamma Flip 698.04.\n🔹 Nasdaq: Bias ngày -12.8 (Tuần -7.8) | QQQ Net GEX âm -292M, Spot 626.53 dưới Gamma Flip 640.47.\nSức ép từ Đồng USD và tâm lý thu hẹp khẩu vị rủi ro đang tạo biến động lớn trong vùng Gamma âm.\n\n⚠️ LƯU Ý: Nội dung mang tính chất định lượng tham khảo, KHÔNG phải lời khuyên đầu tư.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "nhận định thị trường",
+      "kenvinzone",
+      "aurora",
+      "phân tích định lượng",
+      "quyền chọn",
+      "spy",
+      "qqq",
+      "net gex",
+      "gamma flip",
+      "đầu tư mỹ"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "16/12/2026"
+  }
+}
