@@ -1,0 +1,182 @@
+{
+  "template": "gold-daily-bias-hf",
+  "date": "17/12/2026",
+  "title_html": "BÁO CÁO NHANH VĨ MÔ<br/>&amp; BIAS NGÀY",
+  "eyebrow": "⚡ DAILY FLASH BIAS · VÀNG",
+  "date_prefix": "PHIÊN NGÀY",
+  "regime": "GIẢM GIÁ",
+  "score": -12.4,
+  "history": [
+    [
+      "15/12",
+      -16.6
+    ],
+    [
+      "16/12",
+      -16.0
+    ],
+    [
+      "17/12",
+      -12.4
+    ]
+  ],
+  "trend_tag": "Cải thiện 3 phiên liên tiếp",
+  "forces": [
+    {
+      "key": "usd",
+      "label": "Áp lực USD",
+      "value": -14.75,
+      "color": "#ef4444"
+    },
+    {
+      "key": "flows",
+      "label": "Dòng tiền & xu hướng",
+      "value": -3.41,
+      "color": "#f87171"
+    },
+    {
+      "key": "gold_spec",
+      "label": "Yếu tố riêng của Vàng",
+      "value": -0.69,
+      "color": "#fb923c"
+    },
+    {
+      "key": "rates",
+      "label": "Lãi suất thực",
+      "value": 3.93,
+      "color": "#4ade80"
+    },
+    {
+      "key": "m2",
+      "label": "Thanh khoản M2",
+      "value": 2.91,
+      "color": "#38bdf8"
+    },
+    {
+      "key": "risk",
+      "label": "Khẩu vị rủi ro",
+      "value": 2.46,
+      "color": "#c084fc"
+    }
+  ],
+  "stress": "Khẩu vị rủi ro ổn định · tín dụng chưa căng",
+  "gamma": {
+    "axis": [
+      325,
+      360
+    ],
+    "net_gex_m": 0.0,
+    "call": {
+      "gld": 353.0,
+      "xau": 3896.0
+    },
+    "flip": {
+      "gld": 334.82,
+      "xau": 3695.0
+    },
+    "spot": {
+      "gld": 335.09,
+      "xau": 3698.1
+    },
+    "put": {
+      "gld": 337.0,
+      "xau": 3719.0
+    }
+  },
+  "scenarios": [
+    {
+      "key": "s_base",
+      "pct": 58,
+      "color": "#fbbf24",
+      "name": "Tích lũy quanh Flip",
+      "desc": "Dao động quanh Gamma Flip <b>334.82</b> (≈<b>3695.0</b>) đến Put Wall <b>337.0</b> (≈<b>3719.0</b>)"
+    },
+    {
+      "key": "s_down",
+      "pct": 26,
+      "color": "#f87171",
+      "name": "Thủng mốc Flip",
+      "desc": "USD duy trì áp lực cao, mất <b>334.82</b> (≈<b>3695.0</b>) rơi vào vùng Gamma âm"
+    },
+    {
+      "key": "s_up",
+      "pct": 16,
+      "color": "#4ade80",
+      "name": "Hồi phục kỹ thuật",
+      "desc": "Bứt phá qua Put Wall <b>337.0</b> (≈<b>3719.0</b>) hướng lên Call Wall <b>353.0</b> (≈<b>3896.0</b>)"
+    }
+  ],
+  "actions": [
+    {
+      "icon": "⇆",
+      "color": "#fbbf24",
+      "title": "Thận trọng quan sát",
+      "desc": "Biên độ hẹp <b>334.82–337.0</b> GLD · ≈ <b>3695.0–3719.0</b> XAUUSD",
+      "keyword": "QUAN SÁT FLIP"
+    },
+    {
+      "icon": "▲",
+      "color": "#4ade80",
+      "title": "Điều kiện mua lại",
+      "desc": "Vượt dứt khoát Put Wall <b>337.0</b> (≈ <b>3719.0</b>) với volume xác nhận",
+      "keyword": "MUA KHI VƯỢT CẢN"
+    },
+    {
+      "icon": "▼",
+      "color": "#f87171",
+      "title": "Rủi ro cần tránh",
+      "desc": "Thủng Gamma Flip <b>334.82</b> (≈ <b>3695.0</b>) kích hoạt bán tháo",
+      "keyword": "CHẶN LỖ FLIP"
+    }
+  ],
+  "anchors": {
+    "score": "âm mười hai phẩy bốn",
+    "trend": "thu hẹp đà giảm",
+    "regime": "Giảm Giá",
+    "usd": "áp lực USD",
+    "flows": "dòng tiền âm",
+    "gold_spec": "yếu tố riêng",
+    "counterweight": "Lực đỡ",
+    "rates": "lãi suất thực",
+    "m2": "thanh khoản M2",
+    "risk": "khẩu vị rủi ro",
+    "stress": "tín dụng ổn định",
+    "gex": "Net GEX dương",
+    "gex_value": "kìm nén",
+    "spot": "GLD 335.09",
+    "spot_xau": "3698.1",
+    "flip": "Gamma Flip 334.82",
+    "put": "Put Wall 337.0",
+    "call": "Call Wall 353.0",
+    "vol": "biến động co lại",
+    "s_base": "năm mươi tám phần trăm",
+    "s_down": "hai mươi sáu phần trăm",
+    "s_up": "mười sáu phần trăm",
+    "act_neutral": "quan sát quanh Flip",
+    "act_buy": "vượt 337.0",
+    "aurora": "AURORA",
+    "follow": "KenvinZone"
+  },
+  "sfx_ticks": [
+    "usd",
+    "flows",
+    "gold_spec",
+    "rates",
+    "m2",
+    "risk",
+    "spot",
+    "flip",
+    "put",
+    "call",
+    "s_base",
+    "s_down",
+    "s_up"
+  ],
+  "sfx_impacts": [
+    "score",
+    "gex"
+  ],
+  "audio_offset": 1.0,
+  "outro_hold": 3.6,
+  "stress_note_html": "✅ Khẩu vị rủi ro và thanh khoản M2 đều <b>dương</b>, hệ thống tín dụng ổn định, lực bán chủ yếu đến từ sức ép đồng USD"
+}

@@ -5088,3 +5088,74 @@ Final video (HyperFrames): /home/runner/work/kenvinzone-render-ci/kenvinzone-ren
   Đăng lên kênh: Kenvin Trading Zone (UCbUOkCbABZqsT1XmViIk1SA)
 {"ok": true, "platform": "youtube", "project": "equity-us-17122026", "video_id": "iLs7qGrC8lY", "url": "https://youtu.be/iLs7qGrC8lY", "studio_url": "https://studio.youtube.com/video/iLs7qGrC8lY/edit", "privacyStatus": "private", "message": "Uploaded to YouTube. Review in YouTube Studio before publishing.", "channel_id": "UCbUOkCbABZqsT1XmViIk1SA", "channel_title": "Kenvin Trading Zone", "channel_group": "kenvinzone"}
   Xong: https://youtu.be/iLs7qGrC8lY
+=== DECK: gold-bias-17122026 | template=gold-daily-bias-hf | preset giọng=giai-ma-nganh ===
+  Đã tái tạo config/tts.json (giọng clone).
+  Kênh đích: @kenvinzone (nhóm dòng video: kenvinzone)
+  Đã tái tạo config/social-upload.json từ secret.
+=== [0/3] Cổng QA (zero-credit) ===
+  [captions] Khong co word timing tu whisper -> chia deu theo so tu.
+QA gold-bias-17122026 [gold-daily-bias-hf]: 15 khung · 2 lỗi · 0 cảnh báo → /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/gold-bias-17122026/output/qa
+  LỖI      OVERLAP 「VÙNG GAMMA ÂM」 ⟂ 「GAMMA FLIP」 — gamma / gamma @ gamma@0.92
+  LỖI      OVERLAP 「VÙNG GAMMA ÂM」 ⟂ 「GLD 334.82」 — gamma / gamma @ gamma@0.92
+  [phát âm] đã áp từ điển phiên âm cho giọng đọc (chữ hiển thị giữ nguyên).
+=== [1/3] Tạo giọng đọc (gemini) ===
+Full voiceover 49.22s · 25 quãng lặng · 6 dòng
+  ranh 1: ước   8.01s → lặng 7.12–7.68 (0.56s) cắt 7.40s
+  ranh 2: ước  16.12s → lặng 14.50–15.04 (0.54s) cắt 14.77s
+  ranh 3: ước  24.39s → lặng 22.07–22.67 (0.60s) cắt 22.37s
+  ranh 4: ước  32.62s → lặng 33.77–34.38 (0.61s) cắt 34.08s
+  ranh 5: ước  40.96s → lặng 40.80–41.36 (0.55s) cắt 41.08s
+  → snap được 5/5 ranh giới vào quãng lặng
+Slide 1:    0.00s →    7.40s  = 7.40s  -> line_0.mp3
+Slide 2:    7.40s →   14.77s  = 7.37s  -> line_1.mp3
+Slide 3:   14.77s →   22.37s  = 7.60s  -> line_2.mp3
+Slide 4:   22.37s →   34.08s  = 11.71s  -> line_3.mp3
+Slide 5:   34.08s →   41.08s  = 7.00s  -> line_4.mp3
+Slide 6:   41.08s →   49.22s  = 8.14s  -> line_5.mp3
+Concatenated voiceover: 49.22s -> /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/gold-bias-17122026/output/voiceover_concat.mp3
+Voice: Gemini gemini-2.5-flash-preview-tts / auto-clone
+Style: MC tài chính trẻ, nhiều năng lượng, kể chuyện cuốn hút như narrator phim tài liệ...
+Sending full script to Gemini TTS: 6 slides, 799 chars
+Full Gemini TTS saved: /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/gold-bias-17122026/output/gemini_full_voiceover.mp3
+
+=== Splitting full Gemini TTS voiceover ===
+=== [2/3] Render HyperFrames (30fps đầy đủ) ===
+=== HyperFrames (gold-daily-bias-hf): dung project tai /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/gold-bias-17122026/output/hf ===
+  [captions] Khong co word timing tu whisper -> chia deu theo so tu.
+=== HyperFrames: dung composition tu hf-data.json ===
+  [anchor] 'neutral' (None) not heard -> default position
+  [anchor] 'gold_spec' ('yếu tố riêng') not heard -> default position
+  [anchor] 'spot_xau' ('3698.1') not heard -> default position
+  [anchor] 'call' ('Call Wall 353.0') not heard -> default position
+  [anchor] 'vol' ('biến động co lại') not heard -> default position
+TOTAL 53.82 scenes [('hook', 0.0, 8.399), ('forces', 8.399, 14.968), ('gamma', 23.367, 11.71), ('scen', 35.077, 7.003), ('cta', 42.08, 11.74), ('captions', 0, 53.82)]
+=== HyperFrames: render tung khung hinh (53.8s video) ===
+  Trinh duyet render: /home/runner/.cache/ms-playwright/chromium_headless_shell-1259/chrome-headless-shell-linux64/chrome-headless-shell
+  ◆  Rendering hf → /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/gold-bias-17122026/output/final_video.hf.mp4
+     30fps · high · auto workers (4 cores detected)
+     GPU: browser GPU (auto-detect)
+  [?25l│
+  ◒  Checking browser...
+  [1G[J◇  Browser: env
+  [?25h
+    Lint: 1 error(s), 0 warning(s) — run with --lint-verbose for full output.
+    Continuing render despite lint issues. Use --strict to block errors.
+  HyperFrames render 5%
+  HyperFrames render 20%
+  [WARN] [Render] Measured slow frame capture during auto-worker calibration. {"renderJobId":"c4679cb0-7e5b-4408-99df-ca0de75fffac","multiplier":3.25,"p95Ms":1948,"sampledFrames":[0,403,807,1211,1614]}
+  HyperFrames render 30%
+  HyperFrames render 40%
+  HyperFrames render 50%
+  HyperFrames render 60%
+  HyperFrames render 70%
+  HyperFrames render 80%
+  HyperFrames render 90%
+  ◇  /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/gold-bias-17122026/output/final_video.hf.mp4
+     15.1 MB · 53.8s video · rendered in 5m 15.1s
+     beginframe capture · software gpu · compile 1.8s · extract 0.0s · audio 3.3s · probe 0.3s · setup 5.4s · capture 5m 4.0s · encode (during capture) 5m 4.0s · assemble 0.6s
+Final video (HyperFrames): /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/gold-bias-17122026/output/final_video.mp4
+  Video: /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/gold-bias-17122026/output/final_video.mp4
+=== [3/3] Upload YouTube (privacy=private) ===
+  Đăng lên kênh: Kenvin Trading Zone (UCbUOkCbABZqsT1XmViIk1SA)
+{"ok": true, "platform": "youtube", "project": "gold-bias-17122026", "video_id": "eKsZ8HhDlAw", "url": "https://youtu.be/eKsZ8HhDlAw", "studio_url": "https://studio.youtube.com/video/eKsZ8HhDlAw/edit", "privacyStatus": "private", "message": "Uploaded to YouTube. Review in YouTube Studio before publishing.", "channel_id": "UCbUOkCbABZqsT1XmViIk1SA", "channel_title": "Kenvin Trading Zone", "channel_group": "kenvinzone"}
+  Xong: https://youtu.be/eKsZ8HhDlAw
