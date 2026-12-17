@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-17122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt phiên giảm xuống 1648,08, áp lực bán đa khung đè chỉ số nằm dưới toàn bộ các đường trung bình.",
+    "Thứ Năm ngày 17/12, điểm KenvinZone nhích nhẹ từ 41 lên 43 điểm, giữ nguyên khuyến nghị TRÁNH VÀO MỚI.",
+    "Buổi sáng, chỉ số rơi về 1650,37 khi thanh khoản èo uột với khối lượng chỉ đạt 0,56 lần trung bình.",
+    "Ranh giới then chốt đặt ra tại 1647, nếu đánh mất cùng áp lực bán tăng mạnh sẽ kích hoạt nhịp rơi sâu.",
+    "Sang phiên chiều, thị trường đóng cửa tại 1648,08, mốc 1647 tạm thời đứng vững nhưng vẫn cách EMA20 hơn hai mươi hai điểm.",
+    "Về cấu trúc, kỹ thuật cộng hai điểm trong khi bốn nhóm còn lại đi ngang, kéo điểm tổng tăng hai điểm.",
+    "RSI ngày lùi về 39,75, khoảng cách MACD hist co lại còn 1,68, cảnh báo đà giảm tuần và ba ngày đang lan rộng.",
+    "Khung 15 phút xuất hiện nến pin bar rút chân nhưng thanh khoản chỉ ở mức bình thường, cần canh sát đáy 1647,36.",
+    "Phiên tới xác suất 45% thủng hỗ trợ dò về 1625–1635; 35% hồi phục kỹ thuật lên 1655–1666; 20% bứt phá lấy lại EMA20.",
+    "Nhà đầu tư tuyệt đối chưa mở vị thế mới, ưu tiên hạ margin bảo toàn vốn và hẹn gặp lại anh em trong bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt phiên giảm xuống 1648,08, áp lực bán đa khung đè chỉ số nằm dưới toàn bộ các đường trung bình.",
+      "Thứ Năm ngày 17/12, điểm KenvinZone nhích nhẹ từ 41 lên 43 điểm, giữ nguyên khuyến nghị TRÁNH VÀO MỚI.",
+      "Buổi sáng, chỉ số rơi về 1650,37 khi thanh khoản èo uột với khối lượng chỉ đạt 0,56 lần trung bình.",
+      "Ranh giới then chốt đặt ra tại 1647, nếu đánh mất cùng áp lực bán tăng mạnh sẽ kích hoạt nhịp rơi sâu.",
+      "Sang phiên chiều, thị trường đóng cửa tại 1648,08, mốc 1647 tạm thời đứng vững nhưng vẫn cách EMA20 hơn hai mươi hai điểm.",
+      "Về cấu trúc, kỹ thuật cộng hai điểm trong khi bốn nhóm còn lại đi ngang, kéo điểm tổng tăng hai điểm.",
+      "RSI ngày lùi về 39,75, khoảng cách MACD hist co lại còn 1,68, cảnh báo đà giảm tuần và ba ngày đang lan rộng.",
+      "Khung 15 phút xuất hiện nến pin bar rút chân nhưng thanh khoản chỉ ở mức bình thường, cần canh sát đáy 1647,36.",
+      "Phiên tới xác suất 45% thủng hỗ trợ dò về 1625–1635; 35% hồi phục kỹ thuật lên 1655–1666; 20% bứt phá lấy lại EMA20.",
+      "Nhà đầu tư tuyệt đối chưa mở vị thế mới, ưu tiên hạ margin bảo toàn vốn và hẹn gặp lại anh em trong bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
