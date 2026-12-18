@@ -1,0 +1,29 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq: Đồng pha chịu áp lực | Bias ngày SPX -13.5 Nasdaq -4.6",
+    "description": "📊 Phân tích định lượng S&P 500 và Nasdaq hôm nay từ KenvinZone Analytics:\n\n🔹 S&P 500 (SPX): Bias ngày -13.5 (Giảm), Bias tuần -17.1. Cấu trúc SPY Net GEX âm -4937M, Spot 696.15 nằm dưới Gamma Flip 718.34.\n🔹 Nasdaq 100 (QQQ): Bias ngày -4.6 (Trung lập), Bias tuần -10.9. QQQ Net GEX âm -4034M, Spot 638.94 dưới Gamma Flip 659.09.\n🔹 Trạng thái: Đồng pha giảm áp lực tiếp diễn từ tuần sang ngày dưới sức ép mạnh từ đồng USD.\n\n⚠️ Lưu ý: Nội dung chỉ mang tính chất tham khảo dữ liệu định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "spy",
+      "qqq",
+      "gamma",
+      "net gex",
+      "put wall",
+      "call wall",
+      "gamma flip",
+      "phân tích định lượng",
+      "kenvinzone",
+      "aurora",
+      "nhận định thị trường"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "18/12/2026"
+  }
+}
