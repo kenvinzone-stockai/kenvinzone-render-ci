@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-18122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt phiên cuối tuần tại 1643,04, dù bật hồi hai mươi sáu điểm từ đáy nhưng vẫn đóng cửa dưới tham chiếu.",
+    "Thứ Sáu ngày 18/12, điểm KenvinZone giảm từ 48 buổi sáng xuống 43 buổi chiều, giữ nguyên trạng thái Watchlist.",
+    "Buổi sáng, thị trường neo tại 1655,81 với thanh khoản thấp khi tỷ lệ volume chỉ đạt 0,81.",
+    "Báo cáo sáng xác định vùng hỗ trợ 1640,92 cần được giữ vững để tránh kích hoạt nhịp bán tháo.",
+    "Sang phiên chiều, áp lực bán ép chỉ số thủng đáy về 1616,95 trước khi lực cầu kéo giật ngược lên 1643,04 nhưng vẫn dưới EMA20.",
+    "Về điểm số, kỹ thuật trừ bốn, dòng tiền cộng một, ngành và rủi ro đều trừ một khiến tổng điểm lùi năm bước.",
+    "RSI khung ngày hạ về 38,29, MACD hist dương nhẹ 1,08 trong khi đồ thị tuần và ba ngày tiếp tục suy yếu động lượng.",
+    "Khung 15 phút xuất hiện nến Doji quá bán có thanh khoản đỡ giá, tuy nhiên swing high 1656,75 vẫn là cản ngắn hạn.",
+    "Xác suất phiên tới chia đều 40% tiếp diễn hồi phục lên 1659–1667, 40% là bẫy tăng giá quay về 1600–1611, và 20% giằng co.",
+    "Nhà đầu tư nên ưu tiên hạ margin, tận dụng nhịp hồi để cơ cấu và hẹn gặp lại anh em ở bản tin tổng hợp thứ Hai tuần sau."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt phiên cuối tuần tại 1643,04, dù bật hồi hai mươi sáu điểm từ đáy nhưng vẫn đóng cửa dưới tham chiếu.",
+      "Thứ Sáu ngày 18/12, điểm KenvinZone giảm từ 48 buổi sáng xuống 43 buổi chiều, giữ nguyên trạng thái Watchlist.",
+      "Buổi sáng, thị trường neo tại 1655,81 với thanh khoản thấp khi tỷ lệ volume chỉ đạt 0,81.",
+      "Báo cáo sáng xác định vùng hỗ trợ 1640,92 cần được giữ vững để tránh kích hoạt nhịp bán tháo.",
+      "Sang phiên chiều, áp lực bán ép chỉ số thủng đáy về 1616,95 trước khi lực cầu kéo giật ngược lên 1643,04 nhưng vẫn dưới EMA20.",
+      "Về điểm số, kỹ thuật trừ bốn, dòng tiền cộng một, ngành và rủi ro đều trừ một khiến tổng điểm lùi năm bước.",
+      "RSI khung ngày hạ về 38,29, MACD hist dương nhẹ 1,08 trong khi đồ thị tuần và ba ngày tiếp tục suy yếu động lượng.",
+      "Khung 15 phút xuất hiện nến Doji quá bán có thanh khoản đỡ giá, tuy nhiên swing high 1656,75 vẫn là cản ngắn hạn.",
+      "Xác suất phiên tới chia đều 40% tiếp diễn hồi phục lên 1659–1667, 40% là bẫy tăng giá quay về 1600–1611, và 20% giằng co.",
+      "Nhà đầu tư nên ưu tiên hạ margin, tận dụng nhịp hồi để cơ cấu và hẹn gặp lại anh em ở bản tin tổng hợp thứ Hai tuần sau."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
