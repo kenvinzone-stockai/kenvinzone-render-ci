@@ -1,0 +1,228 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "20/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Duy Khánh",
+    "headline": "Nvidia kéo chứng khoán Mỹ bứt phá, Dow Jones tăng tới hơn 1.000 điểm",
+    "date": "18/12/2026",
+    "url": "https://moneyf.vn/nvidia-keo-chung-khoan-my-but-pha-dow-jones-tang-t-qk6zgwha"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "sector_radar",
+    "stamp": "DOW JONES +1.057 ĐIỂM",
+    "stamp_tone": "green",
+    "title_key": "1.000 ĐIỂM",
+    "visual": {
+      "items": [
+        {
+          "label": "Nvidia +11,9%"
+        },
+        {
+          "label": "Bán dẫn +8,7%"
+        },
+        {
+          "label": "Dow Jones +2,2%"
+        },
+        {
+          "label": "S&P 500 +3,2%"
+        }
+      ]
+    },
+    "title_lines": [
+      "NVIDIA KÉO PHỐ WALL",
+      "BÙNG NỔ 1.000 ĐIỂM"
+    ],
+    "sub": "Cổ phiếu công nghệ đưa Phố Wall tăng mạnh nhất nhiều tháng",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "Nvidia +11,9%",
+        "tone": "up"
+      },
+      {
+        "icon": "↗",
+        "text": "Dow Jones +1.057đ",
+        "tone": "up"
+      },
+      {
+        "icon": "↘",
+        "text": "VIX -3,39đ",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Cổ phiếu Nvidia tăng vọt gần <mark>12%</mark>, châm ngòi cho phiên bùng nổ hơn <mark>1.000 điểm</mark> của chỉ số Dow Jones."
+  },
+  "s2": {
+    "title_lines": [
+      "Sắc xanh rực rỡ",
+      "trở lại Phố Wall"
+    ],
+    "stats": [
+      {
+        "value": 1057,
+        "decimals": 0,
+        "unit": "điểm",
+        "label": "Dow Jones tăng",
+        "badge": "+2,2%",
+        "tone": "up",
+        "beat": 1
+      },
+      {
+        "value": 4.1,
+        "decimals": 1,
+        "unit": "%",
+        "label": "Nasdaq bứt phá",
+        "badge": "Dẫn đầu",
+        "tone": "up",
+        "beat": 2
+      }
+    ],
+    "note": "Cả 11 nhóm ngành thuộc S&P 500 đều đồng loạt đóng cửa trong sắc xanh."
+  },
+  "s3": {
+    "title_lines": [
+      "Nhóm công nghệ",
+      "bật tăng mạnh mẽ"
+    ],
+    "mode": "bars",
+    "lead": "Tâm điểm dẫn dắt phiên giao dịch",
+    "bars": [
+      {
+        "label": "Nvidia",
+        "display": "+11,9%",
+        "value": 11.9,
+        "beat": 1
+      },
+      {
+        "label": "Chỉ số Chip SOX",
+        "display": "+8,7%",
+        "value": 8.7,
+        "beat": 2
+      },
+      {
+        "label": "Micron Tech",
+        "display": "+7,2%",
+        "value": 7.2,
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 15.7,
+      "suffix": "%",
+      "text": "Đà hồi phục của Nvidia chỉ sau 2 phiên",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển",
+      "và các tín hiệu"
+    ],
+    "cards": [
+      {
+        "big": "25 tỷ USD",
+        "title": "Đầu tư bán dẫn",
+        "text": "Micron công bố rót vốn mở rộng đóng gói chip tại New York."
+      },
+      {
+        "big": "160 mã",
+        "title": "Vẫn dò đáy mới",
+        "text": "Sàn Nasdaq vẫn ghi nhận 160 mã chạm đáy thấp nhất 52 tuần."
+      },
+      {
+        "big": "20,38",
+        "title": "Hạ nhiệt nỗi sợ",
+        "text": "Chỉ số đo lường biến động VIX giảm xuống đáy 2 tuần qua."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Tín hiệu thị trường",
+      "xanh - vàng - đỏ"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "ĐÈN XANH",
+        "title": "Bán dẫn dẫn dắt",
+        "text": "Dòng tiền lớn quay lại nhóm chip sau nhịp điều chỉnh sâu."
+      },
+      {
+        "color": "yellow",
+        "tag": "ĐÈN VÀNG",
+        "title": "Biến số Fed",
+        "text": "Giá nhập khẩu tăng khiến áp lực lãi suất vẫn còn bỏ ngỏ."
+      },
+      {
+        "color": "red",
+        "tag": "ĐÈN ĐỎ",
+        "title": "Áp lực báo cáo",
+        "text": "Micron quay đầu giảm 5% ngoài giờ sau khi công bố kết quả."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Tác động tới",
+      "chứng khoán Việt Nam"
+    ],
+    "chain": [
+      {
+        "title": "Hưởng lợi tâm lý",
+        "text": "Kích hoạt <b>tâm lý tích cực</b> cho nhóm cổ phiếu công nghệ",
+        "beat": 1
+      },
+      {
+        "title": "Khối ngoại thận trọng",
+        "text": "Khó tạo thành một <b>sóng tăng đồng thuận</b> ngay lập tức",
+        "beat": 2
+      },
+      {
+        "title": "Dòng tiền nội",
+        "text": "Dòng tiền nội sẽ tiếp tục <b>phân hóa chọn lọc</b>",
+        "beat": 2
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư F0",
+      "nên hành động gì?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Rà soát danh mục",
+        "text": "Tận dụng nhịp hồi phục để <b>cơ cấu danh mục</b> gọn gàng",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Giữ vốn an toàn",
+        "text": "Chủ động <b>quản trị vốn</b> với tỷ trọng tiền mặt hợp lý",
+        "beat": 2
+      },
+      {
+        "icon": "warn",
+        "title": "Kỷ luật tâm lý",
+        "text": "Kiên nhẫn quan sát và <b>tránh mua đuổi</b> giá cao",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Một phiên tăng nghìn điểm chưa thể khẳng định xu hướng dài hạn đã quay lại.",
+    "cta": "Theo dõi để giải mã những chuyển động dòng tiền tiếp theo"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
