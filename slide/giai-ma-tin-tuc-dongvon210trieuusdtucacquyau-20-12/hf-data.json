@@ -1,0 +1,222 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "20/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Hải Băng",
+    "headline": "Dòng vốn 210 triệu USD từ các quỹ đầu tư đã đổ vào chứng khoán Việt Nam sau nâng hạng",
+    "date": "19/12/2026",
+    "url": "https://moneyf.vn/dong-von-210-trieu-usd-tu-cac-quy-dau-tu-da-do-vao-k34h7581"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "vs_clash",
+    "stamp": "BƠM 210 TRIỆU USD",
+    "stamp_tone": "green",
+    "title_key": "210 TRIỆU USD",
+    "visual": {
+      "items": [
+        {
+          "label": "Quỹ chỉ số",
+          "value": "+210M USD",
+          "tone": "up"
+        },
+        {
+          "label": "Quỹ chủ động",
+          "value": "-40.000 tỷ",
+          "tone": "down"
+        }
+      ]
+    },
+    "title_lines": [
+      "KHỐI NGOẠI XẢ RÒNG",
+      "BƠM 210 TRIỆU USD?"
+    ],
+    "sub": "Bản chất thật của dòng vốn ngoại sau sự kiện nâng hạng",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "ETF +210 triệu USD",
+        "tone": "up"
+      },
+      {
+        "icon": "↘",
+        "text": "Bán ròng 40.000 tỷ",
+        "tone": "down"
+      },
+      {
+        "icon": "◆",
+        "text": "Nâng hạng kép",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Dù khối ngoại bán ròng lớn, các quỹ thụ động đã giải ngân thực tế <mark>210 triệu USD</mark> sau sự kiện nâng hạng."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "áp lực đến đâu?"
+    ],
+    "stats": [
+      {
+        "value": 133500,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Bán ròng từ đầu năm 2026",
+        "badge": "Lũy kế",
+        "tone": "red",
+        "beat": 1
+      },
+      {
+        "value": 40000,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Bán ròng sau ngày 22/9",
+        "badge": "Gần đây",
+        "tone": "gold",
+        "beat": 2
+      }
+    ],
+    "note": "Cần bóc tách cơ cấu từng nhóm thay vì chỉ nhìn con số tổng thể."
+  },
+  "s3": {
+    "title_lines": [
+      "Sự phân hóa",
+      "thể hiện ra sao?"
+    ],
+    "mode": "vs",
+    "lead": "Dòng tiền ngược chiều",
+    "vs": [
+      {
+        "label": "Quỹ chỉ số (ETF)",
+        "display": "+5.400 tỷ",
+        "tone": "up",
+        "note": "Giải ngân tự động sau nâng hạng",
+        "beat": 1
+      },
+      {
+        "label": "Quỹ chủ động",
+        "display": "-20.000 tỷ",
+        "tone": "down",
+        "note": "Dragon Capital, PYN cơ cấu",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 210,
+      "suffix": "tr USD",
+      "text": "Vốn ETF giải ngân thực tế",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển",
+      "giữa các dòng vốn?"
+    ],
+    "cards": [
+      {
+        "big": "5.400 tỷ",
+        "title": "Quỹ thụ động (ETF)",
+        "text": "Giải ngân 210 triệu USD tự động theo danh mục nâng hạng FTSE."
+      },
+      {
+        "big": "20.000 tỷ",
+        "title": "Quỹ chủ động",
+        "text": "Dragon Capital và PYN Elite bán cơ cấu, chiếm 50% đợt xả gần đây."
+      },
+      {
+        "big": "9.600 tỷ",
+        "title": "Giao dịch thỏa thuận",
+        "text": "Áp lực cục bộ từ thương vụ Masan và các ca riêng lẻ như PNJ."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Tín hiệu thị trường",
+      "cần phân biệt?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "ĐÈN XANH",
+        "title": "Vốn ETF nâng hạng",
+        "text": "Dòng tiền theo chỉ số giải ngân thực chất và mang tính dài hạn."
+      },
+      {
+        "color": "yellow",
+        "tag": "ĐÈN VÀNG",
+        "title": "Tái cơ cấu ngắn hạn",
+        "text": "Các quỹ chủ động chốt lời và thỏa thuận lớn gây rung lắc chỉ số."
+      },
+      {
+        "color": "red",
+        "tag": "ĐÈN ĐỎ",
+        "title": "Bán tháo theo đám đông",
+        "text": "Hoang mang vì số liệu bán ròng tổng thể mà bỏ qua định giá."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Bản chất phân hóa",
+      "đến từ đâu?"
+    ],
+    "chain": [
+      {
+        "title": "Cơ chế chỉ số",
+        "text": "Dòng vốn ETF <b>phân bổ tự động</b> theo chuẩn FTSE.",
+        "beat": 1
+      },
+      {
+        "title": "Chiến lược quỹ",
+        "text": "Các quỹ ngoại <b>chốt lời chủ động</b> để tái cấu trúc.",
+        "beat": 1
+      },
+      {
+        "title": "Kỳ vọng vĩ mô",
+        "text": "Động lực từ việc <b>nâng hạng tín nhiệm</b> quốc gia.",
+        "beat": 2
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Hành động gì",
+      "cho nhà đầu tư?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Đọc đúng dòng tiền",
+        "text": "Cần <b>nhìn vào cơ cấu</b> thay vì con số bán ròng tổng.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Chọn cổ phiếu chuẩn",
+        "text": "Ưu tiên <b>tập trung doanh nghiệp</b> minh bạch và vốn tốt.",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Kiểm soát tâm lý",
+        "text": "Cần <b>tránh tâm lý hoảng loạn</b> trước nhịp rung lắc ngắn.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Nâng hạng là hành trình dài hạn, dòng tiền thông minh luôn có lối đi riêng.",
+    "cta": "Bấm theo dõi KenvinZone để cập nhật góc nhìn thị trường"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
