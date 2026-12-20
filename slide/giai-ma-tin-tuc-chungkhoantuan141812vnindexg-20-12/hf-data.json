@@ -1,0 +1,211 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "20/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Bắc Nam",
+    "headline": "Chứng khoán tuần 14-18/12: VN-Index giảm 4 phiên liên tiếp, khối ngoại bán ròng gần 1.500 tỷ đồng",
+    "date": "19/12/2026",
+    "url": "moneyf.vn"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "NGOẠI BÁN 1.500 TỶ",
+    "stamp_tone": "red",
+    "title_key": "-16,77 ĐIỂM",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "VN-Index 4 phiên giảm",
+      "Bốc hơi -16,77 ĐIỂM"
+    ],
+    "sub": "Áp lực trụ lớn kéo lùi chỉ số, riêng dầu khí ngược dòng bứt phá",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "VN-Index -1,01%",
+        "tone": "down"
+      },
+      {
+        "icon": "↳",
+        "text": "Bán ròng ~1.500 tỷ",
+        "tone": "down"
+      },
+      {
+        "icon": "↗",
+        "text": "Dầu khí +3,9%",
+        "tone": "up"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Thị trường trải qua một tuần phân hóa gắt gao khi <mark>VN-Index giảm liền bốn phiên</mark>, khối ngoại tiếp tục xả ròng tạo áp lực lớn lên nhóm cổ phiếu đầu ngành."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh tuần qua",
+      "áp lực đến từ đâu?"
+    ],
+    "stats": [
+      {
+        "value": 16.77,
+        "decimals": 2,
+        "unit": "điểm",
+        "label": "Mức giảm cả tuần của VN-Index",
+        "badge": "-1,01%",
+        "tone": "red",
+        "beat": 1
+      },
+      {
+        "value": 1500,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Khối ngoại bán ròng trên hai sàn",
+        "badge": "Áp lực lớn",
+        "tone": "red",
+        "beat": 2
+      }
+    ],
+    "note": "VN-Index lùi về mốc 1.643,33 điểm với 4 phiên giảm liên tiếp cuối tuần."
+  },
+  "s3": {
+    "title_lines": [
+      "Hai thái cực",
+      "giữa HoSE và HNX"
+    ],
+    "mode": "vs",
+    "lead": "Trụ HoSE ghìm chân, HNX bứt phá",
+    "vs": [
+      {
+        "label": "VN-Index (HoSE)",
+        "display": "-1,01%",
+        "tone": "down",
+        "note": "Mất 16,77 điểm, trụ lớn chịu sức ép bán",
+        "beat": 1
+      },
+      {
+        "label": "HNX-Index (Hà Nội)",
+        "display": "+5,70%",
+        "tone": "up",
+        "note": "Tăng 12,92 điểm nhờ dòng tiền vốn hóa vừa",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 4,
+      "suffix": " phiên",
+      "text": "Chuỗi giảm liên tiếp của VN-Index",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Sự phân hóa",
+      "giữa các nhóm ngành"
+    ],
+    "cards": [
+      {
+        "big": "+3,9%",
+        "title": "Dầu khí ngược dòng",
+        "text": "BSR, PVD, OIL xanh mạnh; PVT và PVP kịch trần."
+      },
+      {
+        "big": "-1,4%",
+        "title": "Dịch vụ truyền thông",
+        "text": "VGI, FOX, VNZ đồng loạt lùi sâu dưới tham chiếu."
+      },
+      {
+        "big": "Rung lắc",
+        "title": "Công nghệ & Tiêu dùng",
+        "text": "FPT, ELC, PNJ, PET chịu áp lực chốt lời gia tăng."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Bức tranh cổ phiếu",
+      "đâu là điểm nhấn?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "BỨT PHÁ",
+        "title": "DAH tăng vọt +29,63%",
+        "text": "Bứt phá đỉnh cũ với thanh khoản vượt trung bình 20 phiên."
+      },
+      {
+        "color": "yellow",
+        "tag": "NÂNG ĐỠ",
+        "title": "BSR và BID kéo điểm",
+        "text": "Góp hơn hai điểm tăng bù đắp phần nào cho chỉ số chung."
+      },
+      {
+        "color": "red",
+        "tag": "LAO DỐC",
+        "title": "NRC giảm sâu -23,68%",
+        "text": "Kiểm định lại đáy cũ trong bối cảnh kỹ thuật suy yếu."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Ba tín hiệu",
+      "cần nhìn nhận rõ"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "<b>Dòng tiền dầu khí</b> bứt phá giúp thị trường không sập sâu.",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Nhiều mã chạm <b>vùng quá mua</b> ngắn hạn dễ xảy ra rung lắc.",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Khối ngoại xả và <b>áp lực bán trụ</b> lớn khiến chỉ số hụt hơi.",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Hành động nào",
+      "cho nhà đầu tư F0?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Hạn chế mua đuổi",
+        "text": "Tránh <b>mua đuổi giá xanh</b> ở các mã đã tăng nóng nhiều phiên.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Quản trị danh mục",
+        "text": "Nên chủ động <b>hạ bớt tỷ trọng</b> cổ phiếu yếu kém gãy nền giá.",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Giữ tính kỷ luật",
+        "text": "Ưu tiên <b>giữ tỷ trọng tiền</b> chờ thị trường tìm điểm cân bằng mới.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Thị trường phân hóa mạnh mở ra cơ hội riêng lẻ nhưng đòi hỏi quản trị rủi ro chặt chẽ.",
+    "cta": "Theo dõi KenvinZone để cập nhật chuyển động thị trường mỗi ngày"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
