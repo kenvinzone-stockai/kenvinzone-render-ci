@@ -1,0 +1,221 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "21/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Duy Khánh",
+    "headline": "Khối ngoại tiếp đà bán ròng, áp lực tập trung tại một cổ phiếu hàng không",
+    "date": "21/12/2026",
+    "url": "https://moneyf.vn/khoi-ngoai-tiep-da-ban-rong-ap-luc-tap-trung-tai-m-bbda4hn2"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "VJC BỊ XẢ 525 TỶ",
+    "stamp_tone": "red",
+    "title_key": "761 TỶ",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "Khối ngoại xả ròng",
+      "gần 761 TỶ đồng"
+    ],
+    "sub": "Áp lực rút vốn dồn mạnh vào một mã hàng không",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "VN-Index -24,67 điểm",
+        "tone": "down"
+      },
+      {
+        "icon": "↳",
+        "text": "VJC chiếm 70% đà bán",
+        "tone": "red"
+      },
+      {
+        "icon": "◆",
+        "text": "FPT, VNM ngược dòng",
+        "tone": "up"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Khối ngoại tiếp tục bán ròng <mark>761 tỷ đồng</mark> trên toàn thị trường, riêng cổ phiếu hàng không VJC đã chiếm tới <mark>gần 70%</mark> áp lực rút vốn."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "ảm đạm đến đâu?"
+    ],
+    "stats": [
+      {
+        "value": 761,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Bán ròng toàn thị trường",
+        "badge": "Tập trung HoSE",
+        "tone": "red",
+        "beat": 1
+      },
+      {
+        "value": 24.67,
+        "decimals": 2,
+        "unit": "điểm",
+        "label": "VN-Index điều chỉnh",
+        "badge": "-1,5%",
+        "tone": "down",
+        "beat": 2
+      }
+    ],
+    "note": "Độ rộng thị trường nghiêng hẳn về sắc đỏ với 258 mã giảm trên HoSE."
+  },
+  "s3": {
+    "title_lines": [
+      "Sự phân hóa",
+      "thể hiện ra sao?"
+    ],
+    "mode": "bars",
+    "lead": "Tâm điểm rút ròng và gom mua",
+    "bars": [
+      {
+        "label": "VJC",
+        "display": "-525 tỷ",
+        "value": -525,
+        "beat": 1
+      },
+      {
+        "label": "Nhóm Bank",
+        "display": "-345 tỷ",
+        "value": -345,
+        "beat": 1
+      },
+      {
+        "label": "FPT",
+        "display": "+114 tỷ",
+        "value": 114,
+        "beat": 2
+      },
+      {
+        "label": "VNM",
+        "display": "+100 tỷ",
+        "value": 100,
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 70,
+      "suffix": "%",
+      "text": "Tỷ trọng bán ròng toàn sàn đổ dồn vào VJC",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển",
+      "giữa các mảng?"
+    ],
+    "cards": [
+      {
+        "big": "-525 tỷ",
+        "title": "Áp lực tại VJC",
+        "text": "Chiếm gần bảy mươi phần trăm tổng giá trị khối ngoại bán ròng toàn phiên."
+      },
+      {
+        "big": "-345 tỷ",
+        "title": "Sức ép nhóm ngân hàng",
+        "text": "Bốn mã HDB, TCB, VCB và BID chịu lực rút vốn đồng loạt từ dòng tiền ngoại."
+      },
+      {
+        "big": "+214 tỷ",
+        "title": "Lực đỡ FPT và VNM",
+        "text": "Hai cổ phiếu đầu ngành duy trì sức hút nhưng chưa đủ sức cân lại lực xả lớn."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Chi tiết dòng tiền",
+      "ba sàn ra sao?"
+    ],
+    "lights": [
+      {
+        "color": "red",
+        "tag": "HOSE",
+        "title": "Tâm điểm bán ròng",
+        "text": "Rút ròng khoảng 765 tỷ đồng, tập trung nặng nề vào hàng không và ngân hàng."
+      },
+      {
+        "color": "yellow",
+        "tag": "HNX",
+        "title": "Cân bằng mong manh",
+        "text": "Bán ròng nhẹ 4 tỷ đồng, điểm sáng gom MBS và CEO đối trọng áp lực ở IDC."
+      },
+      {
+        "color": "green",
+        "tag": "UPCOM",
+        "title": "Ngược chiều gom mua",
+        "text": "Mua ròng 7,5 tỷ đồng, trong đó cổ phiếu OIL hút hơn 6 tỷ đồng vốn ngoại."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Tín hiệu thị trường",
+      "cần nhìn nhận gì?"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "Khối ngoại vẫn chọn lọc <b>gom cổ phiếu khỏe</b> như FPT và VNM.",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Đà bán tập trung cá biệt nên cần <b>quan sát phản ứng</b> của nhóm bank.",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Thanh khoản khớp lệnh thấp buộc ta <b>tránh bắt đáy vội</b> phiên giảm sâu.",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư",
+      "nên làm gì?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Quản trị danh mục",
+        "text": "Nhà đầu tư nên ưu tiên <b>giữ tỷ trọng an toàn</b> để bảo toàn vốn trước.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Tách bạch thông tin",
+        "text": "Cần xem lực bán VJC là cục bộ thay vì <b>hoảng loạn bán tháo</b> cổ phiếu khác.",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Kỷ luật giải ngân",
+        "text": "Hãy kiên nhẫn đứng ngoài và <b>chờ dòng tiền xác nhận</b> mới vào lệnh.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Bình tĩnh bóc tách dòng tiền giúp bạn không bị tâm lý đám đông cuốn đi.",
+    "cta": "Theo dõi để giải mã tin tiếp theo"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
