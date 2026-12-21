@@ -1,0 +1,40 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Điểm Bias Vàng tuần này rơi về âm mười lăm phẩy hai, tiếp tục ở trạng thái Giảm Mạnh sau nhịp sụt giảm.",
+    "Áp lực xả hàng bị chi phối bởi USD âm mười bốn phẩy ba mươi lăm cùng dòng tiền yếu.",
+    "Điểm tựa duy nhất là thanh khoản M2 dương hai phẩy chín lăm và khẩu vị rủi ro ổn định, tín dụng chưa căng thẳng.",
+    "Net GEX dương bốn phẩy ba triệu kìm nén giá GLD 333.99 trên Gamma Flip 331.32, giữa Put Wall 322.0 và Call Wall 363.0.",
+    "Dự báo tuần tới gồm năm mươi lăm phần trăm giằng co kìm nén, ba mươi phần trăm giảm sâu và mười lăm phần trăm hồi phục.",
+    "Nhà đầu tư nên giữ phòng thủ trong biên, chờ tín hiệu xác nhận mốc đảo chiều, hãy follow KenvinZone và AURORA."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Điểm Bias Vàng tuần này rơi về âm mười lăm phẩy hai, tiếp tục ở trạng thái Giảm Mạnh sau nhịp sụt giảm.",
+      "Áp lực xả hàng bị chi phối bởi USD âm mười bốn phẩy ba mươi lăm cùng dòng tiền yếu.",
+      "Điểm tựa duy nhất là thanh khoản M2 dương hai phẩy chín lăm và khẩu vị rủi ro ổn định, tín dụng chưa căng thẳng.",
+      "Net GEX dương bốn phẩy ba triệu kìm nén giá GLD 333.99 trên Gamma Flip 331.32, giữa Put Wall 322.0 và Call Wall 363.0.",
+      "Dự báo tuần tới gồm năm mươi lăm phần trăm giằng co kìm nén, ba mươi phần trăm giảm sâu và mười lăm phần trăm hồi phục.",
+      "Nhà đầu tư nên giữ phòng thủ trong biên, chờ tín hiệu xác nhận mốc đảo chiều, hãy follow KenvinZone và AURORA."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
