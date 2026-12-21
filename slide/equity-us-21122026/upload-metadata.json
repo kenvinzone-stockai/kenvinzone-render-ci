@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq Đi Ngang: Áp Lực USD Đối Đầu Đệm Gamma | Bias Ngày",
+    "description": "📊 Bản tin Phân tích định lượng Chứng khoán Mỹ hàng ngày từ KenvinZone Analytics.\n\nTổng hợp dữ liệu dòng tiền và cấu trúc Gamma ngày hôm nay:\n🔹 S&P 500: Bias -2.4 (Trung lập) | Net GEX SPY: +729M | Flip: 710.76\n🔹 Nasdaq 100: Bias +0.1 (Trung lập) | Net GEX QQQ: +353M | Flip: 656.6\n\nThị trường chứng kiến sự phân hóa khi Nasdaq có tín hiệu phân kỳ hồi phục ngắn hạn nhờ thanh khoản và kỳ vọng lãi suất Fed bù đắp cho áp lực đè nặng từ đồng USD mạnh. Các vùng đệm Gamma tích cực trên SPY và QQQ vẫn đang đóng vai trò giảm xóc quan trọng cho phiên tới.\n\n⚠️ Lưu ý: Nội dung chỉ nhằm mục đích cung cấp thông tin và dữ liệu định lượng, KHÔNG phải lời khuyên đầu tư.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "định lượng chứng khoán",
+      "gamma squeeze",
+      "spy",
+      "qqq",
+      "kenvinzone",
+      "aurora",
+      "phân tích kỹ thuật",
+      "quyền chọn",
+      "net gex",
+      "đầu tư mỹ"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "21/12/2026"
+  }
+}

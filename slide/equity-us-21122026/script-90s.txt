@@ -1,0 +1,7 @@
+S&P 500 và Nasdaq đều ở trạng thái trung lập với điểm Bias lần lượt là âm 2.4 và dương 0.1, cho thấy thị trường đang phân hóa giằng co.
+Ở S&P 500, áp lực ghì giá lớn nhất đến từ đồng USD âm 6.23 điểm, lấn át lực nâng từ Quyền chọn dương 2.70 điểm.
+Cấu trúc SPY vẫn giữ Net GEX dương 729 triệu với giá 727.39 trên Gamma Flip 710.76, kẹp giữa Put Wall 670.0 và Call Wall 720.0 cùng biên độ kỳ vọng cộng trừ 4.8 điểm.
+Với Nasdaq, lực cản từ đồng USD âm 6.86 điểm được nâng đỡ bởi Thanh khoản dương 2.13 và Lãi suất Fed dương 1.94 điểm.
+Trên QQQ, Net GEX đạt dương 353 triệu, giá 677.9 neo cao hơn Gamma Flip 656.6, nằm giữa Put Wall 600.0, Call Wall 650.0 với biến động kỳ vọng cộng trừ 6.1 điểm.
+Khung ngày ghi nhận Nasdaq phân kỳ tích cực hơn S&P 500; kịch bản phiên tới nghiêng năm mươi lăm phần trăm đi ngang, hai mươi lăm phần trăm chỉnh nhẹ và hai mươi phần trăm bật tăng.
+Nhà đầu tư hãy chú ý mốc Gamma Flip để bảo toàn vị thế và follow KenvinZone cùng AURORA để nhận phân tích chuẩn xác mỗi ngày.
