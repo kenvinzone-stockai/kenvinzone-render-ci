@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-21122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt ngày tại 1618,75, lao dốc gần hai mươi lăm điểm và xuyên thủng vùng hỗ trợ 1626.",
+    "Thứ Hai ngày 21/12, điểm KenvinZone giảm từ 43 buổi sáng xuống 38 điểm phiên chiều, giữ nguyên nhãn TRÁNH VÀO MỚI.",
+    "Phiên sáng thị trường dừng ở 1631,01 với thanh khoản thấp đạt vol ratio 0,6 khi đang test mốc low 1626,77.",
+    "Báo cáo sáng đặt ranh giới then chốt tại 1611,72, nếu đánh mất kèm khối lượng lớn sẽ kích hoạt đà bán tháo.",
+    "Sang phiên chiều, áp lực bán gia tăng khiến chỉ số lùi sâu về 1618,75, cách rất xa đường EMA20 ở 1663,25.",
+    "Điểm kỹ thuật lùi hai điểm, timing mất hai điểm, dòng tiền trừ một điểm, đưa tổng điểm KenvinZone về mức 38.",
+    "RSI D1 rơi về 32,65, MACD hist chuyển âm âm 0,74 trong khi xu hướng tuần và ba ngày đều suy yếu rõ rệt.",
+    "Khung M15 xuất hiện nến pin bar quá bán nhưng thanh khoản cạn kiệt, cần đặc biệt canh mốc low 1606,57.",
+    "Kịch bản phiên tới nghiêng 50% tiếp tục rơi về 1595 đến 1600, 35% hồi kỹ thuật lên 1631 đến 1646, và 15% đi ngang cân bằng.",
+    "Nhà đầu tư tuyệt đối không mở vị thế mới, hạ hết margin bảo toàn vốn và hẹn anh em ở bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt ngày tại 1618,75, lao dốc gần hai mươi lăm điểm và xuyên thủng vùng hỗ trợ 1626.",
+      "Thứ Hai ngày 21/12, điểm KenvinZone giảm từ 43 buổi sáng xuống 38 điểm phiên chiều, giữ nguyên nhãn TRÁNH VÀO MỚI.",
+      "Phiên sáng thị trường dừng ở 1631,01 với thanh khoản thấp đạt vol ratio 0,6 khi đang test mốc low 1626,77.",
+      "Báo cáo sáng đặt ranh giới then chốt tại 1611,72, nếu đánh mất kèm khối lượng lớn sẽ kích hoạt đà bán tháo.",
+      "Sang phiên chiều, áp lực bán gia tăng khiến chỉ số lùi sâu về 1618,75, cách rất xa đường EMA20 ở 1663,25.",
+      "Điểm kỹ thuật lùi hai điểm, timing mất hai điểm, dòng tiền trừ một điểm, đưa tổng điểm KenvinZone về mức 38.",
+      "RSI D1 rơi về 32,65, MACD hist chuyển âm âm 0,74 trong khi xu hướng tuần và ba ngày đều suy yếu rõ rệt.",
+      "Khung M15 xuất hiện nến pin bar quá bán nhưng thanh khoản cạn kiệt, cần đặc biệt canh mốc low 1606,57.",
+      "Kịch bản phiên tới nghiêng 50% tiếp tục rơi về 1595 đến 1600, 35% hồi kỹ thuật lên 1631 đến 1646, và 15% đi ngang cân bằng.",
+      "Nhà đầu tư tuyệt đối không mở vị thế mới, hạ hết margin bảo toàn vốn và hẹn anh em ở bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
