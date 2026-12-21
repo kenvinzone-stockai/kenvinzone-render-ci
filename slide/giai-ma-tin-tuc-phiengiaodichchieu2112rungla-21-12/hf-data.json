@@ -1,0 +1,211 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "21/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "Tin Nhanh Chứng Khoán",
+    "short": "TNCK",
+    "author": "",
+    "headline": "Phiên giao dịch chiều 21/12: Rung lắc mạnh, VN-Index giảm gần 25 điểm",
+    "date": "21/12/2026",
+    "url": "https://m.tinnhanhchungkhoan.vn/phien-giao-dich-chieu-2112-rung-lac-manh-vn-index-giam-gan-25-diem-post403568.html"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "GIẢM GẦN 25 ĐIỂM",
+    "stamp_tone": "red",
+    "title_key": "GẦN 25 ĐIỂM",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "VN-Index lao dốc",
+      "bốc hơi GẦN 25 ĐIỂM"
+    ],
+    "sub": "Áp lực xả hàng dồn dập cuối phiên khiến sắc đỏ bao trùm",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "VN-Index -24,8 điểm",
+        "tone": "down"
+      },
+      {
+        "icon": "↳",
+        "text": "Bán tháo phiên chiều",
+        "tone": "gold"
+      },
+      {
+        "icon": "◆",
+        "text": "Trụ lớn gãy sóng",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Thị trường bất ngờ đảo chiều giảm sâu gần hai mươi lăm điểm vào phiên chiều khi <mark>lực cung chốt lời dồn dập</mark> xuất hiện trên diện rộng."
+  },
+  "s2": {
+    "title_lines": [
+      "Cú sốc phiên chiều",
+      "diễn ra thế nào?"
+    ],
+    "stats": [
+      {
+        "value": -24.8,
+        "decimals": 1,
+        "unit": "điểm",
+        "label": "Mức giảm VN-Index",
+        "badge": "Lao dốc",
+        "tone": "red",
+        "beat": 1
+      },
+      {
+        "value": 21500,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Thanh khoản khớp lệnh",
+        "badge": "Áp lực bán",
+        "tone": "gold",
+        "beat": 2
+      }
+    ],
+    "note": "Áp lực bán tháo kích hoạt mạnh mẽ ngay khi bước vào đợt khớp lệnh chiều."
+  },
+  "s3": {
+    "title_lines": [
+      "Sự phân hóa",
+      "thể hiện ra sao?"
+    ],
+    "mode": "vs",
+    "lead": "Phe mua kiệt sức — Phe bán áp đảo",
+    "vs": [
+      {
+        "label": "Mã tăng điểm",
+        "display": "86 mã",
+        "tone": "up",
+        "note": "Thu hẹp đáng kể trên toàn sàn",
+        "beat": 1
+      },
+      {
+        "label": "Mã giảm điểm",
+        "display": "395 mã",
+        "tone": "down",
+        "note": "Áp đảo hoàn toàn bảng điện tử",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 78,
+      "suffix": "%",
+      "text": "Cổ phiếu chìm trong sắc đỏ",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển",
+      "giữa các mảng?"
+    ],
+    "cards": [
+      {
+        "big": "VN30",
+        "title": "Rơi mạnh nhất",
+        "text": "Các cổ phiếu trụ cột ngân hàng và bán lẻ bị bán quyết liệt."
+      },
+      {
+        "big": "Chứng khoán",
+        "title": "Nhạy cảm thị trường",
+        "text": "Đồng loạt đảo chiều từ xanh sang giảm sâu trên diện rộng."
+      },
+      {
+        "big": "Khối ngoại",
+        "title": "Gia tăng áp lực",
+        "text": "Duy trì vị thế bán ròng khiến tâm lý nhà đầu tư thêm thận trọng."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Nhóm ngành nào",
+      "chịu đòn nặng nhất?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "ĐIỂM SÁNG HIẾM",
+        "title": "Một vài mã phòng thủ",
+        "text": "Vài cổ phiếu điện lực và dược phẩm giữ được tham chiếu."
+      },
+      {
+        "color": "yellow",
+        "tag": "LƯU Ý RỦI RO",
+        "title": "Ngân hàng và thép",
+        "text": "Biên độ giảm nới rộng kéo tụt điểm số chung toàn chỉ số."
+      },
+      {
+        "color": "red",
+        "tag": "BỊ XẢ MẠNH",
+        "title": "Bất động sản đầu cơ",
+        "text": "Lực bán tháo quyết liệt xuất hiện dồn dập vào cuối ngày."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Vì sao",
+      "bị bán dội ngược?"
+    ],
+    "chain": [
+      {
+        "title": "Áp lực chốt lời",
+        "text": "Nhà đầu tư chủ động <b>hạ tỷ trọng</b> bảo toàn lợi nhuận.",
+        "beat": 1
+      },
+      {
+        "title": "Tâm lý bầy đàn",
+        "text": "Đà giảm lan nhanh khiến nhiều người <b>cầm tiền chờ đáy</b>.",
+        "beat": 2
+      },
+      {
+        "title": "Hiệu ứng đòn bẩy",
+        "text": "Lệnh dừng lỗ tự động <b>kích hoạt bán tháo</b> diện rộng.",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư",
+      "nên làm gì?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Quản trị rủi ro",
+        "text": "Ưu tiên <b>giữ sức mua</b> thay vì vội vàng bắt dao rơi.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Theo dõi hỗ trợ",
+        "text": "Chờ đợi tín hiệu <b>dòng tiền vào đỡ</b> ở các mốc quan trọng.",
+        "beat": 2
+      },
+      {
+        "icon": "warn",
+        "title": "Hạn chế đòn bẩy",
+        "text": "Tuyệt đối không để rơi vào bẫy <b>áp lực dừng lỗ</b> bất ngờ.",
+        "beat": 3
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Bình tĩnh quản trị danh mục trước những cơn rung lắc dữ dội.",
+    "cta": "Đăng ký kênh để cập nhật diễn biến thị trường mỗi ngày"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
