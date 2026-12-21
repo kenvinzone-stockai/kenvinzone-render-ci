@@ -1,0 +1,40 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Hôm nay điểm Bias Gold đạt âm mười bốn phẩy ba trên một trăm, duy trì nhãn Giảm Giá và mở rộng đà giảm so với các phiên trước.",
+    "Áp lực đè nặng lớn nhất đến từ sức mạnh USD âm mười hai phẩy tám mươi tám điểm, cùng dòng tiền suy yếu âm ba phẩy không chín.",
+    "Đối trọng nâng đỡ gồm thanh khoản M2 dương ba phẩy bốn và khẩu vị rủi ro dương không phẩy chín mươi bảy, tín dụng chưa căng thẳng.",
+    "Cấu trúc Gamma ghi nhận Net GEX dương bốn phẩy ba triệu USD, giá GLD 333.99 vẫn trên Gamma Flip 331.32 giúp biến động bị kìm nén giữa Put Wall 322.0 và Call Wall 363.0.",
+    "Phiên tới có năm mươi lăm phần trăm kịch bản giằng co trong biên, ba mươi phần trăm rủi ro thủng Flip và mười lăm phần trăm hồi phục.",
+    "Khuyến nghị quan sát trong biên, chỉ mua lại khi giữ vững 331.32 và theo dõi sát cảnh báo rủi ro trên hệ thống AURORA của KenvinZone."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Hôm nay điểm Bias Gold đạt âm mười bốn phẩy ba trên một trăm, duy trì nhãn Giảm Giá và mở rộng đà giảm so với các phiên trước.",
+      "Áp lực đè nặng lớn nhất đến từ sức mạnh USD âm mười hai phẩy tám mươi tám điểm, cùng dòng tiền suy yếu âm ba phẩy không chín.",
+      "Đối trọng nâng đỡ gồm thanh khoản M2 dương ba phẩy bốn và khẩu vị rủi ro dương không phẩy chín mươi bảy, tín dụng chưa căng thẳng.",
+      "Cấu trúc Gamma ghi nhận Net GEX dương bốn phẩy ba triệu USD, giá GLD 333.99 vẫn trên Gamma Flip 331.32 giúp biến động bị kìm nén giữa Put Wall 322.0 và Call Wall 363.0.",
+      "Phiên tới có năm mươi lăm phần trăm kịch bản giằng co trong biên, ba mươi phần trăm rủi ro thủng Flip và mười lăm phần trăm hồi phục.",
+      "Khuyến nghị quan sát trong biên, chỉ mua lại khi giữ vững 331.32 và theo dõi sát cảnh báo rủi ro trên hệ thống AURORA của KenvinZone."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
