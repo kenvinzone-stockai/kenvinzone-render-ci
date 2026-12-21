@@ -1,0 +1,211 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "21/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Văn Mạnh",
+    "headline": "Dragon Capital: Lãi suất chỉ cần giảm 0,5 điểm %, dòng tiền có thể trở lại chứng khoán",
+    "date": "21/12/2026",
+    "url": "https://moneyf.vn/dragon-capital-lai-suat-chi-can-giam-05-diem-dong-5equpfy5"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "liquidity_pump",
+    "stamp": "LÃI SUẤT GIẢM 0,5%",
+    "stamp_tone": "green",
+    "title_key": "GIẢM 0,5%",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "Dragon Capital",
+      "Lãi suất giảm 0,5%"
+    ],
+    "sub": "Dòng tiền lớn có thể sớm quay lại cổ phiếu",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "Lãi suất -0,5%",
+        "tone": "up"
+      },
+      {
+        "icon": "↳",
+        "text": "Khối ngoại -5 tỷ USD",
+        "tone": "down"
+      },
+      {
+        "icon": "◆",
+        "text": "E/P đạt 10-11%",
+        "tone": "gold"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Chuyên gia Dragon Capital nhận định <mark>lãi suất chỉ cần giảm 0,5 điểm %</mark>, sức hấp dẫn của cổ phiếu sẽ tăng vọt để hút dòng tiền rời kênh gửi tiết kiệm."
+  },
+  "s2": {
+    "title_lines": [
+      "Lãi suất neo cao",
+      "chứng khoán chịu lép vế"
+    ],
+    "stats": [
+      {
+        "value": 8.5,
+        "decimals": 1,
+        "unit": "%",
+        "label": "Lãi suất tiền gửi kỳ hạn từ 6 tháng",
+        "badge": "An toàn cao",
+        "tone": "gold",
+        "beat": 1
+      },
+      {
+        "value": 5,
+        "decimals": 0,
+        "unit": "tỷ USD",
+        "label": "Vốn ngoại bán ròng 11 tháng 2026",
+        "badge": "Áp lực rút vốn",
+        "tone": "down",
+        "beat": 2
+      }
+    ],
+    "note": "Kênh tiền gửi áp đảo khiến dòng tiền ngần ngại tham gia thị trường rủi ro."
+  },
+  "s3": {
+    "title_lines": [
+      "Tương quan lợi suất",
+      "giữa hai kênh đầu tư"
+    ],
+    "mode": "vs",
+    "lead": "Tiền gửi vs Cổ phiếu",
+    "vs": [
+      {
+        "label": "Tiền gửi ngân hàng",
+        "display": "8,5 - 9%",
+        "tone": "up",
+        "note": "Lợi nhuận chắc chắn không chịu rủi ro",
+        "beat": 1
+      },
+      {
+        "label": "Lợi suất E/P cổ phiếu",
+        "display": "10 - 11%",
+        "tone": "down",
+        "note": "Chênh lệch chưa đủ hấp dẫn dòng tiền",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 0.5,
+      "suffix": "%",
+      "text": "Mức hạ lãi suất đủ để kích hoạt dòng tiền chuyển dịch",
+      "beat": 2
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Ba điều kiện",
+      "kích hoạt sóng tăng"
+    ],
+    "cards": [
+      {
+        "big": "< 8%",
+        "title": "Lãi suất 12 tháng",
+        "text": "Lãi gửi hạ nhiệt sẽ thúc đẩy nhà đầu tư nâng tỷ trọng cổ phiếu."
+      },
+      {
+        "big": "FTSE",
+        "title": "Nâng hạng thị trường",
+        "text": "Thu hút dòng vốn thụ động khi khối ngoại hạ nhiệt bán ròng."
+      },
+      {
+        "big": "Sát 9%",
+        "title": "Chi phí vốn vay",
+        "text": "Áp lực lãi vay doanh nghiệp cần giảm để bảo vệ lợi nhuận."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Tín hiệu giao thông",
+      "trên bảng điện tử"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "THẮNG THẾ",
+        "title": "Đầu ngành ít nợ",
+        "text": "Doanh nghiệp bảng cân đối sạch, duy trì dòng tiền ổn định."
+      },
+      {
+        "color": "yellow",
+        "tag": "THEO DÕI",
+        "title": "Nhóm ngành bán lẻ",
+        "text": "Tăng trưởng thực 7-8%, hưởng lợi khi sức mua hồi phục."
+      },
+      {
+        "color": "red",
+        "tag": "RỦI RO",
+        "title": "Đòn bẩy tài chính cao",
+        "text": "Doanh nghiệp nợ vay lớn chịu áp lực chi phí vốn đè nặng."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Cơ chế đảo chiều",
+      "dòng vốn vận hành ra sao?"
+    ],
+    "chain": [
+      {
+        "title": "Kênh tiền gửi",
+        "text": "Tiền gửi hút vốn lớn nhờ <b>lợi suất không rủi ro</b>.",
+        "beat": 1
+      },
+      {
+        "title": "Chênh lệch mở rộng",
+        "text": "Lãi suất giảm giúp <b>kích hoạt dòng tiền</b> sang cổ phiếu.",
+        "beat": 2
+      },
+      {
+        "title": "Ngoại lực hỗ trợ",
+        "text": "Áp lực rút vốn hạ nhiệt và <b>giảm bán ròng</b> ngoại.",
+        "beat": 2
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư cá nhân",
+      "hành động ra sao?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Phòng thủ danh mục",
+        "text": "Ưu tiên quản trị rủi ro và <b>giữ tiền an toàn</b>.",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Hạn chế đòn bẩy",
+        "text": "Bảo vệ tài khoản bằng việc <b>tránh nợ vay lớn</b>.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Tìm kiếm cơ hội",
+        "text": "Đón đầu nhịp phục hồi bằng cách <b>ưu tiên ngành bán lẻ</b>.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Lãi suất giảm nửa điểm phần trăm có thể mở ra chu kỳ mới cho thị trường.",
+    "cta": "Theo dõi KenvinZone để cập nhật dòng tiền lớn mỗi ngày"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
