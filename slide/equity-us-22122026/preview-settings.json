@@ -1,0 +1,42 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#7dd3fc",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Điểm Bias hôm nay của S&P 500 là -2.4 và Nasdaq là +0.1, cả hai chỉ số đều ở trạng thái trung lập nhưng bắt đầu xuất hiện tín hiệu phân kỳ ngắn hạn.",
+    "Với S&P 500, áp lực bán chủ yếu đến từ sức ép của Đồng USD -6.23 và Khẩu vị rủi ro -1.82, dù vẫn có lực đỡ từ Quyền chọn +2.70.",
+    "Cấu trúc Gamma của SPY ghi nhận Net GEX dương +1392 triệu với Spot 731.48 nằm trên Gamma Flip 717.41, kẹp sát Call Wall 733.0 và Put Wall 655.0 cùng biên độ kỳ vọng ±4.2.",
+    "Bên phía Nasdaq, chỉ số giữ sắc xanh mong manh nhờ Thanh khoản +2.13 và kỳ vọng Lãi suất từ Fed +1.94 bù đắp cho gánh nặng Đồng USD -6.86.",
+    "Về cấu trúc Gamma, QQQ duy trì Net GEX dương +234 triệu, giá 677.99 nằm trên Flip 668.93 và dao động giữa Put Wall 636.0 với Call Wall 715.0 đi kèm kỳ vọng ±5.1.",
+    "Trong phiên tới, khi khung tuần vẫn chịu áp lực nhưng khung ngày Nasdaq phát tín hiệu phân kỳ, xác suất năm mươi lăm phần trăm thị trường đi ngang, hai mươi lăm phần trăm điều chỉnh và hai mươi phần trăm tăng điểm.",
+    "Nhà đầu tư nên cẩn trọng quan sát phản ứng tại Call Wall của SPY và hãy follow KenvinZone cùng mô hình AURORA để cập nhật dòng tiền định lượng kịp thời."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Điểm Bias hôm nay của S&P 500 là -2.4 và Nasdaq là +0.1, cả hai chỉ số đều ở trạng thái trung lập nhưng bắt đầu xuất hiện tín hiệu phân kỳ ngắn hạn.",
+      "Với S&P 500, áp lực bán chủ yếu đến từ sức ép của Đồng USD -6.23 và Khẩu vị rủi ro -1.82, dù vẫn có lực đỡ từ Quyền chọn +2.70.",
+      "Cấu trúc Gamma của SPY ghi nhận Net GEX dương +1392 triệu với Spot 731.48 nằm trên Gamma Flip 717.41, kẹp sát Call Wall 733.0 và Put Wall 655.0 cùng biên độ kỳ vọng ±4.2.",
+      "Bên phía Nasdaq, chỉ số giữ sắc xanh mong manh nhờ Thanh khoản +2.13 và kỳ vọng Lãi suất từ Fed +1.94 bù đắp cho gánh nặng Đồng USD -6.86.",
+      "Về cấu trúc Gamma, QQQ duy trì Net GEX dương +234 triệu, giá 677.99 nằm trên Flip 668.93 và dao động giữa Put Wall 636.0 với Call Wall 715.0 đi kèm kỳ vọng ±5.1.",
+      "Trong phiên tới, khi khung tuần vẫn chịu áp lực nhưng khung ngày Nasdaq phát tín hiệu phân kỳ, xác suất năm mươi lăm phần trăm thị trường đi ngang, hai mươi lăm phần trăm điều chỉnh và hai mươi phần trăm tăng điểm.",
+      "Nhà đầu tư nên cẩn trọng quan sát phản ứng tại Call Wall của SPY và hãy follow KenvinZone cùng mô hình AURORA để cập nhật dòng tiền định lượng kịp thời."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}

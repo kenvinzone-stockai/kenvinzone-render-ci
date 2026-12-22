@@ -1,0 +1,29 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq giằng co: Phân kỳ ngắn hạn và mốc Gamma | KenvinZone",
+    "description": "📊 Bản tin Phân tích Định lượng S&P 500 & Nasdaq từ KenvinZone Analytics.\n\n🎯 TỔNG QUAN HÔM NAY:\n- S&P 500 (SPX): Bias -2.4 (Trung lập) | Gamma SPY: Net GEX +1392 triệu, Spot 731.48, Call Wall 733.0, Put Wall 655.0.\n- Nasdaq 100: Bias +0.1 (Trung lập) | Gamma QQQ: Net GEX +234 triệu, Spot 677.99, Call Wall 715.0, Put Wall 636.0.\n\n⚖️ KỊCH BẢN PHIÊN TỚI:\n- 55% Đi ngang giằng co quanh vùng cản\n- 25% Rủi ro điều chỉnh theo áp lực USD\n- 20% Hồi phục bứt phá kỹ thuật\n\n⚠️ Lưu ý: Nội dung chỉ mang tính chất tham khảo dựa trên dữ liệu định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "nhận định thị trường",
+      "kenvinzone",
+      "aurora",
+      "quyền chọn",
+      "gamma",
+      "gamma flip",
+      "call wall",
+      "put wall",
+      "spy",
+      "qqq",
+      "phân tích định lượng"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "22/12/2026"
+  }
+}
