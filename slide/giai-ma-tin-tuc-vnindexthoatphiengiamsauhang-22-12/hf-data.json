@@ -1,0 +1,221 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "22/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Duy Khánh",
+    "headline": "VN-Index thoát phiên giảm sâu, hàng loạt cổ phiếu chứng khoán tăng trần",
+    "date": "22/12/2026",
+    "url": "https://moneyf.vn/vn-index-thoat-phien-giam-sau-hang-loat-co-phieu-c-762wq62k"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "liquidity_pump",
+    "stamp": "ĐẢO CHIỀU 24 ĐIỂM",
+    "stamp_tone": "green",
+    "title_key": "MẤT 24 ĐIỂM",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "VN-Index mất 24 điểm",
+      "rồi đảo chiều ngoạn mục"
+    ],
+    "sub": "Dòng tiền bắt đáy giải cứu mốc 1.600 điểm phút chót",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "VN-Index +0,93 điểm",
+        "tone": "up"
+      },
+      {
+        "icon": "↳",
+        "text": "Khối ngoại mua ròng 400 tỷ",
+        "tone": "gold"
+      },
+      {
+        "icon": "◆",
+        "text": "Chứng khoán tím lịm",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Thị trường trải qua một phiên hú vía khi <mark>thủng mốc 1.600 điểm</mark>, nhưng lực cầu bắt đáy cuối phiên đã kéo chỉ số đóng cửa trong sắc xanh."
+  },
+  "s2": {
+    "title_lines": [
+      "Cú lội ngược dòng",
+      "sau chuỗi ngày đỏ lửa"
+    ],
+    "stats": [
+      {
+        "value": 24,
+        "decimals": 0,
+        "unit": "điểm",
+        "label": "Mức giảm sâu nhất trong phiên",
+        "badge": "Thủng 1.600",
+        "tone": "down",
+        "beat": 1
+      },
+      {
+        "value": 1619.59,
+        "decimals": 2,
+        "unit": "điểm",
+        "label": "Đóng cửa phục hồi sắc xanh",
+        "badge": "+0,93 điểm",
+        "tone": "up",
+        "beat": 2
+      }
+    ],
+    "note": "Chấm dứt chuỗi năm phiên giảm liên tiếp của thị trường chung."
+  },
+  "s3": {
+    "title_lines": [
+      "Nhóm chứng khoán",
+      "bùng nổ sắc tím"
+    ],
+    "mode": "bars",
+    "lead": "Đầu tàu kéo ngược thị trường",
+    "bars": [
+      {
+        "label": "BSI",
+        "display": "+6,82%",
+        "value": 6.82,
+        "beat": 1
+      },
+      {
+        "label": "FTS",
+        "display": "+6,71%",
+        "value": 6.71,
+        "beat": 1
+      },
+      {
+        "label": "TVS",
+        "display": "+6,70%",
+        "value": 6.7,
+        "beat": 2
+      },
+      {
+        "label": "CTS",
+        "display": "+5,53%",
+        "value": 5.53,
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 6.8,
+      "suffix": "%",
+      "text": "Nhiều mã tăng kịch trần",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Khối ngoại",
+      "bất ngờ quay xe"
+    ],
+    "cards": [
+      {
+        "big": "+400 tỷ",
+        "title": "Mua ròng toàn thị trường",
+        "text": "Chấm dứt áp lực xả hàng mạnh trước đó."
+      },
+      {
+        "big": "+91 tỷ",
+        "title": "Gom mạnh FPT",
+        "text": "Tiếp tục gom thêm VPB, ACB và SSI."
+      },
+      {
+        "big": "-50 tỷ",
+        "title": "Bán ròng VIC",
+        "text": "Áp lực rút vốn ở CTG, BSR và BID."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Bức tranh",
+      "phân hóa các ngành"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "DẪN SÓNG",
+        "title": "Công nghệ & Bán lẻ",
+        "text": "CMG tăng trần, ELC bứt phá, PNJ và MWG xanh mướt."
+      },
+      {
+        "color": "yellow",
+        "tag": "CÂN BẰNG",
+        "title": "Ngân hàng & Bất động sản",
+        "text": "DXG, NVL hồi phục; nhóm ngân hàng phân hóa quanh 1%."
+      },
+      {
+        "color": "red",
+        "tag": "CHỊU ÁP LỰC",
+        "title": "Dầu khí & Hàng không",
+        "text": "BSR, PVT, VJC tiếp tục bị bán đỏ lửa."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Đọc vị",
+      "tín hiệu phiên nay"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "Lực cầu <b>bắt đáy gia tăng</b> quyết liệt tại ngưỡng hỗ trợ.",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Chỉ số chỉ mới <b>chớm hồi phục</b> chưa đầy một điểm.",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Khối ngoại xả VIC trong khi dầu khí <b>chịu áp lực bán</b>.",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Hành động",
+      "dành cho nhà đầu tư"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Bình tĩnh quan sát",
+        "text": "Tránh tâm lý mua đuổi khi thị trường <b>chớm hồi phục</b> nhẹ.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Cơ cấu danh mục",
+        "text": "Ưu tiên chọn nhóm hút tiền và <b>giữ vị thế an toàn</b>.",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Quản trị rủi ro",
+        "text": "Đợi tín hiệu xác nhận dòng tiền thay vì <b>bắt dao rơi</b> vội vã.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Một phiên rút chân giải tỏa tâm lý nhưng thử thách vẫn còn phía trước.",
+    "cta": "Theo dõi KenvinZone để cập nhật nhịp đập thị trường!"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
