@@ -1,0 +1,159 @@
+ KenvinZone
+Phân tích chiến lược VNINDEX · HoSE
+● Tự động
+VNINDEX    22/12/2026 11:01
+⚡ Quan điểm nhanh
+VNINDEX đang trong xu hướng giảm đa khung, D1 full bearish với giá dưới
+toàn bộ EMA20/50/200, RSI D1 31.61 cận vùng quá bán nhưng chưa xác nhận đảo
+chiều. Không có cơ sở để mua mới, ưu tiên quan sát vùng hỗ trợ 1606-1611.
+40
+/ 100 điểm
+Avoid New Entry
+65%
+Kỹ thuật
+10/30
+D1 Full Bearish Alignment, giá dưới mọi EMA, MACD âm — cấu trúc kỹ thuật
+yếu rõ rệt
+Timing
+8/20
+M15 đang compressing trong range hẹp, chưa có tín hiệu trigger rõ ràng để
+vào lệnh, thời điểm chưa thuận lợi
+Dòng tiền
+8/20
+Vol ratio 0.56 phiên sáng cho thấy dòng tiền yếu, chưa có lực cầu mạnh xác
+nhận đáy
+Sector
+6/15
+Chưa có dữ liệu rõ ràng về độ rộng thị trường và sector dẫn dắt, nghiêng về
+thận trọng
+Rủi ro
+8/15
+Không có catalyst chính sách nổi bật, rủi ro chủ yếu đến từ cấu trúc kỹ
+thuật xấu và tâm lý thận trọng
+🇻🇳 Bối cảnh thị trường
+Chỉ số đóng cửa phiên sáng quanh 1613.7, giảm so với tham chiếu 1618.66,
+thanh khoản phiên sáng thấp (vol ratio 0.56) cho thấy dòng tiền thận trọng,
+nhà đầu tư chưa dám bắt đáy mạnh trong bối cảnh xu hướng D1 bearish rõ ràng.
+🔑 Vĩ mô & Catalyst
+Thanh khoản yếu đầu phiên
+Vol ratio chỉ 0.56 so với trung bình, dòng tiền chưa nhập cuộc mạnh, thị
+trường thiếu động lực đảo chiều
+Thanh khoản yếu đầu phiên
+Vol ratio chỉ 0.56 so với trung bình, dòng tiền chưa nhập cuộc mạnh, thị
+trường thiếu động lực đảo chiều
+RSI D1 tiệm cận oversold
+RSI D1 31.61 và H1 vào vùng Oversold, có thể xuất hiện nhịp hồi kỹ thuật
+ngắn nhưng chưa đủ xác nhận đảo chiều xu hướng chính
+📊 Phân tích đa khung thời gian
+📅 Weekly (W1)
+W1 vẫn giữ trend Bullish về mặt cấu trúc dài hạn nhưng RSI đã vào Bearish
+Zone và MACD bias Bearish, cho thấy đà tăng dài hạn đang suy yếu, cần theo
+dõi sát các tuần tới để xác nhận có chuyển pha xu hướng hay chỉ là nhịp
+điều chỉnh sâu.
+📐 3 ngày (3D)
+Khung 3D đồng pha với W1, trend Bullish nhưng RSI Bearish Zone và MACD
+Bearish, EMA Mixed cho thấy sự giằng co giữa xu hướng tăng nền tảng và áp
+lực bán ngắn-trung hạn đang chiếm ưu thế tạm thời.
+📈 Daily (D1)
+D1 là khung quan trọng nhất hiện tại: trend Bearish, EMA Full Bearish
+Alignment, giá dưới toàn bộ 3 đường EMA với khoảng cách đáng kể (cách EMA20
+gần 45 điểm, cách EMA200 gần 120 điểm). RSI D1 31.61 cho thấy momentum giảm
+mạnh nhưng chưa cực đoan để đảo chiều ngay. MACD hist âm -2.02 xác nhận lực
+bán vẫn chi phối.
+⚡ M15
+M15 cho tín hiệu Mixed/Range Structure với EMA Full Bearish Alignment nhưng
+MACD bias Bullish và momentum Neutral/Compressing, bb state Normal, vol Low
+— đây là dấu hiệu thị trường đang tích lũy ngắn hạn trong biên hẹp, chưa đủ
+cơ sở để xác nhận entry, chỉ là nhiễu ngắn hạn không lật thesis D1 bearish.
+💰 Dòng tiền & Thanh khoản
+Thanh khoản phiên sáng thấp (vol ratio 0.56), dòng tiền chưa quay lại thị
+trường sau nhịp giảm, chưa thấy lực cầu bắt đáy rõ rệt. Cần theo dõi thanh
+khoản phiên chiều để đánh giá liệu có lực đỡ tại vùng hỗ trợ hay tiếp tục
+bán tháo yếu ớt.
+🔄 Sector Rotation
+🟢 Dẫn dắt
+Chưa xác định rõ nhóm dẫn dắt trong bối cảnh thị trường giảm chung
+🔵 Đang hút tiền
+Cần quan sát thêm dữ liệu sector cụ thể
+🟡 Tăng nóng
+Nhóm đã tăng nóng trước đó cần thận trọng khi thị trường chung yếu
+🔴 Nên tránh
+Nhóm beta cao, margin lớn trong giai đoạn downtrend D1
+👁 Góc nhìn
+🏦 Quỹ / Tổ chức
+Khối ngoại và dòng tiền lớn thường thận trọng khi D1 Full Bearish và thanh
+khoản thấp, khả năng giải ngân mạnh ở vùng này thấp, nhiều khả năng đứng
+ngoài chờ xác nhận đáy rõ ràng hơn.
+👤 Trader cá nhân
+Nhà đầu tư cá nhân nên tránh bắt đáy sớm khi cấu trúc D1 chưa đảo chiều,
+rủi ro bull trap cao nếu mua đuổi theo nhịp hồi kỹ thuật ngắn từ RSI
+oversold H1.
+📋 Ma trận kịch bản
+KB1 45%
+Tiếp tục giảm về vùng hỗ trợ sâu hơn
+Điều kiện kích hoạt
+Thủng swing low 1611.97 và prev day low 1606.57 với thanh khoản tăng
+Mục tiêu
+1595-1600
+KB1 45%
+Tiếp tục giảm về vùng hỗ trợ sâu hơn
+Điều kiện kích hoạt
+Thủng swing low 1611.97 và prev day low 1606.57 với thanh khoản tăng
+Mục tiêu
+1595-1600
+KB2 35%
+Hồi kỹ thuật trong range trước khi quyết định xu hướng
+Điều kiện kích hoạt
+Giữ vững vùng 1607-1612, bật lên test lại EMA20 M5 1615-1617
+Mục tiêu
+1620-1623
+⏱ Chiến lược theo chân trời
+📍 Hôm nay
+Phiên sáng giảm nhẹ, thanh khoản yếu, chưa có tín hiệu đảo chiều rõ ràng,
+phiên chiều cần theo dõi vùng 1611-1613 có giữ được không
+📆 Trong tuần
+Xu hướng D1 vẫn nghiêng giảm, cần theo dõi liệu có test lại vùng 1606-1607
+hay phục hồi về 1623
+🎯 Trung hạn
+W1/3D vẫn giữ cấu trúc tăng nền tảng nhưng đang điều chỉnh sâu, cần vài
+tuần để xác nhận liệu đây là pha điều chỉnh lành mạnh hay đảo chiều xu
+hướng lớn
+✅ Checklist hành động nhanh
+1
+Theo dõi thanh khoản phiên chiều có cải thiện so với vol ratio 0.56 không
+2
+Theo dõi thanh khoản phiên chiều có cải thiện so với vol ratio 0.56 không
+3
+Quan sát vùng hỗ trợ 1611.97 (swing low) và 1606.57 (prev day low) có bị
+phá vỡ không
+4
+Chờ RSI D1 xác nhận phân kỳ dương trước khi cân nhắc giải ngân
+5
+Kiểm tra độ rộng thị trường (số mã tăng/giảm) để đánh giá sức khỏe thực sự
+🎯 Kế hoạch hành động
+🎯 Vị thế mới
+Không mở vị thế mới ở thời điểm này, chờ xác nhận đảo chiều rõ ràng trên D1
+📦 Đang nắm giữ
+Nếu đang giữ cổ phiếu, nên xem xét giảm tỷ trọng ở các nhịp hồi kỹ thuật,
+đặc biệt nhóm beta cao
+⚠️ Margin
+Hạ tỷ lệ margin ngay lập tức, rủi ro call margin cao nếu giá tiếp tục xuyên
+thủng 1606-1611
+✅ Nhóm ưu tiên
+Chưa có nhóm ngành nổi bật đáng ưu tiên trong bối cảnh thị trường chung yếu
+🚫 Tránh FOMO
+Tránh nhóm đã tăng nóng trước đó và nhóm vốn hóa nhỏ thanh khoản thấp dễ bị
+bán tháo mạnh hơn khi thị trường điều chỉnh
+⏳ Đang chờ
+Chờ tín hiệu xác nhận đáy ngắn hạn tại vùng 1606-1612 hoặc breakout thanh
+khoản cao vượt 1623
+🔼 Thesis mạnh lên khi
+Giá đóng cửa D1 vượt lại EMA20 (1658) kèm thanh khoản đột biến và RSI D1
+vượt 50
+🔽 Thesis vô hiệu khi
+Giá thủng 1606.57 (prev day low) với volume cao, xác nhận tiếp tục downtrend
+Báo cáo dựa trên dữ liệu kỹ thuật tự động. Không phải khuyến nghị đầu tư
+chính thức. Nhà đầu tư tự chịu trách nhiệm quyết định.
+📊 Xem Dashboard đầy đủ tại KenvinZone
+<https://kenvinzone-stockai.github.io/vnindex-report-daily/>
+kenvinzone.com · Báo cáo tự động mỗi phiên
