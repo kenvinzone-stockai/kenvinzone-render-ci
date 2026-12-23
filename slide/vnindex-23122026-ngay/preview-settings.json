@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-23122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt ngày tại 1605,59 điểm, rút chân nhẹ từ đáy 1593,94 nhưng thanh khoản chiều lại sụt giảm nghiêm trọng.",
+    "Thứ Tư ngày 23/12, điểm KenvinZone nhích từ 39 lên 42 điểm, giữ nguyên cảnh báo TRÁNH VÀO MỚI ở mức 65%.",
+    "Buổi sáng, chỉ số giằng co ở 1608,52 điểm quanh đáy hai mươi nến, khối lượng đạt mức bình thường với vol ratio 1,06.",
+    "Báo cáo sáng cảnh báo nếu mất mốc 1608,52 điểm, thị trường sẽ trượt sâu về vùng 1593 đến 1600.",
+    "Phiên chiều mốc này bị xuyên thủng về tận đáy 1593,94 điểm trước khi hồi lên 1605,59, vẫn nằm dưới toàn bộ hệ thống EMA.",
+    "Kỹ thuật, Timing và Sector cộng hai, Rủi ro cộng một, nhưng Dòng tiền trừ bốn khiến tổng điểm chỉ tăng nhẹ.",
+    "RSI D1 chạm 30,09 sát vùng quá bán, MACD hist âm 2,86 trong khi khung tuần tiếp tục phát tín hiệu suy yếu.",
+    "Khung M15 đang nén biên độ nhưng vol ratio chỉ đạt 0,35, cần đặc biệt canh mốc swing low then chốt 1604,71.",
+    "Dự báo 50% hồi phục thất bại lùi về kiểm định 1593,94 điểm, 35% tích lũy đi ngang và 15% bật lên 1612,35.",
+    "Nhà đầu tư ưu tiên hạ margin ngay lập tức, không vội bắt đáy và hẹn gặp lại anh em ở bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt ngày tại 1605,59 điểm, rút chân nhẹ từ đáy 1593,94 nhưng thanh khoản chiều lại sụt giảm nghiêm trọng.",
+      "Thứ Tư ngày 23/12, điểm KenvinZone nhích từ 39 lên 42 điểm, giữ nguyên cảnh báo TRÁNH VÀO MỚI ở mức 65%.",
+      "Buổi sáng, chỉ số giằng co ở 1608,52 điểm quanh đáy hai mươi nến, khối lượng đạt mức bình thường với vol ratio 1,06.",
+      "Báo cáo sáng cảnh báo nếu mất mốc 1608,52 điểm, thị trường sẽ trượt sâu về vùng 1593 đến 1600.",
+      "Phiên chiều mốc này bị xuyên thủng về tận đáy 1593,94 điểm trước khi hồi lên 1605,59, vẫn nằm dưới toàn bộ hệ thống EMA.",
+      "Kỹ thuật, Timing và Sector cộng hai, Rủi ro cộng một, nhưng Dòng tiền trừ bốn khiến tổng điểm chỉ tăng nhẹ.",
+      "RSI D1 chạm 30,09 sát vùng quá bán, MACD hist âm 2,86 trong khi khung tuần tiếp tục phát tín hiệu suy yếu.",
+      "Khung M15 đang nén biên độ nhưng vol ratio chỉ đạt 0,35, cần đặc biệt canh mốc swing low then chốt 1604,71.",
+      "Dự báo 50% hồi phục thất bại lùi về kiểm định 1593,94 điểm, 35% tích lũy đi ngang và 15% bật lên 1612,35.",
+      "Nhà đầu tư ưu tiên hạ margin ngay lập tức, không vội bắt đáy và hẹn gặp lại anh em ở bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}

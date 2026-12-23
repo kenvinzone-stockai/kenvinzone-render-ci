@@ -1,0 +1,261 @@
+{
+  "template": "vnindex-daily-hf",
+  "date": "23/12/2026",
+  "weekday": "Thứ Tư",
+  "handle": "@Kechuyen.Chungkhoan",
+  "score": 42,
+  "score_am": 39,
+  "status": "TRÁNH VÀO MỚI",
+  "status_pct": "65%",
+  "cover": {
+    "eyebrow": "Chứng khoán hôm nay",
+    "title_lines": [
+      "Hồi yếu 1605",
+      "Thanh khoản cạn"
+    ],
+    "sub_html": "Hồi lên <b>1605,59</b> từ đáy <b>1593,94</b>, vol cạn chỉ <b>0,35</b>",
+    "chips": [
+      {
+        "icon": "📉",
+        "label": "VNI",
+        "value": "1605,59"
+      },
+      {
+        "icon": "◎",
+        "label": "Score",
+        "value": "42"
+      },
+      {
+        "icon": "⚡",
+        "label": "Vol ratio",
+        "value": "0,35",
+        "hot": true
+      }
+    ],
+    "cta": "Bắt đáy hay bẫy tăng giá?"
+  },
+  "compare": [
+    {
+      "label": "Score",
+      "am": "39",
+      "pm": "42",
+      "delta": "+3",
+      "tone": "up"
+    },
+    {
+      "label": "Giá VNI",
+      "am": "1608,52",
+      "pm": "1605,59",
+      "delta": "−2,93",
+      "tone": "down"
+    },
+    {
+      "label": "Vol ratio",
+      "am": "1,06",
+      "pm": "0,35",
+      "delta": "−0,71",
+      "tone": "down"
+    }
+  ],
+  "range_pill": "BIÊN 1593,94 – 1608,98 · thủng 1604,71 → về 1593–1597",
+  "journey": {
+    "axis": [
+      1590,
+      1625
+    ],
+    "path": [
+      {
+        "label": "Tham chiếu",
+        "price": 1619.59
+      },
+      {
+        "label": "11:01",
+        "price": 1608.52
+      },
+      {
+        "label": "15:01",
+        "price": 1605.59
+      }
+    ],
+    "resistance": {
+      "price": 1608.98,
+      "label": "Cản · Swing high M15 1608,98"
+    },
+    "zone": {
+      "lo": 1593.94,
+      "hi": 1604.71,
+      "label": "Đáy phiên 1593,94 · Swing low 1604,71"
+    },
+    "am_card": {
+      "time": "11:01 · SÁNG",
+      "meta": "Score 39 · Vol ×1,06",
+      "text": "Giá <b>1608,52</b> test đáy 20 nến, D1 Full Bearish dưới cả 3 EMA"
+    },
+    "warn_card": "Báo cáo sáng: mất mốc <b>1608,52</b> rủi ro rơi về <b>1593–1600</b>",
+    "pm_card": {
+      "time": "15:01 · CHIỀU",
+      "meta": "Score 42 · Vol ×0,35",
+      "text": "Chốt <b>1605,59</b> — rơi về đáy 1593,94 rồi hồi phục nhưng vol suy kiệt"
+    },
+    "twist": "Giá thủng 1608,52 về tận 1593,94 rồi rút chân, nhưng thanh khoản chiều cực thấp"
+  },
+  "subscores": [
+    {
+      "label": "Kỹ thuật",
+      "am": 10,
+      "pm": 12,
+      "max": 30
+    },
+    {
+      "label": "Timing",
+      "am": 6,
+      "pm": 8,
+      "max": 20
+    },
+    {
+      "label": "Dòng tiền",
+      "am": 10,
+      "pm": 6,
+      "max": 20
+    },
+    {
+      "label": "Sector",
+      "am": 5,
+      "pm": 7,
+      "max": 15
+    },
+    {
+      "label": "Rủi ro",
+      "am": 8,
+      "pm": 9,
+      "max": 15
+    }
+  ],
+  "subscore_note": "Kỹ thuật +2, Timing +2, Sector +2, Rủi ro +1, Dòng tiền −4 → tổng +3",
+  "timeframes": [
+    {
+      "tf": "W1",
+      "name": "Tuần",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "EMA Mixed · RSI & MACD Bearish Zone suy yếu"
+    },
+    {
+      "tf": "3D",
+      "name": "3 ngày",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "EMA Mixed · Phân kỳ giá và momentum"
+    },
+    {
+      "tf": "D1",
+      "name": "Ngày",
+      "trend": "bearish",
+      "badge": "Bearish",
+      "detail": "RSI <b>30,64 → 30,09</b> · MACD hist −2,68 → −2,86"
+    },
+    {
+      "tf": "M15",
+      "name": "15 phút",
+      "trend": "neutral",
+      "badge": "Range",
+      "detail": "Compressing · Vol 0,35 suy kiệt"
+    }
+  ],
+  "timeframe_note": "Khối lượng chiều chỉ 0,35 khiến nhịp hồi M15 tiềm ẩn bẫy tăng giá",
+  "levels": {
+    "axis": [
+      1590,
+      1735
+    ],
+    "price": 1605.59,
+    "price_label": "Giá chốt 1.605,59",
+    "items": [
+      {
+        "price": 1731.8,
+        "label": "EMA200 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1689.06,
+        "label": "EMA50 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1653.99,
+        "label": "EMA20 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1612.35,
+        "label": "Kháng cự thesis",
+        "kind": "res"
+      },
+      {
+        "price": 1608.98,
+        "label": "Swing high M15",
+        "kind": "res"
+      },
+      {
+        "price": 1604.71,
+        "label": "Swing low M15",
+        "kind": "sup",
+        "key": true
+      },
+      {
+        "price": 1593.94,
+        "label": "Đáy ngày (Prev low)",
+        "kind": "sup",
+        "key": true
+      }
+    ],
+    "up": "Vượt dứt khoát 1612,35 kèm volume bùng nổ",
+    "down": "Thủng 1604,71 và 1593,94 mở rộng downtrend"
+  },
+  "scenarios": [
+    {
+      "pct": 50,
+      "tone": "down",
+      "name": "Hồi thất bại, thủng đáy",
+      "desc": "Không qua <b>1608,98</b>, thủng <b>1604,71</b> → test lại <b>1593,94</b>"
+    },
+    {
+      "pct": 35,
+      "tone": "flat",
+      "name": "Đi ngang tích lũy",
+      "desc": "Dao động biên <b>1598–1612</b> với thanh khoản thấp"
+    },
+    {
+      "pct": 15,
+      "tone": "up",
+      "name": "Bật hồi mở rộng (suy luận)",
+      "desc": "Vượt dứt khoát <b>1612,35</b> hướng tới vùng <b>1617–1623</b>"
+    }
+  ],
+  "actions": [
+    {
+      "tone": "urgent",
+      "title": "Chưa mở vị thế mới",
+      "desc": "Chờ xác nhận thanh khoản và cấu trúc D1 tạo đáy rõ ràng"
+    },
+    {
+      "tone": "neutral",
+      "title": "Đang nắm giữ",
+      "desc": "Hạ tỷ trọng ở nhịp hồi về cản <b>1608–1612</b> nếu lực cầu không tăng"
+    },
+    {
+      "tone": "urgent",
+      "title": "Margin",
+      "keyword": "HẠ MARGIN NGAY",
+      "desc": "Giảm đòn bẩy ngay lập tức để phòng rủi ro call margin"
+    }
+  ],
+  "outro": {
+    "up": "Vượt 1612,35 kèm volume bùng nổ và RSI D1 thoát quá bán",
+    "down": "Thủng 1604,71 và 1593,94 tiếp diễn áp lực bán tháo",
+    "promise": "Hẹn anh em bản tin ngày mai",
+    "follow_handle": "@kenvinzone"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
