@@ -1,4 +1,4 @@
   model khả dụng: ['gemma-4-26b-a4b-it', 'gemma-4-31b-it', 'gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-pro-latest', 'gemini-2.5-pro'] -> chọn gemini-flash-latest
-=== [1/2] Gemini viết kịch bản CK Mỹ [daily] 23/12/2026 | SPX -1.8 TRUNG LẬP · NAS -0.7 TRUNG LẬP | model=gemini-flash-latest ===
-=== [2/2] Đã dựng equity-us-23122026 ===
-PROJECT=equity-us-23122026
+=== [1/2] Gemini viết kịch bản Vàng [daily] 23/12/2026 | score=-13.20 GIẢM GIÁ | gamma=DƯƠNG +4.6M | model=gemini-flash-latest ===
+=== [2/2] Đã dựng gold-bias-23122026 ===
+PROJECT=gold-bias-23122026

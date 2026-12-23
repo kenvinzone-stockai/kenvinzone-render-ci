@@ -1,0 +1,29 @@
+{
+  "youtube": {
+    "title": "Bias Vàng 23/12/2026: Chế độ GIẢM GIÁ, Net GEX ghim biên độ",
+    "description": "📊 Bản tin Phân tích định lượng VÀNG (GLD / XAUUSD) ngày 23/12/2026 từ KenvinZone Analytics.\n\n🎯 ĐIỂM BIAS TỔNG THỂ:\n- Điểm Bias: -13.20/100 (Chế độ GIẢM GIÁ)\n- Xu hướng 3 phiên: -14.30 → -14.30 → -13.20 (+1.20 điểm)\n\n⚖️ 6 LỰC KÉO ĐỊNH LƯỢNG:\n- Áp lực USD: -11.13 điểm (áp lực chính)\n- Dòng tiền & Xu hướng: -2.67 điểm\n- Yếu tố riêng Gold: -1.37 điểm\n- Lãi suất thực: +1.37 điểm\n- Thanh khoản M2: +3.40 điểm (trụ đỡ mạnh)\n- Khẩu vị rủi ro: +0.93 điểm (tín dụng ổn định)\n\n⚡ CẤU TRÚC GAMMA & OPTIONS:\n- Net GEX: +4.6M USD (vùng Gamma dương, biến động kìm nén)\n- Spot GLD: 331.29 (XAUUSD ≈ 3620.1) - nằm TRÊN Gamma Flip\n- Gamma Flip: GLD 329.69 (≈ 3603.0)\n- Put Wall: GLD 327.0 (≈ 3573.0)\n- Call Wall: GLD 349.0 (≈ 3814.0)\n\n🎲 3 KỊCH BẢN PHIÊN TỚI:\n- 60% Giằng co tích lũy trong biên 327.0 - 349.0 GLD\n- 25% Phá vỡ giảm nếu xuyên thủng Put Wall 327.0\n- 15% Bật tăng phục hồi hướng về Call Wall 349.0\n\n📌 KẾ HOẠCH HÀNH ĐỘNG:\n- Giữ trung tính và hạn chế đua lệnh khi Net GEX đang ghim biến động.\n- Canh nhịp kiểm định vùng Gamma Flip 329.69 để đánh giá lại vị thế.\n- Tuyệt đối quản trị rủi ro nếu thủng mốc 327.0.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Nội dung video mang tính chất phân tích số liệu định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#vang #gold #xauusd #giavang #phantichdinhluong #kenvinzone",
+    "tags": [
+      "vàng",
+      "gold",
+      "xauusd",
+      "giá vàng hôm nay",
+      "phân tích định lượng",
+      "kenvinzone",
+      "nhận định giá vàng",
+      "gld",
+      "dự báo giá vàng",
+      "chiến lược vàng",
+      "net gex",
+      "gamma flip",
+      "put wall",
+      "call wall"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "gold-daily-bias",
+    "date": "23/12/2026"
+  }
+}
