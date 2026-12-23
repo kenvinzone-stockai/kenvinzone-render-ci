@@ -1,0 +1,42 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#7dd3fc",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "S&P 500 đạt âm 1.8 và Nasdaq đạt âm 0.7 điểm, cả hai chỉ số đều duy trì trạng thái trung lập và đồng pha đi ngang trên cả khung ngày lẫn tuần.",
+    "Với S&P 500, sức ép giảm điểm chủ đạo đến từ đồng USD âm 5.38 cùng khẩu vị rủi ro âm 1.85, trong khi quyền chọn dương 1.76 giữ nhịp nâng đỡ.",
+    "Cấu trúc Gamma của SPY ghi nhận Net GEX dương 1274 triệu, thị giá 731.48 nằm trên Gamma Flip 724.05, dao động giữa Put Wall 660.0 và Call Wall 740.0 với biến động kỳ vọng 4.6 điểm.",
+    "Ở Nasdaq, áp lực cản trở lớn nhất vẫn là đồng USD âm 5.93, đối trọng lại nhờ thanh khoản dương 2.13 và kỳ vọng lãi suất Fed dương 1.94.",
+    "Thị trường QQQ duy trì Net GEX dương 484 triệu, giá 677.99 nằm trên Flip 671.65, kẹp sát Call Wall 680.0 so với Put Wall 660.0 cùng biên độ dự kiến 9.0 điểm.",
+    "Hai chỉ số đồng pha nén biên độ trong vùng Gamma dương, mở ra xác suất cho phiên tới gồm sáu mươi phần trăm đi ngang giằng co, hai mươi lăm phần trăm điều chỉnh nhẹ và mười lăm phần trăm bứt phá.",
+    "Nhà đầu tư nên ưu tiên quan sát phản ứng tại các mốc Call Wall và theo dõi KenvinZone cùng hệ thống AURORA để cập nhật dòng tiền định lượng kịp thời."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "S&P 500 đạt âm 1.8 và Nasdaq đạt âm 0.7 điểm, cả hai chỉ số đều duy trì trạng thái trung lập và đồng pha đi ngang trên cả khung ngày lẫn tuần.",
+      "Với S&P 500, sức ép giảm điểm chủ đạo đến từ đồng USD âm 5.38 cùng khẩu vị rủi ro âm 1.85, trong khi quyền chọn dương 1.76 giữ nhịp nâng đỡ.",
+      "Cấu trúc Gamma của SPY ghi nhận Net GEX dương 1274 triệu, thị giá 731.48 nằm trên Gamma Flip 724.05, dao động giữa Put Wall 660.0 và Call Wall 740.0 với biến động kỳ vọng 4.6 điểm.",
+      "Ở Nasdaq, áp lực cản trở lớn nhất vẫn là đồng USD âm 5.93, đối trọng lại nhờ thanh khoản dương 2.13 và kỳ vọng lãi suất Fed dương 1.94.",
+      "Thị trường QQQ duy trì Net GEX dương 484 triệu, giá 677.99 nằm trên Flip 671.65, kẹp sát Call Wall 680.0 so với Put Wall 660.0 cùng biên độ dự kiến 9.0 điểm.",
+      "Hai chỉ số đồng pha nén biên độ trong vùng Gamma dương, mở ra xác suất cho phiên tới gồm sáu mươi phần trăm đi ngang giằng co, hai mươi lăm phần trăm điều chỉnh nhẹ và mười lăm phần trăm bứt phá.",
+      "Nhà đầu tư nên ưu tiên quan sát phản ứng tại các mốc Call Wall và theo dõi KenvinZone cùng hệ thống AURORA để cập nhật dòng tiền định lượng kịp thời."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}

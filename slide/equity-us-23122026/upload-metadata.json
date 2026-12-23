@@ -1,0 +1,29 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq Trung Lập: Áp Lực USD & Cấu Trúc Gamma SPY QQQ",
+    "description": "📊 Bản tin Phân tích định lượng S&P 500 và Nasdaq từ KenvinZone Analytics.\n\n🔍 Tóm tắt định lượng phiên hôm nay:\n- S&P 500: Điểm Bias -1.8 (Trung Lập) | SPY Net GEX +1274 triệu | Spot 731.48 kẹp giữa Put Wall 660.0 và Call Wall 740.0.\n- Nasdaq 100: Điểm Bias -0.7 (Trung Lập) | QQQ Net GEX +484 triệu | Spot 677.99 sát Call Wall 680.0.\n- Áp lực lớn nhất của thị trường hiện tại đến từ sức mạnh đồng USD trong khi dòng tiền và thanh khoản vẫn giữ thế cân bằng.\n\n⚠️ Khuyến cáo: Nội dung video nhằm mục đích cung cấp thông tin định lượng, KHÔNG phải lời khuyên đầu tư.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "nhận định thị trường",
+      "kenvinzone",
+      "aurora",
+      "gamma",
+      "net gex",
+      "spy",
+      "qqq",
+      "đầu tư mỹ",
+      "quyền chọn",
+      "call wall",
+      "put wall"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "23/12/2026"
+  }
+}
