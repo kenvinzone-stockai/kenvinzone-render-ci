@@ -6336,3 +6336,77 @@ Final video (HyperFrames): /home/runner/work/kenvinzone-render-ci/kenvinzone-ren
   Đăng lên kênh: Kenvin Trading Zone (UCbUOkCbABZqsT1XmViIk1SA)
 {"ok": true, "platform": "youtube", "project": "gold-bias-24122026", "video_id": "DeuU5LNQKlM", "url": "https://youtu.be/DeuU5LNQKlM", "studio_url": "https://studio.youtube.com/video/DeuU5LNQKlM/edit", "privacyStatus": "private", "message": "Uploaded to YouTube. Review in YouTube Studio before publishing.", "channel_id": "UCbUOkCbABZqsT1XmViIk1SA", "channel_title": "Kenvin Trading Zone", "channel_group": "kenvinzone"}
   Xong: https://youtu.be/DeuU5LNQKlM
+=== DECK: vnindex-24122026-ngay | template=vnindex-daily-hf | preset giọng=ban-tin-vnindex ===
+  Đã tái tạo config/tts.json (giọng clone).
+  Kênh đích: @kechuyen.chungkhoan (nhóm dòng video: kechuyen)
+  Đã tái tạo config/social-upload.json từ secret.
+=== [0/3] Cổng QA (zero-credit) ===
+  [captions] Khong co word timing tu whisper -> chia deu theo so tu.
+QA vnindex-24122026-ngay [vnindex-daily-hf]: 24 khung · 0 lỗi · 2 cảnh báo → /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/vnindex-24122026-ngay/output/qa
+  CẢNH BÁO SAFE    Cản · EMA20 D1 1646 — vùng đỉnh (y=224, x=731–1010) @ journey@0.5, journey@0.92
+  CẢNH BÁO SAFE    Swing low sáng (bị thủng) — vùng cột nút phải (y=883, x=666–1069) @ levels@0.25, levels@0.5, levels@0.92
+  [phát âm] đã áp từ điển phiên âm cho giọng đọc (chữ hiển thị giữ nguyên).
+=== [1/3] Tạo giọng đọc (gemini) ===
+Full voiceover 86.32s · 39 quãng lặng · 10 dòng
+  ranh 1: ước   7.01s → lặng 7.65–8.29 (0.64s) cắt 7.97s
+  ranh 2: ước  16.26s → lặng 15.42–16.11 (0.68s) cắt 15.76s
+  ranh 3: ước  24.75s → lặng 25.46–25.96 (0.50s) cắt 25.71s
+  ranh 4: ước  33.22s → lặng 33.07–33.72 (0.64s) cắt 33.39s
+  ranh 5: ước  41.60s → lặng 40.57–40.92 (0.34s) cắt 40.74s
+  ranh 6: ước  51.96s → lặng 51.87–52.57 (0.70s) cắt 52.22s
+  ranh 7: ước  60.64s → lặng 60.50–61.13 (0.63s) cắt 60.82s
+  ranh 8: ước  68.46s → lặng 69.08–69.74 (0.66s) cắt 69.41s
+  ranh 9: ước  78.50s → lặng 79.05–79.65 (0.60s) cắt 79.35s
+  → snap được 9/9 ranh giới vào quãng lặng
+Slide 1:    0.00s →    7.97s  = 7.97s  -> line_0.mp3
+Slide 2:    7.97s →   15.76s  = 7.80s  -> line_1.mp3
+Slide 3:   15.76s →   25.71s  = 9.95s  -> line_2.mp3
+Slide 4:   25.71s →   33.39s  = 7.68s  -> line_3.mp3
+Slide 5:   33.39s →   40.74s  = 7.35s  -> line_4.mp3
+Slide 6:   40.74s →   52.22s  = 11.48s  -> line_5.mp3
+Slide 7:   52.22s →   60.82s  = 8.60s  -> line_6.mp3
+Slide 8:   60.82s →   69.41s  = 8.59s  -> line_7.mp3
+Slide 9:   69.41s →   79.35s  = 9.94s  -> line_8.mp3
+Slide 10:   79.35s →   86.32s  = 6.97s  -> line_9.mp3
+Concatenated voiceover: 86.32s -> /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/vnindex-24122026-ngay/output/voiceover_concat.mp3
+Voice: Gemini gemini-2.5-flash-preview-tts / auto-clone
+Style: MC tài chính trẻ, nhiều năng lượng, kể chuyện cuốn hút như narrator phim tài liệ...
+Sending full script to Gemini TTS: 10 slides, 1069 chars
+Full Gemini TTS saved: /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/vnindex-24122026-ngay/output/gemini_full_voiceover.mp3
+
+=== Splitting full Gemini TTS voiceover ===
+=== [2/3] Render HyperFrames (30fps đầy đủ) ===
+=== HyperFrames (vnindex-daily-hf): dung project tai /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/vnindex-24122026-ngay/output/hf ===
+  [captions] Khong co word timing tu whisper -> chia deu theo so tu.
+=== HyperFrames: dung composition tu hf-data.json ===
+TOTAL 90.92 scenes [('cover', 0.0, 8.966), ('score', 8.966, 7.798), ('journey', 16.764, 24.981), ('subs', 41.745, 11.477), ('tf', 53.222, 8.595), ('levels', 61.817, 8.592), ('scen', 70.409, 9.943), ('end', 80.352, 10.568), ('captions', 0, 90.92)]
+=== HyperFrames: render tung khung hinh (90.9s video) ===
+  Trinh duyet render: /home/runner/.cache/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/chrome-headless-shell
+  ◆  Rendering hf → /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/vnindex-24122026-ngay/output/final_video.hf.mp4
+     30fps · high · auto workers (4 cores detected)
+     GPU: browser GPU (auto-detect)
+  [?25l│
+  ◒  Checking browser...
+  [1G[J◇  Browser: env
+  [?25h
+    Lint: 0 error(s), 1 warning(s) — run with --lint-verbose for full output.
+    Continuing render despite lint issues. Use --strict to block errors.
+  HyperFrames render 5%
+  HyperFrames render 20%
+  [WARN] [Render] Measured slow frame capture during auto-worker calibration. {"renderJobId":"7b95e00e-4c5e-45b7-b1f5-17308a56103b","multiplier":1.98,"p95Ms":1188,"sampledFrames":[0,682,1364,2046,2727]}
+  HyperFrames render 30%
+  HyperFrames render 40%
+  HyperFrames render 50%
+  HyperFrames render 60%
+  HyperFrames render 70%
+  HyperFrames render 80%
+  HyperFrames render 90%
+  ◇  /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/vnindex-24122026-ngay/output/final_video.hf.mp4
+     20.2 MB · 1m 30.9s video · rendered in 6m 9.2s
+     beginframe capture · software gpu · compile 1.2s · extract 0.0s · audio 3.6s · probe 0.2s · setup 3.7s · capture 6m 0.1s · encode (during capture) 6m 0.1s · assemble 0.6s
+Final video (HyperFrames): /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/vnindex-24122026-ngay/output/final_video.mp4
+  Video: /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/vnindex-24122026-ngay/output/final_video.mp4
+=== [3/3] Upload YouTube (privacy=private) ===
+  Đăng lên kênh: Kể Chuyện Chứng Khoán - KenvinZone (UCTdVcUQdViXWxcFioFxWYBA)
+{"ok": true, "platform": "youtube", "project": "vnindex-24122026-ngay", "video_id": "vB4o2vr8Bwo", "url": "https://youtu.be/vB4o2vr8Bwo", "studio_url": "https://studio.youtube.com/video/vB4o2vr8Bwo/edit", "privacyStatus": "private", "message": "Uploaded to YouTube. Review in YouTube Studio before publishing.", "channel_id": "UCTdVcUQdViXWxcFioFxWYBA", "channel_title": "Kể Chuyện Chứng Khoán - KenvinZone", "channel_group": "kechuyen"}
+  Xong: https://youtu.be/vB4o2vr8Bwo
