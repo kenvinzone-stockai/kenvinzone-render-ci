@@ -1,0 +1,182 @@
+{
+  "template": "gold-daily-bias-hf",
+  "date": "24/12/2026",
+  "title_html": "BÁO CÁO NHANH VĨ MÔ<br/>&amp; BIAS NGÀY",
+  "eyebrow": "⚡ DAILY FLASH BIAS · VÀNG",
+  "date_prefix": "PHIÊN NGÀY",
+  "regime": "GIẢM MẠNH",
+  "score": -15.8,
+  "history": [
+    [
+      "22/12",
+      -14.3
+    ],
+    [
+      "23/12",
+      -13.2
+    ],
+    [
+      "24/12",
+      -15.8
+    ]
+  ],
+  "trend_tag": "Giảm nhẹ so với phiên trước",
+  "forces": [
+    {
+      "key": "usd",
+      "label": "Áp lực USD",
+      "value": -11.13,
+      "color": "#ef4444"
+    },
+    {
+      "key": "flows",
+      "label": "Dòng tiền & xu hướng",
+      "value": -2.67,
+      "color": "#f87171"
+    },
+    {
+      "key": "gold_spec",
+      "label": "Yếu tố riêng của Vàng",
+      "value": -1.37,
+      "color": "#fb923c"
+    },
+    {
+      "key": "rates",
+      "label": "Lãi suất thực",
+      "value": -1.09,
+      "color": "#ef4444"
+    },
+    {
+      "key": "m2",
+      "label": "Thanh khoản M2",
+      "value": 3.42,
+      "color": "#4ade80"
+    },
+    {
+      "key": "risk",
+      "label": "Khẩu vị rủi ro",
+      "value": 0.77,
+      "color": "#38bdf8"
+    }
+  ],
+  "stress": "Khẩu vị rủi ro ổn định · thanh khoản M2 nâng đỡ",
+  "gamma": {
+    "axis": [
+      325,
+      345
+    ],
+    "net_gex_m": 1.1,
+    "call": {
+      "gld": 340.0,
+      "xau": 3715.0
+    },
+    "flip": {
+      "gld": 331.27,
+      "xau": 3620.0
+    },
+    "spot": {
+      "gld": 331.31,
+      "xau": 3620.1
+    },
+    "put": {
+      "gld": 330.0,
+      "xau": 3606.0
+    }
+  },
+  "scenarios": [
+    {
+      "key": "s_base",
+      "pct": 55,
+      "color": "#fbbf24",
+      "name": "Giằng co sát Put Wall",
+      "desc": "Dao động hẹp giữa Put Wall <b>330.0</b> (≈<b>3606.0</b>) và Gamma Flip <b>331.27</b> (≈<b>3620.0</b>)"
+    },
+    {
+      "key": "s_down",
+      "pct": 30,
+      "color": "#f87171",
+      "name": "Thủng hỗ trợ giảm tiếp",
+      "desc": "Sức ép USD áp đảo, đánh mất Put Wall <b>330.0</b> (≈<b>3606.0</b>) kích hoạt đà bán mới"
+    },
+    {
+      "key": "s_up",
+      "pct": 15,
+      "color": "#4ade80",
+      "name": "Hồi phục kỹ thuật",
+      "desc": "Bật tăng trở lại từ biên dưới, hướng mục tiêu tới Call Wall <b>340.0</b> (≈<b>3715.0</b>)"
+    }
+  ],
+  "actions": [
+    {
+      "icon": "⇆",
+      "color": "#fbbf24",
+      "title": "Giữ phòng thủ trong biên",
+      "desc": "GLD <b>330.0–331.27</b> · ≈ <b>3606.0–3620.0</b> XAUUSD",
+      "keyword": "PHÒNG THỦ"
+    },
+    {
+      "icon": "▲",
+      "color": "#4ade80",
+      "title": "Điều kiện mua lại",
+      "desc": "Đóng cửa vững chắc trên Gamma Flip <b>331.27</b> (≈ <b>3620.0</b>)",
+      "keyword": "CHỜ TÍN HIỆU"
+    },
+    {
+      "icon": "▼",
+      "color": "#f87171",
+      "title": "Rủi ro cần tránh",
+      "desc": "Thủng Put Wall <b>330.0</b> (≈ <b>3606.0</b>) kích hoạt bán tháo",
+      "keyword": "CẮT LỖ DƯỚI 3606"
+    }
+  ],
+  "anchors": {
+    "score": "âm 15.80",
+    "trend": "suy yếu",
+    "neutral": "GIẢM MẠNH",
+    "usd": "âm 11.13",
+    "flows": "âm 2.67",
+    "gold_spec": "âm 1.37",
+    "counterweight": "Đối trọng",
+    "rates": "lãi suất thực",
+    "m2": "dương 3.42",
+    "risk": "khẩu vị rủi ro",
+    "stress": "tín dụng",
+    "gex": "Net GEX",
+    "gex_value": "dương 1.1",
+    "spot": "giá GLD",
+    "spot_xau": "3620.1",
+    "flip": "Gamma Flip",
+    "put": "Put Wall",
+    "call": "Call Wall",
+    "vol": "kìm nén",
+    "s_base": "năm mươi lăm",
+    "s_down": "ba mươi",
+    "s_up": "mười lăm",
+    "act_neutral": "giữ phòng thủ",
+    "act_buy": "đóng cửa",
+    "aurora": "AURORA",
+    "follow": "follow"
+  },
+  "sfx_ticks": [
+    "usd",
+    "flows",
+    "gold_spec",
+    "rates",
+    "m2",
+    "risk",
+    "spot",
+    "flip",
+    "put",
+    "call",
+    "s_base",
+    "s_down",
+    "s_up"
+  ],
+  "sfx_impacts": [
+    "score",
+    "gex"
+  ],
+  "audio_offset": 1.0,
+  "outro_hold": 3.6,
+  "stress_note_html": "✅ Khẩu vị rủi ro và M2 vẫn <b>dương</b>, hệ thống chưa xuất hiện căng thẳng tín dụng ép dòng tiền tháo chạy khỏi Vàng."
+}
