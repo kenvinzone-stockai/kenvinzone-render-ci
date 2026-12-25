@@ -1,0 +1,182 @@
+{
+  "template": "gold-daily-bias-hf",
+  "date": "25/12/2026",
+  "title_html": "BÁO CÁO NHANH VĨ MÔ<br/>&amp; BIAS NGÀY",
+  "eyebrow": "⚡ DAILY FLASH BIAS · VÀNG",
+  "date_prefix": "PHIÊN NGÀY",
+  "regime": "GIẢM MẠNH",
+  "score": -15.1,
+  "history": [
+    [
+      "23/12",
+      -13.2
+    ],
+    [
+      "24/12",
+      -15.8
+    ],
+    [
+      "25/12",
+      -15.1
+    ]
+  ],
+  "trend_tag": "Nhích lên so với phiên trước",
+  "forces": [
+    {
+      "key": "usd",
+      "label": "Áp lực USD",
+      "value": -10.21,
+      "color": "#ef4444"
+    },
+    {
+      "key": "flows",
+      "label": "Dòng tiền & xu hướng",
+      "value": -2.24,
+      "color": "#f87171"
+    },
+    {
+      "key": "gold_spec",
+      "label": "Yếu tố riêng của Vàng",
+      "value": -1.61,
+      "color": "#fb923c"
+    },
+    {
+      "key": "rates",
+      "label": "Lãi suất thực",
+      "value": -1.09,
+      "color": "#ef4444"
+    },
+    {
+      "key": "m2",
+      "label": "Thanh khoản M2",
+      "value": 3.42,
+      "color": "#4ade80"
+    },
+    {
+      "key": "risk",
+      "label": "Khẩu vị rủi ro",
+      "value": 0.73,
+      "color": "#38bdf8"
+    }
+  ],
+  "stress": "Khẩu vị rủi ro ổn định · tín dụng chưa căng",
+  "gamma": {
+    "axis": [
+      325,
+      345
+    ],
+    "net_gex_m": 4.2,
+    "call": {
+      "gld": 340.0,
+      "xau": 3730.0
+    },
+    "flip": {
+      "gld": 331.91,
+      "xau": 3641.0
+    },
+    "spot": {
+      "gld": 332.44,
+      "xau": 3646.7
+    },
+    "put": {
+      "gld": 330.0,
+      "xau": 3620.0
+    }
+  },
+  "scenarios": [
+    {
+      "key": "s_base",
+      "pct": 55,
+      "color": "#fbbf24",
+      "name": "Giằng co trong biên",
+      "desc": "Dao động kìm nén giữa Put Wall <b>330.0</b> (≈<b>3620.0</b>) và Call Wall <b>340.0</b> (≈<b>3730.0</b>)"
+    },
+    {
+      "key": "s_down",
+      "pct": 30,
+      "color": "#f87171",
+      "name": "Phá vỡ giảm",
+      "desc": "Áp lực USD đè nặng, thủng Put Wall <b>330.0</b> (≈<b>3620.0</b>) kích hoạt bán tháo"
+    },
+    {
+      "key": "s_up",
+      "pct": 15,
+      "color": "#4ade80",
+      "name": "Bứt phá hồi phục",
+      "desc": "Bật tăng kỹ thuật vượt Flip, hướng về Call Wall <b>340.0</b> (≈<b>3730.0</b>)"
+    }
+  ],
+  "actions": [
+    {
+      "icon": "⇆",
+      "color": "#fbbf24",
+      "title": "Giữ trung tính trong biên",
+      "desc": "<b>330.0–340.0</b> GLD · ≈ <b>3620.0–3730.0</b> XAUUSD",
+      "keyword": "GIỮ TRUNG TÍNH"
+    },
+    {
+      "icon": "▲",
+      "color": "#4ade80",
+      "title": "Điều kiện mua lại",
+      "desc": "Tích lũy vững trên Gamma Flip <b>331.91</b> (≈ <b>3641.0</b>)",
+      "keyword": "MUA THẬN TRỌNG"
+    },
+    {
+      "icon": "▼",
+      "color": "#f87171",
+      "title": "Rủi ro cần tránh",
+      "desc": "Thủng Put Wall <b>330.0</b> (≈ <b>3620.0</b>) → áp lực bán tăng vọt",
+      "keyword": "QUẢN TRỊ RỦI RO"
+    }
+  ],
+  "anchors": {
+    "score": "âm 15.10",
+    "trend": "ba phiên",
+    "neutral": "GIẢM MẠNH",
+    "usd": "âm 10.21",
+    "flows": "âm 2.24",
+    "gold_spec": "âm 1.61",
+    "counterweight": "Đối trọng",
+    "rates": "lãi suất",
+    "m2": "dương 3.42",
+    "risk": "dương 0.73",
+    "stress": "tín dụng",
+    "gex": "Net GEX",
+    "gex_value": "dương 4.2",
+    "spot": "giá GLD",
+    "spot_xau": "3646.7",
+    "flip": "Gamma Flip",
+    "put": "Put Wall",
+    "call": "Call Wall",
+    "vol": "kìm nén",
+    "s_base": "năm mươi lăm",
+    "s_down": "ba mươi",
+    "s_up": "mười lăm",
+    "act_neutral": "giữ trung tính",
+    "act_buy": "mua lại",
+    "aurora": "AURORA",
+    "follow": "follow KenvinZone"
+  },
+  "sfx_ticks": [
+    "usd",
+    "flows",
+    "gold_spec",
+    "rates",
+    "m2",
+    "risk",
+    "spot",
+    "flip",
+    "put",
+    "call",
+    "s_base",
+    "s_down",
+    "s_up"
+  ],
+  "sfx_impacts": [
+    "score",
+    "gex"
+  ],
+  "audio_offset": 1.0,
+  "outro_hold": 3.6,
+  "stress_note_html": "✅ Khẩu vị rủi ro (+0.73) và thanh khoản M2 (+3.42) vẫn <b>dương</b>, hệ thống tín dụng chưa có dấu hiệu căng thẳng ép rút vốn."
+}
