@@ -6410,3 +6410,69 @@ Final video (HyperFrames): /home/runner/work/kenvinzone-render-ci/kenvinzone-ren
   Đăng lên kênh: Kể Chuyện Chứng Khoán - KenvinZone (UCTdVcUQdViXWxcFioFxWYBA)
 {"ok": true, "platform": "youtube", "project": "vnindex-24122026-ngay", "video_id": "vB4o2vr8Bwo", "url": "https://youtu.be/vB4o2vr8Bwo", "studio_url": "https://studio.youtube.com/video/vB4o2vr8Bwo/edit", "privacyStatus": "private", "message": "Uploaded to YouTube. Review in YouTube Studio before publishing.", "channel_id": "UCTdVcUQdViXWxcFioFxWYBA", "channel_title": "Kể Chuyện Chứng Khoán - KenvinZone", "channel_group": "kechuyen"}
   Xong: https://youtu.be/vB4o2vr8Bwo
+=== DECK: equity-us-25122026 | template=equity-bias-hf | preset giọng=giai-ma-nganh ===
+  Đã tái tạo config/tts.json (giọng clone).
+  Kênh đích: @kenvinzone (nhóm dòng video: kenvinzone)
+  Đã tái tạo config/social-upload.json từ secret.
+=== [0/3] Cổng QA (zero-credit) ===
+  [captions] Khong co word timing tu whisper -> chia deu theo so tu.
+QA equity-us-25122026 [equity-bias-hf]: 15 khung · 0 lỗi · 0 cảnh báo → /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/equity-us-25122026/output/qa
+  [phát âm] đã áp từ điển phiên âm cho giọng đọc (chữ hiển thị giữ nguyên).
+=== [1/3] Tạo giọng đọc (gemini) ===
+Full voiceover 80.57s · 47 quãng lặng · 7 dòng
+  ranh 1: ước   9.96s → lặng 8.81–9.39 (0.57s) cắt 9.10s
+  ranh 2: ước  20.89s → lặng 20.01–20.64 (0.62s) cắt 20.32s
+  ranh 3: ước  33.88s → lặng 36.49–37.15 (0.65s) cắt 36.82s
+  ranh 4: ước  45.24s → lặng 47.55–48.18 (0.63s) cắt 47.87s
+  ranh 5: ước  57.97s → lặng 62.14–62.56 (0.42s) cắt 62.35s
+  ranh 6: ước  71.07s → lặng 73.34–73.97 (0.63s) cắt 73.66s
+  → snap được 6/6 ranh giới vào quãng lặng
+Slide 1:    0.00s →    9.10s  = 9.10s  -> line_0.mp3
+Slide 2:    9.10s →   20.32s  = 11.22s  -> line_1.mp3
+Slide 3:   20.32s →   36.82s  = 16.50s  -> line_2.mp3
+Slide 4:   36.82s →   47.87s  = 11.05s  -> line_3.mp3
+Slide 5:   47.87s →   62.35s  = 14.48s  -> line_4.mp3
+Slide 6:   62.35s →   73.66s  = 11.31s  -> line_5.mp3
+Slide 7:   73.66s →   80.57s  = 6.91s  -> line_6.mp3
+Concatenated voiceover: 80.57s -> /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/equity-us-25122026/output/voiceover_concat.mp3
+Voice: Gemini gemini-2.5-flash-preview-tts / auto-clone
+Style: MC tài chính trẻ, nhiều năng lượng, kể chuyện cuốn hút như narrator phim tài liệ...
+Sending full script to Gemini TTS: 7 slides, 1047 chars
+Full Gemini TTS saved: /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/equity-us-25122026/output/gemini_full_voiceover.mp3
+
+=== Splitting full Gemini TTS voiceover ===
+=== [2/3] Render HyperFrames (30fps đầy đủ) ===
+=== HyperFrames (equity-bias-hf): dung project tai /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/equity-us-25122026/output/hf ===
+  [captions] Khong co word timing tu whisper -> chia deu theo so tu.
+=== HyperFrames: dung composition tu hf-data.json ===
+TOTAL 85.17 scenes [('hook', 0.0, 10.1), ('spx', 10.1, 27.72), ('nas', 37.82, 25.53), ('cmp', 63.35, 11.306), ('cta', 74.656, 10.514), ('captions', 0, 85.17)]
+=== HyperFrames: render tung khung hinh (85.2s video) ===
+  Trinh duyet render: /home/runner/.cache/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-linux64/chrome-headless-shell
+  ◆  Rendering hf → /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/equity-us-25122026/output/final_video.hf.mp4
+     30fps · high · auto workers (4 cores detected)
+     GPU: browser GPU (auto-detect)
+  [?25l│
+  ◒  Checking browser...
+  [1G[J◇  Browser: env
+  [?25h
+    Lint: 2 error(s), 1 warning(s) — run with --lint-verbose for full output.
+    Continuing render despite lint issues. Use --strict to block errors.
+  HyperFrames render 5%
+  HyperFrames render 20%
+  [WARN] [Render] Measured slow frame capture during auto-worker calibration. {"renderJobId":"c6925c5e-3c8b-48ff-bd1b-1bbf5780f312","multiplier":1.73,"p95Ms":1037,"sampledFrames":[0,639,1278,1917,2555]}
+  HyperFrames render 30%
+  HyperFrames render 40%
+  HyperFrames render 50%
+  HyperFrames render 60%
+  HyperFrames render 70%
+  HyperFrames render 80%
+  HyperFrames render 90%
+  ◇  /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/equity-us-25122026/output/final_video.hf.mp4
+     17.5 MB · 1m 25.2s video · rendered in 5m 3.6s
+     beginframe capture · software gpu · compile 1.4s · extract 0.0s · audio 3.4s · probe 0.3s · setup 3.7s · capture 4m 54.6s · encode (during capture) 4m 54.6s · assemble 0.5s
+Final video (HyperFrames): /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/equity-us-25122026/output/final_video.mp4
+  Video: /home/runner/work/kenvinzone-render-ci/kenvinzone-render-ci/slide/equity-us-25122026/output/final_video.mp4
+=== [3/3] Upload YouTube (privacy=private) ===
+  Đăng lên kênh: Kenvin Trading Zone (UCbUOkCbABZqsT1XmViIk1SA)
+{"ok": true, "platform": "youtube", "project": "equity-us-25122026", "video_id": "PRoBDOZVWz4", "url": "https://youtu.be/PRoBDOZVWz4", "studio_url": "https://studio.youtube.com/video/PRoBDOZVWz4/edit", "privacyStatus": "private", "message": "Uploaded to YouTube. Review in YouTube Studio before publishing.", "channel_id": "UCbUOkCbABZqsT1XmViIk1SA", "channel_title": "Kenvin Trading Zone", "channel_group": "kenvinzone"}
+  Xong: https://youtu.be/PRoBDOZVWz4

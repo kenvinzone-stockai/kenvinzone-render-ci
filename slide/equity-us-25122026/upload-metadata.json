@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq Trung Lập: Phân Kỳ Tuần Ngày & Cấu Trúc Gamma",
+    "description": "📊 Bản tin Phân tích Định lượng S&P 500 & Nasdaq từ KenvinZone Analytics.\n\nCả hai chỉ số S&P 500 và Nasdaq đều đang ở trạng thái TRUNG LẬP với Bias ngày lần lượt là +1.3 và +3.0. Dù khung ngày xuất hiện nhịp hồi nhẹ từ độ rộng thị trường, sức ép từ đồng USD mạnh và khung tuần âm cảnh báo nguy cơ rung lắc giằng co trong các phiên tới.\n\n📌 Điểm nhấn dữ liệu:\n- S&P 500: Bias ngày +1.3 (tuần -3.3), SPY Net GEX +529 triệu, Spot 740.23 trên Gamma Flip 735.1\n- Nasdaq: Bias ngày +3.0 (tuần -2.3), QQQ Net GEX +258 triệu, Spot 680.84 trên Gamma Flip 672.39\n\n⚠️ Lưu ý: Nội dung chỉ nhằm mục đích cung cấp dữ liệu định lượng tham khảo, KHÔNG phải lời khuyên đầu tư.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "kenvinzone",
+      "aurora",
+      "phân tích định lượng",
+      "gamma spy",
+      "gamma qqq",
+      "net gex",
+      "gamma flip",
+      "put wall",
+      "call wall",
+      "đầu tư mỹ"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "25/12/2026"
+  }
+}
