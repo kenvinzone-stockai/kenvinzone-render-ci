@@ -1,0 +1,228 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "26/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Duy Khánh",
+    "headline": "Phố Wall đón Giáng sinh trong sắc xanh, Dow Jones tăng gần 2% sau một tuần",
+    "date": "25/12/2026",
+    "url": "https://moneyf.vn/pho-wall-don-giang-sinh-trong-sac-xanh-dow-jones-t-fuenoqr5"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "",
+    "stamp": "DOW JONES TĂNG GẦN 2%",
+    "stamp_tone": "green",
+    "title_key": "TĂNG GẦN 2%",
+    "title_tone": "green",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "PHỐ WALL ĐÓN NOEL",
+      "DOW JONES TĂNG GẦN 2%"
+    ],
+    "sub": "Sắc xanh lan tỏa nhưng thanh khoản sụt giảm mạnh",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "Dow Jones +1,9%/tuần",
+        "tone": "up"
+      },
+      {
+        "icon": "↘",
+        "text": "Thanh khoản -44%",
+        "tone": "down"
+      },
+      {
+        "icon": "◆",
+        "text": "Đình chiến Mỹ - Trung",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Thị trường chứng khoán Mỹ khép lại tuần Giáng sinh đầy tích cực khi <mark>Dow Jones tăng gần 2%</mark>, dẫu vậy khối lượng giao dịch lại sụt giảm tới gần 44%."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "khởi sắc ra sao?"
+    ],
+    "stats": [
+      {
+        "value": 1.9,
+        "decimals": 1,
+        "unit": "%",
+        "label": "Dow Jones theo tuần",
+        "badge": "+432 điểm phiên 24/12",
+        "tone": "up",
+        "beat": 1
+      },
+      {
+        "value": 7430,
+        "decimals": 0,
+        "unit": "điểm",
+        "label": "Chỉ số S&P 500",
+        "badge": "Cách đỉnh <5%",
+        "tone": "gold",
+        "beat": 1
+      },
+      {
+        "value": -44,
+        "decimals": 0,
+        "unit": "%",
+        "label": "Thanh khoản toàn sàn",
+        "badge": "So với TB 20 phiên",
+        "tone": "down",
+        "beat": 2
+      }
+    ],
+    "note": "Các chỉ số Phố Wall phục hồi tốt nhưng dòng tiền giao dịch khá trầm lắng."
+  },
+  "s3": {
+    "title_lines": [
+      "Động lực nâng đỡ",
+      "thị trường là gì?"
+    ],
+    "mode": "grid",
+    "lead": "Sự phân hóa giữa các nhóm ngành",
+    "grid": [
+      {
+        "name": "Dịch vụ TT",
+        "tickers": "META · GOOGL",
+        "display": "+1,2%",
+        "tone": "up",
+        "beat": 2
+      },
+      {
+        "name": "Tài chính",
+        "tickers": "BAC",
+        "display": "+1,2%",
+        "tone": "up",
+        "beat": 2
+      },
+      {
+        "name": "Bán dẫn",
+        "tickers": "NVDA · MRVL",
+        "display": "-4,4%/tuần",
+        "tone": "down",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 6,
+      "suffix": "tháng",
+      "text": "Mỹ và Trung Quốc gia hạn thỏa thuận đình chiến thương mại",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển",
+      "giữa các mảng?"
+    ],
+    "cards": [
+      {
+        "big": "10,42 tỷ CP",
+        "title": "Thanh khoản hụt hơi",
+        "text": "Khối lượng giao dịch sụt giảm mạnh gần 44% so với bình quân 20 phiên gần nhất."
+      },
+      {
+        "big": "-4,4% tuần",
+        "title": "Nhóm chip chịu áp lực",
+        "text": "Chỉ số bán dẫn suy yếu do lo ngại quy định hạn chế xuất khẩu chip AI sang Trung Quốc."
+      },
+      {
+        "big": "< 5% đỉnh",
+        "title": "Thu hẹp khoảng cách",
+        "text": "Nhịp hồi phục kéo S&P 500 tiến sát đỉnh lịch sử với mức tăng 8,6% từ đầu năm."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Ba điểm then chốt",
+      "cần bóc tách?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "THỎA THUẬN",
+        "title": "Hạ nhiệt thuế quan",
+        "text": "Mỹ - Trung đồng thuận kéo dài thời gian đình chiến giúp thị trường giải tỏa tâm lý."
+      },
+      {
+        "color": "yellow",
+        "tag": "THANH KHOẢN",
+        "title": "Độ bền nhịp tăng",
+        "text": "Giao dịch trước kỳ nghỉ lễ thưa thớt khiến lực cầu chưa thực sự mang tính bền vững."
+      },
+      {
+        "color": "red",
+        "tag": "LÃI SUẤT",
+        "title": "Biến số từ Fed",
+        "text": "Xác suất Fed tiếp tục tăng lãi suất vào tháng 1 vẫn là rào cản tâm lý lớn."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Tác động thế nào",
+      "đến VN-Index?"
+    ],
+    "chain": [
+      {
+        "title": "Hạ nhiệt căng thẳng",
+        "text": "Kéo dài <b>đình chiến</b> giúp giải tỏa tâm lý lo ngại",
+        "beat": 1
+      },
+      {
+        "title": "Hiệu ứng lan tỏa",
+        "text": "Hỗ trợ VN-Index duy trì <b>quán tính phục hồi</b>",
+        "beat": 1
+      },
+      {
+        "title": "Thanh khoản thận trọng",
+        "text": "Cảnh giác khi <b>thanh khoản sụt giảm</b> cuối năm",
+        "beat": 2
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư",
+      "nên hành động gì?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Kiểm soát tài khoản",
+        "text": "Đặt trọng tâm vào <b>quản trị rủi ro</b> vị thế",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Tái cơ cấu danh mục",
+        "text": "Chủ động <b>hạ tỷ trọng</b> ở các nhịp kéo rướn",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Kiên nhẫn quan sát",
+        "text": "Bình tĩnh <b>chờ dòng tiền</b> lớn quay trở lại",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Đà tăng trong kỳ nghỉ lễ có đủ sức chống đỡ áp lực lãi suất?",
+    "cta": "Theo dõi KenvinZone để cập nhật xu hướng dòng tiền"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
