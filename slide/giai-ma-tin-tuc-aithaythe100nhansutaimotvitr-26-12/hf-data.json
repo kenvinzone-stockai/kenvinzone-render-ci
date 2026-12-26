@@ -1,0 +1,202 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "26/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Duy Khánh - Bắc Nam",
+    "headline": "AI thay thế 100% nhân sự tại một vị trí trong công ty quản lý quỹ Việt Nam",
+    "date": "25/12/2026",
+    "url": "https://moneyf.vn/ai-thay-the-100-nhan-su-tai-mot-vi-tri-trong-cong-ny4vnp0f"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "THAY THẾ 100% RESEARCH",
+    "stamp_tone": "red",
+    "title_key": "100% NHÂN SỰ",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "Quỹ đầu tư Việt Nam",
+      "AI thay thế 100% nhân sự"
+    ],
+    "sub": "Làn sóng sa thải và tự động hóa lan tới giới tài chính",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "Research: 0 người",
+        "tone": "down"
+      },
+      {
+        "icon": "↳",
+        "text": "Quỹ định lượng 2027",
+        "tone": "blue"
+      },
+      {
+        "icon": "◆",
+        "text": "Tech x Finance",
+        "tone": "gold"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Một công ty quản lý quỹ tại Việt Nam vừa xác nhận <mark>thay thế toàn bộ 100% nhân sự</mark> bộ phận nghiên cứu phân tích bằng trí tuệ nhân tạo."
+  },
+  "s2": {
+    "title_lines": [
+      "Bước ngoặt lớn",
+      "tại quỹ nội"
+    ],
+    "stats": [
+      {
+        "value": 100,
+        "decimals": 0,
+        "unit": "%",
+        "label": "Nhân sự phân tích bị thay thế",
+        "badge": "0 chuyên viên",
+        "tone": "gold",
+        "beat": 1
+      }
+    ],
+    "note": "Toàn bộ khâu research truyền thống đã được tự động hóa bằng thuật toán."
+  },
+  "s3": {
+    "title_lines": [
+      "Cơ cấu nhân sự",
+      "thay đổi ra sao?"
+    ],
+    "mode": "vs",
+    "lead": "Mô hình SSIAM cũ và Việt Cát hiện tại",
+    "vs": [
+      {
+        "label": "Mô hình cũ (SSIAM)",
+        "display": "12/15 người",
+        "tone": "up",
+        "note": "80% quân số làm phân tích",
+        "beat": 1
+      },
+      {
+        "label": "Việt Cát hiện nay",
+        "display": "0 người",
+        "tone": "down",
+        "note": "AI làm sạch khâu nghiên cứu",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 0,
+      "suffix": " người",
+      "text": "Không còn bất kỳ nhân sự phân tích chuyên trách nào",
+      "beat": 2
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Tự động hóa",
+      "những mảng nào?"
+    ],
+    "cards": [
+      {
+        "big": "100%",
+        "title": "Nghiên cứu dữ liệu",
+        "text": "Đọc báo cáo và lọc chỉ số tự động"
+      },
+      {
+        "big": "T1/2027",
+        "title": "Quỹ định lượng",
+        "text": "Ra mắt quỹ giao dịch hoàn toàn bằng thuật toán"
+      },
+      {
+        "big": "Con người",
+        "title": "Giám sát & Quản trị",
+        "text": "Kiểm thử sai số và đưa ra quyết định cuối"
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Tác động thực tế",
+      "đến các khâu?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "THẮNG THẾ",
+        "title": "Xử lý dữ liệu",
+        "text": "AI tổng hợp báo cáo tài chính siêu tốc"
+      },
+      {
+        "color": "yellow",
+        "tag": "LƯU Ý",
+        "title": "Kiểm thử mô hình",
+        "text": "P/E rẻ phát lệnh mua chưa chắc đã thắng"
+      },
+      {
+        "color": "red",
+        "tag": "KHÓ THAY",
+        "title": "Quan hệ khách hàng",
+        "text": "Tương tác và thấu cảm vẫn cần con người"
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Lăng kính phân tích",
+      "từ chuyên gia"
+    ],
+    "chain": [
+      {
+        "title": "Đèn xanh",
+        "text": "Tối ưu chi phí và tăng tốc độ <b>xử lý dữ liệu</b>",
+        "beat": 1
+      },
+      {
+        "title": "Đèn vàng",
+        "text": "Chiến lược lịch sử có thể bị sai lệch khi <b>backtest</b>",
+        "beat": 2
+      },
+      {
+        "title": "Đèn đỏ",
+        "text": "Không thể phó mặc vì cần người <b>chịu trách nhiệm</b>",
+        "beat": 3
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Hành động nào",
+      "cho nhà đầu tư?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Tận dụng AI",
+        "text": "Dùng công cụ để <b>sàng lọc cổ phiếu</b> nhanh hơn",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Độc lập tư duy",
+        "text": "Tự mình <b>kiểm chứng số liệu</b> trước khi giải ngân",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Tránh máy móc",
+        "text": "Không mua bán mù quáng theo <b>tín hiệu tự động</b>",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "AI là trợ thủ lọc số liệu đắc lực, nhưng kỷ luật quản trị vốn mới là yếu tố quyết định thắng bại.",
+    "cta": "Theo dõi KenvinZone để cập nhật xu hướng thị trường"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
