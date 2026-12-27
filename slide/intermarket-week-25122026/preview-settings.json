@@ -1,0 +1,44 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Tuần qua, cả S&P 500, Nasdaq và Vàng đều rơi vào trạng thái điều chỉnh nhẹ với điểm composite liên thị trường đạt âm 6.3 điểm, đặt ra dấu hỏi lớn về đà tăng cuối năm.",
+    "Bức tranh vĩ mô phản ánh lực cản bao trùm đến từ sự trỗi dậy của đồng USD ở mức âm 7.54 điểm, hoàn toàn áp đảo lực nâng đỡ khiêm tốn từ thanh khoản M2.",
+    "S&P 500 ghi nhận điểm tuần âm 3.3 khi áp lực cơ cấu vị thế âm 5.85 điểm triệt tiêu lực hỗ trợ tích cực từ độ rộng thị trường.",
+    "Nasdaq dừng ở mức trung lập âm 2.3 điểm khi sức ép tỷ giá từ đồng USD tiếp tục kìm hãm xung lực của nhóm công nghệ dù độ rộng thị trường vẫn giữ điểm dương.",
+    "Vàng chịu thiệt hại nặng nề nhất với điểm tuần âm 13.2 khi lực ghìm dữ dội từ đồng USD đè bẹp hoàn toàn sự hỗ trợ từ thanh khoản M2 toàn cầu.",
+    "Dòng vốn hiện tại đang rút lui khỏi các vị thế rủi ro cao để chuyển dịch sang trạng thái phòng thủ và chờ đợi tín hiệu hạ nhiệt từ tỷ giá.",
+    "Kịch bản tuần tới dự phóng năm mươi phần trăm khả năng thị trường giằng co tích lũy, ba mươi phần trăm chịu áp lực bán tiếp diễn, và hai mươi phần trăm phục hồi kỹ thuật ngắn hạn.",
+    "Chiến lược tối ưu là ưu tiên bảo toàn vốn, hạ quy mô đòn bẩy và đừng quên theo dõi cập nhật định lượng từ KenvinZone cùng mô hình AURORA."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Tuần qua, cả S&P 500, Nasdaq và Vàng đều rơi vào trạng thái điều chỉnh nhẹ với điểm composite liên thị trường đạt âm 6.3 điểm, đặt ra dấu hỏi lớn về đà tăng cuối năm.",
+      "Bức tranh vĩ mô phản ánh lực cản bao trùm đến từ sự trỗi dậy của đồng USD ở mức âm 7.54 điểm, hoàn toàn áp đảo lực nâng đỡ khiêm tốn từ thanh khoản M2.",
+      "S&P 500 ghi nhận điểm tuần âm 3.3 khi áp lực cơ cấu vị thế âm 5.85 điểm triệt tiêu lực hỗ trợ tích cực từ độ rộng thị trường.",
+      "Nasdaq dừng ở mức trung lập âm 2.3 điểm khi sức ép tỷ giá từ đồng USD tiếp tục kìm hãm xung lực của nhóm công nghệ dù độ rộng thị trường vẫn giữ điểm dương.",
+      "Vàng chịu thiệt hại nặng nề nhất với điểm tuần âm 13.2 khi lực ghìm dữ dội từ đồng USD đè bẹp hoàn toàn sự hỗ trợ từ thanh khoản M2 toàn cầu.",
+      "Dòng vốn hiện tại đang rút lui khỏi các vị thế rủi ro cao để chuyển dịch sang trạng thái phòng thủ và chờ đợi tín hiệu hạ nhiệt từ tỷ giá.",
+      "Kịch bản tuần tới dự phóng năm mươi phần trăm khả năng thị trường giằng co tích lũy, ba mươi phần trăm chịu áp lực bán tiếp diễn, và hai mươi phần trăm phục hồi kỹ thuật ngắn hạn.",
+      "Chiến lược tối ưu là ưu tiên bảo toàn vốn, hạ quy mô đòn bẩy và đừng quên theo dõi cập nhật định lượng từ KenvinZone cùng mô hình AURORA."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}

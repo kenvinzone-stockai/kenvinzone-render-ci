@@ -1,0 +1,131 @@
+{
+  "template": "intermarket-weekly-hf",
+  "date": "25/12/2026",
+  "eyebrow": "⚡ WEEKLY · LIÊN THỊ TRƯỜNG",
+  "title_html": "TỔNG KẾT ĐỊNH LƯỢNG<br/>LIÊN THỊ TRƯỜNG",
+  "date_prefix": "TUẦN · dữ liệu đến",
+  "composite": {
+    "score": -6.3,
+    "regime": "GIẢM"
+  },
+  "assets": [
+    {
+      "key": "spx",
+      "name": "S&P 500",
+      "ticker": "SPX",
+      "accent": "#38bdf8",
+      "score": -3.3,
+      "regime": "GIẢM",
+      "top": {
+        "label": "Vị thế",
+        "value": -5.85
+      },
+      "support": {
+        "label": "Độ rộng TT",
+        "value": 3.6
+      },
+      "drag": {
+        "label": "Vị thế",
+        "value": -5.85
+      },
+      "gamma_neg": false,
+      "expected_move": 3.5
+    },
+    {
+      "key": "nas",
+      "name": "Nasdaq 100",
+      "ticker": "NASDAQ",
+      "accent": "#a78bfa",
+      "score": -2.3,
+      "regime": "TRUNG LẬP",
+      "top": {
+        "label": "Đồng USD",
+        "value": -5.98
+      },
+      "support": {
+        "label": "Độ rộng TT",
+        "value": 3.5
+      },
+      "drag": {
+        "label": "Đồng USD",
+        "value": -5.98
+      },
+      "gamma_neg": false,
+      "expected_move": 4.7
+    },
+    {
+      "key": "gold",
+      "name": "Vàng",
+      "ticker": "XAUUSD",
+      "accent": "#fbbf24",
+      "score": -13.2,
+      "regime": "GIẢM",
+      "top": {
+        "label": "Đồng USD",
+        "value": -11.22
+      },
+      "support": {
+        "label": "Thanh khoản M2",
+        "value": 3.06
+      },
+      "drag": {
+        "label": "Đồng USD",
+        "value": -11.22
+      },
+      "gamma_neg": false,
+      "expected_move": 3.6
+    }
+  ],
+  "macro": [
+    {
+      "label": "Đồng USD",
+      "value": -7.54,
+      "color": "#ef4444"
+    },
+    {
+      "label": "Vị thế",
+      "value": -3.44,
+      "color": "#f87171"
+    },
+    {
+      "label": "Thanh khoản M2",
+      "value": 2.3,
+      "color": "#4ade80"
+    },
+    {
+      "label": "Độ rộng TT",
+      "value": 1.92,
+      "color": "#38bdf8"
+    },
+    {
+      "label": "Quyền chọn",
+      "value": 1.18,
+      "color": "#22d3ee"
+    },
+    {
+      "label": "Lãi suất thực",
+      "value": -0.48,
+      "color": "#fb923c"
+    }
+  ],
+  "rotation_tag": "Dòng tiền co cụm về thế <b>phòng thủ</b>, quan sát đà tăng của <b>đồng USD</b>.",
+  "scenarios": [
+    {
+      "pct": 50,
+      "color": "#fbbf24",
+      "name": "Tích lũy biên hẹp"
+    },
+    {
+      "pct": 30,
+      "color": "#f87171",
+      "name": "Áp lực USD gia tăng"
+    },
+    {
+      "pct": 20,
+      "color": "#4ade80",
+      "name": "Phục hồi kỹ thuật"
+    }
+  ],
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}

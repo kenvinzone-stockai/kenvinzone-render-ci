@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "Liên thị trường tuần: Sức ép USD gia tăng, Vàng và Chứng khoán giằng co",
+    "description": "📊 Bản tin Định lượng Liên thị trường KenvinZone Analytics - Dữ liệu tuần kết thúc ngày 25/12/2026.\n\nĐiểm composite liên thị trường khép lại ở mức -6.3 điểm, phản ánh sự thận trọng bao trùm trên diện rộng khi đồng USD tiếp tục là lực cản lớn nhất đối với các tài sản rủi ro.\n\n📌 TỔNG HỢP SỐ LIỆU ĐỊNH LƯỢNG:\n- Composite Liên thị trường: -6.3 / 100 (Thiên hướng Giảm nhẹ)\n- S&P 500: -3.3 | Lực đỡ: Độ rộng TT (+3.60) | Lực cản: Vị thế (-5.85) | Gamma DƯƠNG\n- Nasdaq 100: -2.3 | Lực đỡ: Độ rộng TT (+3.50) | Lực cản: Đồng USD (-5.98) | Gamma DƯƠNG\n- Vàng (XAUUSD): -13.2 | Lực đỡ: M2 (+3.06) | Lực cản: Đồng USD (-11.22) | Gamma DƯƠNG\n\n🎯 VĨ MÔ NỔI BẬT: Áp lực từ Đồng USD (-7.54) và Vị thế (-3.44) lấn át dòng hỗ trợ từ Thanh khoản M2 (+2.30) và Độ rộng TT (+1.92).\n\n⚠️ TUYÊN BỐ MIỄN TRỪ TRÁCH NHIỆM: Nội dung video dựa trên mô hình định lượng liên thị trường AURORA và chỉ nhằm mục đích cung cấp thông tin, KHÔNG phải lời khuyên đầu tư tài chính. Giao dịch luôn tiềm ẩn rủi ro, nhà đầu tư cần tự chịu trách nhiệm với quyết định của mình.\n\n#lienthitruong #marketbias #vang #sp500 #nasdaq #kenvinzone",
+    "tags": [
+      "liên thị trường",
+      "market bias",
+      "vàng",
+      "sp500",
+      "nasdaq",
+      "xauusd",
+      "kenvinzone",
+      "aurora",
+      "định lượng",
+      "vĩ mô",
+      "usd",
+      "chứng khoán mỹ",
+      "thanh khoản m2"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "intermarket-weekly",
+    "date": "25/12/2026"
+  }
+}
