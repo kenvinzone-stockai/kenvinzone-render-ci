@@ -1,0 +1,170 @@
+ KenvinZone
+Phân tích chiến lược VNINDEX · HoSE
+● Tự động
+VNINDEX    28/12/2026 15:01
+⚡ Quan điểm nhanh
+VNINDEX đang trong downtrend đa khung với D1 oversold sâu (RSI 41.95... à
+phải dùng đúng số liệu, D1 RSI thực = 22.89) và giá nằm dưới toàn bộ EMA
+D1, cho thấy áp lực bán vẫn chi phối. Phiên chiều có nhịp hồi kỹ thuật nhẹ
+từ vùng đáy 1551.97 nhưng chưa đủ tín hiệu đảo chiều cấu trúc.
+41
+/ 100 điểm
+Avoid New Entry
+62%
+Kỹ thuật
+10/30
+D1/3D/H4 đồng pha Bearish Full Alignment, chỉ W1 còn giữ trend tăng nhưng
+momentum yếu dần, cấu trúc tổng thể nghiêng mạnh về giảm
+Timing
+8/20
+Giá đang ở vùng oversold sâu, có thể xuất hiện bounce kỹ thuật nhưng thời
+điểm vào lệnh mới rất rủi ro do chưa xác nhận đáy
+Dòng tiền
+9/20
+Vol Ratio 0.97 dưới trung bình, thanh khoản hồi phục yếu, chưa đủ cơ sở xác
+nhận dòng tiền bắt đáy mạnh
+Sector
+6/15
+Thiếu dữ liệu chi tiết sector, nhưng bối cảnh giảm điểm toàn chỉ số cho
+thấy độ rộng thị trường tiêu cực
+Rủi ro
+8/15
+Rủi ro margin call cao khi thị trường giảm sâu nhanh, cần thận trọng với
+các vị thế đòn bẩy
+🇻🇳 Bối cảnh thị trường
+Chỉ số đóng cửa phiên gần nhất giảm mạnh từ vùng 1673-1726 (EMA50/EMA200
+D1) xuống 1556, phá vỡ toàn bộ hỗ trợ ngắn hạn. Giá hiện tại 1556.49 đang
+test lại vùng low 20 bar 1551.97, đồng thời prev day low 1554.55 đã bị
+xuyên thủng trong phiên rồi hồi phục nhẹ cuối phiên. Cấu trúc D1 Full
+Bearish Alignment xác nhận xu hướng giảm chủ đạo chưa kết thúc.
+🔑 Vĩ mô & Catalyst
+Áp lực bán tháo đa khung thời gian
+D1, 3D, H4 đều Bearish với EMA Full Bearish Alignment, RSI D1 oversold
+22.89 cho thấy lực bán đã diễn ra quyết liệt nhiều phiên liên tiếp, có thể
+do thông tin vĩ mô hoặc chính sách tác động diện rộng
+Áp lực bán tháo đa khung thời gian
+D1, 3D, H4 đều Bearish với EMA Full Bearish Alignment, RSI D1 oversold
+22.89 cho thấy lực bán đã diễn ra quyết liệt nhiều phiên liên tiếp, có thể
+do thông tin vĩ mô hoặc chính sách tác động diện rộng
+Vùng giá chiết khấu sâu so với EMA200 D1
+Giá 1556 thấp hơn EMA200 D1 (1726.93) khoảng 170 điểm, mức chiết khấu lớn
+có thể thu hút dòng tiền bắt đáy nhưng rủi ro bull trap cao nếu chưa có
+catalyst đảo chiều rõ ràng
+📊 Phân tích đa khung thời gian
+📅 Weekly (W1)
+W1 vẫn giữ trend Bullish về mặt tổng thể nhưng RSI đã vào Bearish Zone và
+MACD bias Bearish, cho thấy đà tăng dài hạn đang suy yếu nhanh, cần theo
+dõi sát liệu đây là nhịp điều chỉnh trong uptrend hay bắt đầu đảo chiều cấu
+trúc lớn.
+📐 3 ngày (3D)
+3D chuyển sang Bearish trend với RSI Oversold và MACD Bearish, xác nhận áp
+lực giảm đã lan sang khung trung hạn, đồng pha với D1 và H4, tăng độ tin
+cậy cho kịch bản điều chỉnh sâu đang diễn ra.
+📈 Daily (D1)
+D1 Bearish toàn diện: EMA Full Bearish Alignment, giá nằm dưới cả EMA20
+(1631.32), EMA50 (1675.24) và EMA200 (1726.93). RSI D1 thực tế ở mức 22.89
+- oversold sâu, MACD hist -7.71 âm mạnh. Đây là tín hiệu bán tháo rõ ràng,
+tuy nhiên vùng oversold sâu cũng tạo điều kiện cho nhịp hồi kỹ thuật ngắn
+hạn (technical bounce) trước khi xu hướng chính tiếp diễn.
+⚡ M15
+M15 Full Bearish Alignment nhưng momentum đang Neutral/Compressing kèm
+Bullish Pin Bar cuối phiên, báo hiệu lực bán đang chững lại tạm thời ở vùng
+hỗ trợ 1551-1554. Đây chỉ là trigger ngắn hạn, không đủ sức lật ngược
+thesis giảm của D1/3D/H4.
+💰 Dòng tiền & Thanh khoản
+Vol Ratio 0.97 cho thấy thanh khoản phiên hiện tại thấp hơn trung bình,
+dòng tiền chưa thể hiện quyết liệt ở cả hai chiều mua/bán. Thanh khoản yếu
+trong nhịp hồi là dấu hiệu cảnh báo lực cầu bắt đáy còn yếu, chưa đủ để xác
+nhận đảo chiều bền vững.
+🔄 Sector Rotation
+🟢 Dẫn dắt
+Chưa xác định rõ nhóm dẫn dắt do dữ liệu sector không có trong webhook
+🔵 Đang hút tiền
+Cần theo dõi nhóm bluechip VN30 có dấu hiệu chững giảm sớm hơn thị trường
+chung
+🟡 Tăng nóng
+Nhóm midcap/penny có thể biến động mạnh khi VNINDEX test đáy, rủi ro cao
+🔴 Nên tránh
+Nhóm cổ phiếu đã giảm sâu dưới EMA200 dài hạn chưa có tín hiệu tạo đáy kỹ
+thuật rõ ràng
+👁 Góc nhìn
+🏦 Quỹ / Tổ chức
+Với cấu trúc D1 Bearish toàn diện và RSI oversold sâu, dòng tiền tổ
+chức/khối ngoại nhiều khả năng đang thận trọng đứng ngoài hoặc giải ngân
+nhỏ giọt tại vùng hỗ trợ, chưa có tín hiệu gom hàng mạnh qua volume.
+👤 Trader cá nhân
+Nhà đầu tư cá nhân cần tránh bắt đáy sớm khi xu hướng chính vẫn Bearish,
+đặc biệt lưu ý rủi ro kẹt margin nếu giải ngân tại vùng giá chưa xác nhận
+đáy bền vững.
+📋 Ma trận kịch bản
+KB1 45%
+Technical bounce từ vùng oversold
+Điều kiện kích hoạt
+Giá giữ vững trên 1551.97 kèm volume tăng xác nhận, Pin Bar M15 được
+follow-through
+Mục tiêu
+1573-1584 (vùng prev day close và swing high gần)
+KB1 45%
+Technical bounce từ vùng oversold
+Điều kiện kích hoạt
+Giá giữ vững trên 1551.97 kèm volume tăng xác nhận, Pin Bar M15 được
+follow-through
+Mục tiêu
+1573-1584 (vùng prev day close và swing high gần)
+KB2 40%
+Tiếp tục giảm phá đáy 20 bar
+Điều kiện kích hoạt
+Giá phá thủng 1551.97 với volume lớn, MACD D1 tiếp tục mở rộng âm
+Mục tiêu
+1520-1530 vùng hỗ trợ xa hơn
+⏱ Chiến lược theo chân trời
+📍 Hôm nay
+Phiên chiều có tín hiệu hồi kỹ thuật nhẹ cuối phiên nhưng thanh khoản yếu,
+chưa đủ xác nhận đảo chiều, nên quan sát thêm phiên kế tiếp
+📆 Trong tuần
+Xu hướng D1/3D/H4 vẫn nghiêng giảm, cần theo dõi vùng hỗ trợ 1551-1554 có
+giữ được không trước khi cân nhắc giải ngân mới
+🎯 Trung hạn
+W1 dù còn trend tăng nhưng RSI/MACD suy yếu, nếu phá vỡ cấu trúc tăng trung
+hạn sẽ cần đánh giá lại toàn bộ thesis thị trường
+✅ Checklist hành động nhanh
+1
+Theo dõi giá có giữ vững trên vùng hỗ trợ 1551.97-1554.55 hay không
+2
+Theo dõi giá có giữ vững trên vùng hỗ trợ 1551.97-1554.55 hay không
+3
+Xác nhận volume tăng đi kèm nến tăng để đánh giá độ tin cậy của bounce
+4
+Kiểm tra RSI D1 có thoát khỏi vùng oversold (>30) chưa
+5
+Quan sát MACD D1 có dấu hiệu tạo đáy phân kỳ dương không
+🎯 Kế hoạch hành động
+🎯 Vị thế mới
+Không mở vị thế mới lúc này, chờ xác nhận đáy rõ ràng qua volume và cấu
+trúc nến D1
+📦 Đang nắm giữ
+Nếu đang nắm giữ, cân nhắc giảm tỷ trọng ở các mã đã vi phạm cấu trúc kỹ
+thuật, giữ lại phần core nếu chưa phá vỡ ngưỡng cắt lỗ
+⚠️ Margin
+Giảm margin ngay lập tức, ưu tiên bảo toàn vốn trong bối cảnh D1 oversold
+sâu và rủi ro tiếp tục giảm còn hiện hữu
+✅ Nhóm ưu tiên
+Chưa đủ dữ liệu sector cụ thể, ưu tiên theo dõi nhóm bluechip VN30 có thanh
+khoản tốt khi thị trường ổn định trở lại
+🚫 Tránh FOMO
+Tránh các mã đã giảm sâu dưới EMA200 chưa có tín hiệu tạo đáy kỹ thuật xác
+nhận
+⏳ Đang chờ
+Chờ nến D1 xác nhận đảo chiều rõ ràng (hammer/bullish engulfing) kèm thanh
+khoản đột biến trước khi giải ngân trở lại
+🔼 Thesis mạnh lên khi
+Giá đóng cửa trên 1573 (prev day close) kèm volume tăng mạnh và RSI D1
+thoát oversold
+🔽 Thesis vô hiệu khi
+Giá phá thủng 1551.97 (low 20 bar) với volume lớn, xác nhận tiếp tục
+downtrend
+Báo cáo dựa trên dữ liệu kỹ thuật tự động. Không phải khuyến nghị đầu tư
+chính thức. Nhà đầu tư tự chịu trách nhiệm quyết định.
+📊 Xem Dashboard đầy đủ tại KenvinZone
+<https://kenvinzone-stockai.github.io/vnindex-report-daily/>
+kenvinzone.com · Báo cáo tự động mỗi phiên

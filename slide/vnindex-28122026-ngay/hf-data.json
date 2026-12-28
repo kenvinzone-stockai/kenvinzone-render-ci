@@ -1,0 +1,258 @@
+{
+  "template": "vnindex-daily-hf",
+  "date": "28/12/2026",
+  "weekday": "Thứ Hai",
+  "handle": "@Kechuyen.Chungkhoan",
+  "score": 41,
+  "score_am": 43,
+  "status": "TRÁNH VÀO MỚI",
+  "status_pct": "62%",
+  "cover": {
+    "eyebrow": "Chứng khoán hôm nay",
+    "title_lines": [
+      "Thủng mốc 1554",
+      "D1 oversold sâu"
+    ],
+    "sub_html": "Giảm gần <b>20</b> điểm từ sáng, test đáy <b>1551,97</b>",
+    "chips": [
+      {
+        "icon": "📉",
+        "label": "VNI",
+        "value": "1556"
+      },
+      {
+        "icon": "◎",
+        "label": "Score",
+        "value": "41"
+      },
+      {
+        "icon": "⚡",
+        "label": "EMA20",
+        "value": "−74,8",
+        "hot": true
+      }
+    ],
+    "cta": "Bắt đáy hay tiếp tục rơi?",
+    "stamp": "OVERSOLD SÂU 22,89"
+  },
+  "compare": [
+    {
+      "label": "Score",
+      "am": "43",
+      "pm": "41",
+      "delta": "−2",
+      "tone": "down"
+    },
+    {
+      "label": "Giá VNI",
+      "am": "1576,17",
+      "pm": "1556,49",
+      "delta": "−19,68",
+      "tone": "down"
+    },
+    {
+      "label": "Vol ratio",
+      "am": "1,53",
+      "pm": "0,97",
+      "delta": "−0,56",
+      "tone": "down"
+    }
+  ],
+  "range_pill": "BIÊN 1551,97 – 1583,95 · thủng 1551,97 → về 1520–1530",
+  "journey": {
+    "axis": [
+      1545,
+      1590
+    ],
+    "path": [
+      {
+        "label": "Tham chiếu",
+        "price": 1573.14
+      },
+      {
+        "label": "11:01",
+        "price": 1576.17
+      },
+      {
+        "label": "15:01",
+        "price": 1556.49
+      }
+    ],
+    "resistance": {
+      "price": 1631.32,
+      "label": "Cản · EMA20 D1 1631,32"
+    },
+    "zone": {
+      "lo": 1551.97,
+      "hi": 1554.55,
+      "label": "Low phiên 1551,97 · prev low 1554,55"
+    },
+    "am_card": {
+      "time": "11:01 · SÁNG",
+      "meta": "Score 43 · Vol ×1,53",
+      "text": "Giá <b>1576,17</b> hồi nhẹ, dưới toàn bộ các đường EMA D1"
+    },
+    "warn_card": "Báo cáo sáng: không vượt <b>1581–1584</b> và mất <b>1566</b> sẽ dò đáy cũ",
+    "pm_card": {
+      "time": "15:01 · CHIỀU",
+      "meta": "Score 41 · Vol ×0,97",
+      "text": "Chốt <b>1556,49</b> — thủng 1554,55 về 1551,97 rồi rút chân nhẹ"
+    },
+    "twist": "Lực bán phiên chiều đẩy chỉ số thủng đáy cũ 1554,55 về 1551,97 trước khi rút chân nhẹ"
+  },
+  "subscores": [
+    {
+      "label": "Kỹ thuật",
+      "am": 10,
+      "pm": 10,
+      "max": 30
+    },
+    {
+      "label": "Timing",
+      "am": 8,
+      "pm": 8,
+      "max": 20
+    },
+    {
+      "label": "Dòng tiền",
+      "am": 12,
+      "pm": 9,
+      "max": 20
+    },
+    {
+      "label": "Sector",
+      "am": 6,
+      "pm": 6,
+      "max": 15
+    },
+    {
+      "label": "Rủi ro",
+      "am": 7,
+      "pm": 8,
+      "max": 15
+    }
+  ],
+  "subscore_note": "Dòng tiền −3, Rủi ro +1, Kỹ thuật và Timing giữ nguyên → tổng −2",
+  "timeframes": [
+    {
+      "tf": "W1",
+      "name": "Tuần",
+      "trend": "bullish",
+      "badge": "Bullish",
+      "detail": "Trend tăng dài hạn nhưng RSI và MACD suy yếu"
+    },
+    {
+      "tf": "3D",
+      "name": "3 ngày",
+      "trend": "bearish",
+      "badge": "Bearish",
+      "detail": "EMA Mixed · RSI Oversold · MACD bearish"
+    },
+    {
+      "tf": "D1",
+      "name": "Ngày",
+      "trend": "bearish",
+      "badge": "Bearish",
+      "detail": "RSI <b>26,63 → 22,89</b> · MACD hist −6,49 → −7,71"
+    },
+    {
+      "tf": "M15",
+      "name": "15 phút",
+      "trend": "neutral",
+      "badge": "Pin Bar",
+      "detail": "EMA Bearish · xuất hiện Bullish Pin Bar cuối phiên"
+    }
+  ],
+  "timeframe_note": "D1 oversold sâu nhưng M15 chỉ phản ánh nhịp chững lại kỹ thuật tạm thời",
+  "levels": {
+    "axis": [
+      1515,
+      1735
+    ],
+    "price": 1556.49,
+    "price_label": "Giá chốt 1.556,49",
+    "items": [
+      {
+        "price": 1726.93,
+        "label": "EMA200 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1675.24,
+        "label": "EMA50 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1631.32,
+        "label": "EMA20 D1",
+        "kind": "res"
+      },
+      {
+        "price": 1583.95,
+        "label": "Prev high",
+        "kind": "res"
+      },
+      {
+        "price": 1554.55,
+        "label": "Prev low",
+        "kind": "sup"
+      },
+      {
+        "price": 1551.97,
+        "label": "Low 20 bar",
+        "kind": "sup",
+        "key": true
+      }
+    ],
+    "up": "Đóng D1 trên 1573 kèm thanh khoản đột biến",
+    "down": "Thủng 1551,97 với volume lớn → về 1520–1530"
+  },
+  "scenarios": [
+    {
+      "pct": 45,
+      "tone": "up",
+      "name": "Hồi kỹ thuật từ oversold",
+      "desc": "Giữ vững <b>1551,97</b> kèm volume xác nhận → <b>1573–1584</b>"
+    },
+    {
+      "pct": 40,
+      "tone": "down",
+      "name": "Tiếp tục giảm phá đáy",
+      "desc": "Phá thủng <b>1551,97</b> với volume lớn → <b>1520–1530</b>"
+    },
+    {
+      "pct": 15,
+      "tone": "flat",
+      "name": "Đi ngang tích lũy (suy luận)",
+      "desc": "Dao động biên hẹp <b>1545–1565</b>, thanh khoản thấp"
+    }
+  ],
+  "actions": [
+    {
+      "tone": "urgent",
+      "title": "Vị thế mới",
+      "keyword": "TRÁNH VÀO MỚI",
+      "desc": "Không mở vị thế mới, chờ tín hiệu đảo chiều rõ ràng từ D1"
+    },
+    {
+      "tone": "neutral",
+      "title": "Đang nắm giữ",
+      "keyword": "GIẢM TỶ TRỌNG",
+      "desc": "Cân nhắc hạ bớt các mã vi phạm cấu trúc hỗ trợ kỹ thuật"
+    },
+    {
+      "tone": "urgent",
+      "title": "Quản trị Margin",
+      "keyword": "GIẢM MARGIN",
+      "desc": "Hạ đòn bẩy ngay lập tức, ưu tiên tuyệt đối bảo toàn vốn"
+    }
+  ],
+  "outro": {
+    "up": "Đóng D1 vượt 1573 kèm volume lớn và RSI thoát oversold",
+    "down": "Phá thủng 1551,97 kèm thanh khoản mạnh — downtrend tiếp diễn",
+    "promise": "Hẹn anh em bản tin ngày mai",
+    "follow_handle": "@kenvinzone"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
