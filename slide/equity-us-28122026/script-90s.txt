@@ -1,0 +1,7 @@
+Điểm Bias của S&P 500 đạt cộng 1.5 và Nasdaq đạt cộng 3.1, đều ở trạng thái trung lập khi Nasdaq phân kỳ khung tuần ngày còn S&P 500 giữ nhịp đồng pha.
+Với S&P 500, sức ép ghìm chỉ số mạnh nhất đến từ đồng USD âm 4.93, đối trọng lại nhờ độ rộng thị trường cộng 3.88 và quyền chọn cộng 1.63.
+Cấu trúc Gamma trên SPY ghi nhận Net GEX dương 855 triệu, giá 740.23 nằm trên Gamma Flip 730.22, kẹp giữa Put Wall 725.0 và Call Wall 736.0 với biến động kỳ vọng 3.5 điểm.
+Bên phía Nasdaq, áp lực cản trở từ đồng USD âm 5.43 được bù đắp bởi độ rộng cộng 3.80 và lực thanh khoản cộng 2.00.
+Cấu trúc Gamma QQQ có Net GEX dương 239 triệu, thị giá 680.84 trên Gamma Flip 673.57, dao động trong vùng Put Wall 670.0 và Call Wall 690.0 với biên độ 4.7 điểm.
+Do Nasdaq phân kỳ tuần ngày trong bối cảnh Net GEX hai chỉ số đều dương kìm hãm biên độ, xác suất phiên tới dành năm mươi lăm phần trăm đi ngang giằng co, hai mươi lăm phần trăm điều chỉnh và hai mươi phần trăm tăng điểm.
+Nhà đầu tư nên ưu tiên quan sát phản ứng tại các mốc cản chính và follow KenvinZone cùng hệ thống định lượng AURORA để cập nhật dòng tiền sớm nhất.
