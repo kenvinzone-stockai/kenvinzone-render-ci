@@ -1,0 +1,40 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Điểm Bias Vàng tuần này ghi nhận âm 12.90 điểm, giữ chế độ GIẢM GIÁ dù đà giảm đang thu hẹp.",
+    "Áp lực USD âm 11.21 điểm cùng dòng tiền âm 2.68 điểm là hai lực cản chính kìm hãm đà tăng.",
+    "Ở chiều đối trọng, thanh khoản M2 dương 3.07 điểm cùng khẩu vị rủi ro giữ tín dụng ổn định.",
+    "Cấu trúc Net GEX đạt dương 17.6 triệu USD với giá GLD 332.44 trên Gamma Flip 327.8, kìm nén dưới Call Wall 340.0.",
+    "Dự báo tuần tới có năm mươi lăm phần trăm giằng co, ba mươi phần trăm giảm điểm, và mười lăm phần trăm hồi phục.",
+    "Nhà đầu tư nên giữ vị thế thận trọng trong biên, chờ đóng cửa xác nhận và follow KenvinZone cùng AURORA."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Điểm Bias Vàng tuần này ghi nhận âm 12.90 điểm, giữ chế độ GIẢM GIÁ dù đà giảm đang thu hẹp.",
+      "Áp lực USD âm 11.21 điểm cùng dòng tiền âm 2.68 điểm là hai lực cản chính kìm hãm đà tăng.",
+      "Ở chiều đối trọng, thanh khoản M2 dương 3.07 điểm cùng khẩu vị rủi ro giữ tín dụng ổn định.",
+      "Cấu trúc Net GEX đạt dương 17.6 triệu USD với giá GLD 332.44 trên Gamma Flip 327.8, kìm nén dưới Call Wall 340.0.",
+      "Dự báo tuần tới có năm mươi lăm phần trăm giằng co, ba mươi phần trăm giảm điểm, và mười lăm phần trăm hồi phục.",
+      "Nhà đầu tư nên giữ vị thế thận trọng trong biên, chờ đóng cửa xác nhận và follow KenvinZone cùng AURORA."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
