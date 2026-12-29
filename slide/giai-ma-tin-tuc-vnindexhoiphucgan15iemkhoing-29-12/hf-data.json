@@ -1,0 +1,211 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "29/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Văn Mạnh",
+    "headline": "VN-Index hồi phục gần 15 điểm, khối ngoại mua ròng gần 600 tỷ đồng",
+    "date": "29/12/2026",
+    "url": "https://moneyf.vn/vn-index-hoi-phuc-gan-15-diem-khoi-ngoai-mua-rong-677mgiuy"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "liquidity_pump",
+    "stamp": "NGOẠI MUA 600 TỶ",
+    "stamp_tone": "green",
+    "title_key": "GOM 600 TỶ",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "VN-INDEX HỒI PHỤC",
+      "NGOẠI GOM 600 TỶ"
+    ],
+    "sub": "Dòng tiền bắt đáy kéo chỉ số tăng gần 15 điểm",
+    "chips": [
+      {
+        "icon": "↗",
+        "text": "VN-Index +14,72đ",
+        "tone": "up"
+      },
+      {
+        "icon": "↳",
+        "text": "TCB gom 112 tỷ",
+        "tone": "gold"
+      },
+      {
+        "icon": "↘",
+        "text": "VIC xả 323 tỷ",
+        "tone": "down"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Sau chuỗi ngày điều chỉnh mạnh, VN-Index bất ngờ <mark>bật tăng gần 15 điểm</mark> nhờ dòng vốn ngoại gom ròng gần 600 tỷ đồng."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "đảo chiều thế nào?"
+    ],
+    "stats": [
+      {
+        "value": 1571.66,
+        "decimals": 2,
+        "unit": "điểm",
+        "label": "VN-Index chốt phiên",
+        "badge": "+0,95%",
+        "tone": "up",
+        "beat": 1
+      },
+      {
+        "value": 600,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Khối ngoại mua ròng",
+        "badge": "2 phiên liền",
+        "tone": "up",
+        "beat": 2
+      }
+    ],
+    "note": "Một trong những phiên tăng điểm mạnh nhất sau 10 phiên giằng co."
+  },
+  "s3": {
+    "title_lines": [
+      "Khối ngoại",
+      "mua bán phân hóa?"
+    ],
+    "mode": "vs",
+    "lead": "Khối ngoại gom ngân hàng nhưng xả mạnh VIC",
+    "vs": [
+      {
+        "label": "TCB & VCB Gom Ròng",
+        "display": "+216 tỷ",
+        "tone": "up",
+        "note": "TCB +112 tỷ, VCB +104 tỷ đồng",
+        "beat": 1
+      },
+      {
+        "label": "VIC Bị Xả Ròng",
+        "display": "-323 tỷ",
+        "tone": "down",
+        "note": "Bán ròng đột biến áp đảo toàn sàn",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 600,
+      "suffix": "tỷ",
+      "text": "Quy mô mua ròng của khối ngoại trong ngày 29/12",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Sắc xanh",
+      "lan tỏa nhóm nào?"
+    ],
+    "cards": [
+      {
+        "big": "+6,97%",
+        "title": "Chứng khoán bùng nổ",
+        "text": "FTS tăng hết biên độ, BSI tiến sát trần, VND và VCI tăng mạnh."
+      },
+      {
+        "big": "+6,63%",
+        "title": "Thép đua kịch trần",
+        "text": "NKG và HSG cùng chạm trần, HPG tăng trên 2,5%."
+      },
+      {
+        "big": "VBB Trần",
+        "title": "Ngân hàng dẫn sóng",
+        "text": "BID tăng 4,3%, VCB tăng 3,85%, TCB tăng 3,13%."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Diễn biến",
+      "ba điểm cốt lõi?"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "DẪN DẮT",
+        "title": "Bank & Chứng & Thép",
+        "text": "Lực cầu bắt đáy mạnh mẽ kéo hàng loạt cổ phiếu tăng trần."
+      },
+      {
+        "color": "yellow",
+        "tag": "ĐIỂM NÓNG",
+        "title": "Khối ngoại gom ròng",
+        "text": "Nối dài phiên thứ 2 gom ròng, củng cố tâm lý thị trường."
+      },
+      {
+        "color": "red",
+        "tag": "PHÂN HÓA",
+        "title": "Bất động sản điều chỉnh",
+        "text": "VHM, CEO và VPI vẫn chịu áp lực bán giảm điểm."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Tín hiệu thị trường",
+      "nên nhìn nhận sao?"
+    ],
+    "chain": [
+      {
+        "title": "Trụ đỡ ngân hàng",
+        "text": "Điểm tựa từ <b>dòng vốn ngoại</b> mua ròng gần 600 tỷ.",
+        "beat": 1
+      },
+      {
+        "title": "Áp lực xả ròng",
+        "text": "Khối ngoại <b>xả ròng</b> hơn 323 tỷ tại VIC.",
+        "beat": 1
+      },
+      {
+        "title": "Tín hiệu hồi phục",
+        "text": "Cần thanh khoản để xác nhận <b>đà hồi phục</b>.",
+        "beat": 2
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư F0",
+      "hành động thế nào?"
+    ],
+    "items": [
+      {
+        "icon": "warn",
+        "title": "Tránh mua đuổi",
+        "text": "Không FOMO đua trần, giữ kỷ luật <b>quản trị rủi ro</b>.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Quan sát cung cầu",
+        "text": "Theo dõi khả năng <b>hấp thụ lượng hàng</b> chốt lời.",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Hạ bớt mã yếu",
+        "text": "Tận dụng nhịp tăng chủ động <b>cơ cấu danh mục</b>.",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Một phiên bật tăng chưa đủ khẳng định đáy nhưng mở ra cơ hội cơ cấu tài khoản.",
+    "cta": "Theo dõi KenvinZone để cập nhật nhịp đập thị trường mỗi ngày"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
