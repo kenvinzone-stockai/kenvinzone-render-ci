@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq giằng co: Phân kỳ ngày tuần và bẫy Gamma | KenvinZone",
+    "description": "📊 Bản tin Phân tích định lượng Chứng khoán Mỹ hàng ngày từ KenvinZone Analytics.\n\n🎯 Tổng hợp dữ liệu định lượng hôm nay:\n- S&P 500: Bias ngày -0.2 (Trung lập) | Bias tuần +2.4. SPY Net GEX dương +1325 triệu, giá 738.58 nằm trên Gamma Flip 730.19, kẹp giữa Put Wall 680.0 và Call Wall 741.0.\n- Nasdaq 100: Bias ngày +1.3 (Trung lập) | Bias tuần -0.3. QQQ Net GEX dương +87 triệu, giá 678.67 trên Gamma Flip 677.25, vùng kẹp Put Wall 665.0 - Call Wall 670.0.\n- Phân kỳ trái chiều giữa khung ngày và tuần phản ánh trạng thái giằng co, hạn chế biến động mở rộng.\n\n⚠️ Lưu ý: Nội dung chỉ nhằm mục đích cung cấp thông tin định lượng tham khảo, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "kenvinzone",
+      "aurora",
+      "gamma",
+      "net gex",
+      "spy",
+      "qqq",
+      "put wall",
+      "call wall",
+      "định lượng chứng khoán",
+      "nhận định thị trường"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "29/12/2026"
+  }
+}
