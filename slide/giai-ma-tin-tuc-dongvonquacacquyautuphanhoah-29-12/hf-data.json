@@ -1,0 +1,202 @@
+{
+  "template": "giaima-tin-hf",
+  "date": "29/12/2026",
+  "handle": "@kechuyen.chungkhoan",
+  "source": {
+    "site": "MoneyF",
+    "short": "MoneyF",
+    "author": "Anh Thơ",
+    "headline": "Dòng vốn qua các quỹ đầu tư phân hóa, hé lộ những thay đổi trong chiến lược phân bổ tài sản",
+    "date": "29/12/2026",
+    "url": "https://moneyf.vn/dong-von-qua-cac-quy-dau-tu-phan-hoa-he-lo-nhung-t-9rwix7gh"
+  },
+  "hook": {
+    "eyebrow": "Chuyện Chứng Khoán",
+    "theme_variant": "shock_alert",
+    "stamp": "RÚT RÒNG 38.600 TỶ",
+    "stamp_tone": "red",
+    "title_key": "38.600 TỶ",
+    "visual": {
+      "items": []
+    },
+    "title_lines": [
+      "DÒNG VỐN NGÀNH QUỸ",
+      "RÚT RÒNG 38.600 TỶ"
+    ],
+    "sub": "25 tháng liên tiếp dòng tiền tháo lui",
+    "chips": [
+      {
+        "icon": "↘",
+        "text": "Rút ròng +11,8%",
+        "tone": "down"
+      },
+      {
+        "icon": "↳",
+        "text": "Quỹ trái phiếu x16",
+        "tone": "gold"
+      },
+      {
+        "icon": "◆",
+        "text": "NAV 246.700 tỷ",
+        "tone": "blue"
+      }
+    ]
+  },
+  "s1": {
+    "title": "Tin hôm nay ta giải mã",
+    "summary_html": "Ngành quỹ ghi nhận <mark>38.600 tỷ đồng</mark> rút ròng trong 11 tháng năm 2026, phản ánh cuộc tái cơ cấu danh mục lớn trước bối cảnh <mark>lãi suất tiết kiệm gia tăng</mark>."
+  },
+  "s2": {
+    "title_lines": [
+      "Bức tranh chung",
+      "rút ròng kỷ lục"
+    ],
+    "stats": [
+      {
+        "value": 38600,
+        "decimals": 0,
+        "unit": "tỷ",
+        "label": "Rút ròng 11 tháng 2026",
+        "badge": "+11,8% YoY",
+        "tone": "gold",
+        "beat": 1
+      }
+    ],
+    "note": "Ngành quỹ trải qua 25 tháng rút ròng liên tiếp với tổng giá trị hơn 80.300 tỷ đồng."
+  },
+  "s3": {
+    "title_lines": [
+      "Phân hóa áp lực",
+      "giữa các nhóm quỹ"
+    ],
+    "mode": "vs",
+    "lead": "Trái phiếu xả gấp 16 lần — Cổ phiếu hạ nhiệt",
+    "vs": [
+      {
+        "label": "Quỹ trái phiếu",
+        "display": "Gần 9.000 tỷ",
+        "tone": "down",
+        "note": "Rút ròng gấp gần 16 lần cùng kỳ",
+        "beat": 1
+      },
+      {
+        "label": "Quỹ cổ phiếu",
+        "display": "29.900 tỷ",
+        "tone": "up",
+        "note": "Rút ròng giảm 13,6% so với cùng kỳ",
+        "beat": 2
+      }
+    ],
+    "callout": {
+      "value": 16,
+      "suffix": " LẦN",
+      "text": "Mức tăng đột biến dòng tiền rút khỏi quỹ trái phiếu",
+      "beat": 1
+    }
+  },
+  "s4": {
+    "title_lines": [
+      "Dịch chuyển dòng tiền",
+      "trong tháng 11"
+    ],
+    "cards": [
+      {
+        "big": "2.100 tỷ",
+        "title": "ETF bị rút mạnh",
+        "text": "Tăng gấp 5 lần tháng trước, tập trung tại VanEck, Fubon, FUEVFVND."
+      },
+      {
+        "big": "745 tỷ",
+        "title": "Quỹ mở hạ nhiệt",
+        "text": "Giá trị rút ròng giảm hơn một nửa so với tháng mười."
+      },
+      {
+        "big": "246.700 tỷ",
+        "title": "Quy mô NAV co hẹp",
+        "text": "Giảm 5,9% trong tháng, ghi nhận tháng giảm thứ ba liên tiếp."
+      }
+    ]
+  },
+  "s5": {
+    "title_lines": [
+      "Tín hiệu phân bổ",
+      "chiến lược các quỹ"
+    ],
+    "lights": [
+      {
+        "color": "green",
+        "tag": "TÍCH LŨY",
+        "title": "Giảm tỷ trọng tiền",
+        "text": "21 quỹ mở cổ phiếu hạ tiền mặt để gom cổ phiếu định giá tốt."
+      },
+      {
+        "color": "yellow",
+        "tag": "THẬN TRỌNG",
+        "title": "Giữ tiền phòng thủ",
+        "text": "SSI-SCA nắm 32,9% tiền, VLGF giữ 17% chờ thị trường ổn định."
+      },
+      {
+        "color": "red",
+        "tag": "ÁP LỰC",
+        "title": "Hiệu suất sụt giảm",
+        "text": "Quỹ cổ phiếu âm 13,2%, quỹ trái phiếu chịu thua lãi tiết kiệm."
+      }
+    ]
+  },
+  "s6": {
+    "title_lines": [
+      "Vì sao dòng vốn",
+      "tháo chạy kéo dài?"
+    ],
+    "chain": [
+      {
+        "title": "Lãi suất tiết kiệm",
+        "text": "Quỹ trái phiếu <b>mất dần lợi thế</b> trước tiết kiệm",
+        "beat": 1
+      },
+      {
+        "title": "Tâm lý thận trọng",
+        "text": "Dòng tiền cá nhân quay lại <b>rút vốn phòng thủ</b>",
+        "beat": 1
+      },
+      {
+        "title": "Khối ngoại cơ cấu",
+        "text": "Khối ngoại tạo <b>làn sóng rút ròng</b> ở nhóm ETF",
+        "beat": 2
+      }
+    ]
+  },
+  "s7": {
+    "title_lines": [
+      "Nhà đầu tư cá nhân",
+      "nên hành động ra sao?"
+    ],
+    "items": [
+      {
+        "icon": "check",
+        "title": "Quan sát dòng tiền lớn",
+        "text": "Chủ động <b>theo dõi dòng tiền</b> tại các chứng chỉ quỹ",
+        "beat": 1
+      },
+      {
+        "icon": "warn",
+        "title": "Kiên nhẫn quản trị",
+        "text": "Kiên nhẫn <b>chờ nhịp cân bằng</b> của thị trường chung",
+        "beat": 1
+      },
+      {
+        "icon": "check",
+        "title": "Phân bổ hợp lý",
+        "text": "Rà soát và <b>cơ cấu danh mục</b> theo sức chịu rủi ro",
+        "beat": 2
+      }
+    ]
+  },
+  "outro": {
+    "tag": "Giải Mã Chứng Khoán",
+    "closing": "Dòng tiền lớn đang phân hóa rõ nét trước thềm năm mới.",
+    "cta": "Theo dõi KenvinZone để đón đầu các chuyển động dòng vốn"
+  },
+  "audio_offset": 1.0,
+  "outro_hold": 3.6
+}
