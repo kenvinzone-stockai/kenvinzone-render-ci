@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq Trung Lập: Phân Kỳ Ngày Tuần & Cấu Trúc Gamma SPY QQQ",
+    "description": "📊 Bản tin Phân tích Định lượng Chứng khoán Mỹ từ KenvinZone Analytics.\n\nTổng hợp dữ liệu phiên giao dịch hôm nay:\n- S&P 500: Bias ngày -0.2 (Trung lập) | Bias tuần +2.4\n- Nasdaq 100: Bias ngày +1.3 (Trung lập) | Bias tuần -0.3\n- Cấu trúc Gamma: SPY duy trì Net GEX dương 1346M, QQQ Net GEX dương 222M.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Nội dung chỉ mang tính chất thông tin và phân tích định lượng, KHÔNG phải lời khuyên đầu tư. Nhà đầu tư tự chịu trách nhiệm với quyết định giao dịch của mình.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "kenvinzone",
+      "phân tích định lượng",
+      "gamma",
+      "spy",
+      "qqq",
+      "options",
+      "fed",
+      "đầu tư chứng khoán",
+      "tài chính mỹ",
+      "phân tích kỹ thuật"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "30/12/2026"
+  }
+}
