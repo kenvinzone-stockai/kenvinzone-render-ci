@@ -1,0 +1,154 @@
+ KenvinZone
+Phân tích chiến lược VNINDEX · HoSE
+● Tự động
+VNINDEX    30/12/2026 15:01
+⚡ Quan điểm nhanh
+VNINDEX bứt phá nhẹ lên 1574.71 phá đỉnh swing high ngắn hạn nhưng cấu trúc
+D1/3D/H4 vẫn Full Bearish, RSI D1 30.64 chưa thoát vùng yếu, đây là nhịp
+hồi kỹ thuật trong downtrend chưa xác nhận đảo chiều.
+42
+/ 100 điểm
+Watchlist
+35%
+Kỹ thuật
+12/30
+Đa khung lớn (W1/3D/D1/H4) đồng thuận bearish, chỉ M15/H1 có tín hiệu hồi
+kỹ thuật, cấu trúc tổng thể còn yếu
+Timing
+8/20
+Giá đang ở vùng kháng cự gần (prev day high, swing high), T+2 risk cao,
+không phải điểm vào đẹp
+Dòng tiền
+6/20
+Volume phiên ghi nhận bằng 0 và vol label Low Volume, thiếu xác nhận dòng
+tiền cho breakout
+Sector
+7/15
+Chưa đủ dữ liệu xác nhận lan tỏa dòng tiền rộng, nghiêng về kéo trụ ngắn hạn
+Rủi ro
+9/15
+Không có catalyst vĩ mô rõ ràng xuất hiện, rủi ro chủ yếu đến từ kỹ thuật
+và tâm lý thị trường
+🇻🇳 Bối cảnh thị trường
+Giá đang test lại vùng kháng cự quanh 1574-1575 sau chuỗi giảm từ đỉnh cũ,
+nằm dưới toàn bộ EMA20/50/200 D1 (1620/1667/1723) cho thấy xu hướng trung
+hạn vẫn giảm mạnh. Phiên chiều xuất hiện breakout khỏi vùng squeeze M15 với
+nến Bullish Pin Bar nhưng volume thấp, độ tin cậy breakout chưa cao.
+🔑 Vĩ mô & Catalyst
+Vùng giá tiệm cận đỉnh phiên trước
+Giá chạm prev day high 1571.81 và vượt nhẹ, swing high 1574.15 bị phá nhưng
+chưa có volume xác nhận mạnh
+Vùng giá tiệm cận đỉnh phiên trước
+Giá chạm prev day high 1571.81 và vượt nhẹ, swing high 1574.15 bị phá nhưng
+chưa có volume xác nhận mạnh
+Cấu trúc đa khung thời gian phân kỳ
+W1/3D/D1/H4 đều bearish trong khi M15/H1 cho tín hiệu hồi ngắn hạn, rủi ro
+bull trap nếu không có dòng tiền lớn xác nhận
+📊 Phân tích đa khung thời gian
+📅 Weekly (W1)
+W1 duy trì trend Bullish về mặt tổng thể nhưng RSI vào Bearish Zone và MACD
+bearish, cho thấy đà tăng dài hạn đang suy yếu, cần theo dõi thêm 1-2 tuần
+để xác nhận có tạo đáy trung hạn hay không.
+📐 3 ngày (3D)
+3D chuyển sang Bearish rõ ràng, RSI và MACD đồng thuận giảm, xác nhận áp
+lực bán vẫn chi phối khung trung hạn, nhịp hồi hiện tại chưa đủ sức đảo
+chiều cấu trúc này.
+📈 Daily (D1)
+D1 Full Bearish align, giá dưới toàn bộ EMA20/50/200, MACD hist âm sâu
+-5.58, RSI 30.64 cho thấy thị trường vẫn trong downtrend chủ đạo, mọi nhịp
+hồi về kháng cự EMA20 (1620) là cơ hội bán hơn là mua.
+⚡ M15
+M15 cho tín hiệu kỹ thuật ngắn hạn tích cực: breakout khỏi squeeze, Bullish
+Pin Bar, MACD bullish, RSI vào Bullish Zone, nhưng volume thấp và cấu trúc
+tổng thể vẫn Mixed/Range, nên đây là tín hiệu trigger ngắn hạn chứ không đủ
+lật thesis giảm của khung lớn.
+💰 Dòng tiền & Thanh khoản
+Volume phiên hiện tại ghi nhận 0 và vol label Low Volume trên M15, cho thấy
+lực mua đẩy giá vượt đỉnh ngắn hạn chưa được dòng tiền lớn xác nhận, cần
+quan sát thanh khoản HoSE phiên kế tiếp để đánh giá độ lan tỏa thực sự.
+🔄 Sector Rotation
+🟢 Dẫn dắt
+Nhóm vốn hóa lớn dẫn dắt chỉ số trong nhịp hồi kỹ thuật
+🔵 Đang hút tiền
+Theo dõi dòng tiền có quay lại nhóm midcap hay không
+🟡 Tăng nóng
+Nhóm đã tăng nóng trước đó cần thận trọng chốt lời khi hồi về kháng cự
+🔴 Nên tránh
+Nhóm penny thanh khoản yếu dễ bị bỏ rơi khi thị trường chưa xác nhận xu
+hướng
+👁 Góc nhìn
+🏦 Quỹ / Tổ chức
+Khối ngoại và dòng tiền lớn thường chờ xác nhận cấu trúc D1 thoát Full
+Bearish trước khi giải ngân mạnh, nhịp hồi hiện tại với volume thấp chưa đủ
+hấp dẫn dòng tiền tổ chức tham gia quyết liệt.
+👤 Trader cá nhân
+Nhà đầu tư cá nhân dễ bị cuốn theo breakout M15 và Pin Bar đẹp, nhưng rủi
+ro bull trap cao khi khung D1/H4 vẫn Full Bearish, cần tránh FOMO mua đuổi
+ở vùng kháng cự 1574-1575.
+📋 Ma trận kịch bản
+KB1 50%
+Hồi kỹ thuật thất bại, quay lại downtrend
+Điều kiện kích hoạt
+Giá không giữ được trên 1571-1574, volume không cải thiện
+Mục tiêu
+1561 - 1521
+KB1 50%
+Hồi kỹ thuật thất bại, quay lại downtrend
+Điều kiện kích hoạt
+Giá không giữ được trên 1571-1574, volume không cải thiện
+Mục tiêu
+1561 - 1521
+KB2 30%
+Breakout thành công, test lại EMA20 D1
+Điều kiện kích hoạt
+Giá đóng cửa vững trên 1575 kèm volume tăng mạnh phiên tới
+Mục tiêu
+1600 - 1620
+⏱ Chiến lược theo chân trời
+📍 Hôm nay
+Giá test kháng cự 1574-1575 với tín hiệu hồi kỹ thuật M15 nhưng volume yếu,
+chưa đủ cơ sở giải ngân mới
+📆 Trong tuần
+Theo dõi khả năng D1 thoát Full Bearish align, cần giá đóng cửa vững trên
+EMA20 D1 (1620) mới xác nhận đảo chiều
+🎯 Trung hạn
+Xu hướng trung hạn vẫn nghiêng giảm cho đến khi có xác nhận rõ ràng từ 3D
+và W1 với thanh khoản cải thiện
+✅ Checklist hành động nhanh
+1
+Theo dõi volume HoSE phiên kế tiếp có vượt trung bình 20 phiên không
+2
+Theo dõi volume HoSE phiên kế tiếp có vượt trung bình 20 phiên không
+3
+Quan sát giá có đóng cửa vững trên 1574-1575 kèm thanh khoản xác nhận
+4
+Kiểm tra D1 RSI có vượt 40-45 để thoát vùng bearish zone
+5
+Theo dõi phản ứng giá quanh EMA20 D1 (1620) nếu tiếp tục hồi
+🎯 Kế hoạch hành động
+🎯 Vị thế mới
+Không mở vị thế mới ở vùng kháng cự hiện tại, chờ xác nhận breakout có
+volume
+📦 Đang nắm giữ
+Nhà đầu tư đang giữ vị thế nên quan sát sát vùng 1561 làm stop-loss kỹ
+thuật, chưa vội chốt lời toàn bộ nếu chưa phá đáy gần
+⚠️ Margin
+Hạn chế tăng margin trong giai đoạn này do cấu trúc D1/3D vẫn Full Bearish,
+rủi ro bull trap cao
+✅ Nhóm ưu tiên
+Ưu tiên quan sát nhóm vốn hóa lớn đang dẫn dắt chỉ số, chưa vội giải ngân
+mạnh
+🚫 Tránh FOMO
+Tránh nhóm penny thanh khoản thấp và nhóm đã tăng nóng trước nhịp điều chỉnh
+⏳ Đang chờ
+Xác nhận volume và cấu trúc D1 thoát Full Bearish trước khi hành động quyết
+liệt
+🔼 Thesis mạnh lên khi
+Giá đóng cửa vững trên 1575 kèm volume tăng đột biến và D1 RSI vượt 40
+🔽 Thesis vô hiệu khi
+Giá rơi lại dưới 1561 (swing low) xác nhận hồi kỹ thuật thất bại
+Báo cáo dựa trên dữ liệu kỹ thuật tự động. Không phải khuyến nghị đầu tư
+chính thức. Nhà đầu tư tự chịu trách nhiệm quyết định.
+📊 Xem Dashboard đầy đủ tại KenvinZone
+<https://kenvinzone-stockai.github.io/vnindex-report-daily/>
+kenvinzone.com · Báo cáo tự động mỗi phiên

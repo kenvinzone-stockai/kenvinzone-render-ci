@@ -1,0 +1,168 @@
+ KenvinZone
+Phân tích chiến lược VNINDEX · HoSE
+● Tự động
+VNINDEX    30/12/2026 11:01
+⚡ Quan điểm nhanh
+VNINDEX đang trong downtrend đa khung với D1 Oversold (RSI 28.69) nhưng
+chưa có tín hiệu đảo chiều rõ ràng, full bearish EMA alignment trên
+D1/H4/M15. Giá dưới toàn bộ EMA20/50/200 D1, rủi ro bull trap cao nếu mua
+đuổi ở vùng này.
+46
+/ 100 điểm
+Watchlist
+55%
+Kỹ thuật
+12/30
+D1/3D/H4 đồng thuận bearish, Full Bearish EMA alignment, giá dưới mọi EMA
+D1 - cấu trúc kỹ thuật yếu, chỉ có W1 giữ bullish nền tảng dài hạn.
+Timing
+8/20
+RSI D1 oversold tạo cơ hội bounce nhưng M15 pin bar + high volume cho thấy
+entry hiện tại chưa an toàn, nên chờ xác nhận thêm.
+Dòng tiền
+12/20
+Vol ratio 1.75 cho thấy thanh khoản cải thiện đầu phiên nhưng chưa rõ là
+dòng tiền vào hay bán tháo chủ động.
+Sector
+6/15
+Dữ liệu sector-level không đầy đủ, độ rộng thị trường chưa được xác nhận rõ
+ràng từ dữ liệu hiện có.
+Rủi ro
+8/15
+Rủi ro margin cao khi downtrend D1/3D chưa chấm dứt, nhà đầu tư dùng đòn
+bẩy dễ bị force sell nếu giá tiếp tục dò đáy.
+🇻🇳 Bối cảnh thị trường
+Chỉ số đóng cửa phiên trước 1571.66, mở cửa sáng nay gap nhẹ xuống 1568.68
+và test về 1567.96. Vol ratio 1.75 cho thấy thanh khoản đầu phiên tăng mạnh
+so với trung bình nhưng đi kèm nến bearish pin bar trên M15, báo hiệu lực
+bán vẫn hiện diện tại vùng giá hiện tại. Cấu trúc đa khung cho thấy
+downtrend D1/3D chưa gãy, W1 vẫn bullish nhưng RSI yếu.
+🔑 Vĩ mô & Catalyst
+D1 Oversold nhưng chưa xác nhận đảo chiều
+RSI D1 ở mức 28.69 vùng oversold sâu, có thể xuất hiện bounce kỹ thuật ngắn
+hạn nhưng MACD D1 vẫn âm mạnh (-6.01), chưa đủ cơ sở khẳng định đáy.
+D1 Oversold nhưng chưa xác nhận đảo chiều
+RSI D1 ở mức 28.69 vùng oversold sâu, có thể xuất hiện bounce kỹ thuật ngắn
+hạn nhưng MACD D1 vẫn âm mạnh (-6.01), chưa đủ cơ sở khẳng định đáy.
+Giá dưới toàn bộ EMA D1
+Close D1 1567.96 nằm dưới EMA20 (1620.14), EMA50 (1667.13), EMA200
+(1723.82) - cấu trúc trung hạn vẫn yếu, mọi nhịp hồi chỉ nên xem là phục
+hồi kỹ thuật.
+📊 Phân tích đa khung thời gian
+📅 Weekly (W1)
+W1 trend vẫn Bullish về mặt cấu trúc dài hạn nhưng RSI đã rơi vào Bearish
+Zone và MACD bias Bearish, cho thấy momentum tuần đang suy yếu rõ rệt, EMA
+align Mixed phản ánh sự giằng co giữa xu hướng dài hạn và áp lực điều chỉnh
+ngắn-trung hạn.
+📐 3 ngày (3D)
+3D xác nhận trend Bearish, RSI Bearish Zone, MACD Bearish - khung 3 ngày đã
+chính thức đảo chiều xuống, đồng thuận với D1, tăng độ tin cậy cho kịch bản
+điều chỉnh sâu hơn là chỉ pullback nhẹ.
+📈 Daily (D1)
+D1 là khung quan trọng nhất lúc này: Full Bearish EMA alignment, giá dưới
+cả 3 EMA, RSI 28.69 Oversold, MACD hist -6.01 âm sâu. Đây là tín hiệu
+oversold cảnh báo khả năng có bounce kỹ thuật, nhưng cấu trúc tổng thể vẫn
+là downtrend chưa có dấu hiệu tạo đáy vững (chưa có higher low hay break
+EMA20 D1).
+⚡ M15
+M15 cho thấy cấu trúc Mixed/Range, EMA Full Bearish, momentum Weakening,
+RSI Neutral - không còn quá tiêu cực nhưng nến Bearish Pin Bar kèm High
+Volume là tín hiệu cảnh báo lực bán tái xuất hiện ngay vùng mở cửa. MACD
+M15 Bullish nhưng chỉ là phân kỳ ngắn hạn, không đủ để lật thesis D1/3D.
+💰 Dòng tiền & Thanh khoản
+Dòng tiền đầu phiên tập trung mạnh (vol ratio 1.75) nhưng chủ yếu là giao
+dịch hai chiều giằng co quanh vùng 1567-1569, chưa thấy tín hiệu dòng tiền
+lớn gom hàng rõ ràng. Cần theo dõi thanh khoản sau 10h để xác nhận đây là
+áp lực bán tháo tiếp diễn hay hấp thụ cung tại đáy ngắn hạn.
+🔄 Sector Rotation
+🟢 Dẫn dắt
+Chưa xác định rõ nhóm dẫn dắt trong bối cảnh toàn thị trường điều chỉnh
+🔵 Đang hút tiền
+Cần quan sát thêm dữ liệu sector-level, hiện tại dữ liệu chỉ ở cấp chỉ số
+🟡 Tăng nóng
+Nhóm đã tăng nóng trước đó có rủi ro điều chỉnh mạnh hơn khi index giảm
+🔴 Nên tránh
+Cổ phiếu beta cao, dùng margin lớn trong giai đoạn downtrend D1/3D chưa xác
+nhận đáy
+👁 Góc nhìn
+🏦 Quỹ / Tổ chức
+Khối tổ chức/ngoại nhiều khả năng duy trì thận trọng khi D1 chưa xác nhận
+đảo chiều, ưu tiên đứng ngoài hoặc giải ngân nhỏ giọt tại vùng oversold để
+test cung-cầu, chưa vội mua mạnh khi MACD D1 còn âm sâu.
+👤 Trader cá nhân
+Nhà đầu tư cá nhân dễ bị cuốn vào bẫy bắt đáy khi thấy RSI D1 oversold,
+nhưng cần lưu ý cấu trúc Full Bearish EMA và pin bar M15 ngay đầu phiên -
+rủi ro bull trap ngắn hạn là hiện hữu, đặc biệt với tài khoản dùng margin.
+📋 Ma trận kịch bản
+KB1 40%
+Bounce kỹ thuật từ vùng oversold D1
+Điều kiện kích hoạt
+Giá giữ vững trên 1565.56 (swing low) và reclaim lại EMA20 M5 quanh
+1567.64-1568
+Mục tiêu
+1571-1574 (prev day high/swing high)
+KB1 40%
+Bounce kỹ thuật từ vùng oversold D1
+Điều kiện kích hoạt
+Giá giữ vững trên 1565.56 (swing low) và reclaim lại EMA20 M5 quanh
+1567.64-1568
+Mục tiêu
+1571-1574 (prev day high/swing high)
+KB2 40%
+Tiếp tục downtrend, phá swing low
+Điều kiện kích hoạt
+Mất mốc 1565.56, thanh khoản bán gia tăng xác nhận pin bar M15
+Mục tiêu
+1560 (low 20 bar) hoặc thấp hơn
+⏱ Chiến lược theo chân trời
+📍 Hôm nay
+Theo dõi sát vùng 1565.56-1568, nếu mất swing low với volume lớn thì tránh
+bắt đáy, nếu giữ được và có nến xác nhận thì có thể xem xét bounce ngắn hạn.
+📆 Trong tuần
+D1 oversold cần thêm phiên xác nhận tạo đáy (higher low) trước khi đánh giá
+khả năng đảo chiều trung hạn, hiện tại ưu tiên quan sát hơn hành động.
+🎯 Trung hạn
+Trend D1/3D vẫn bearish, cần giá reclaim lại EMA20 D1 (1620) mới có thể coi
+là tín hiệu đảo chiều trung hạn thực sự, còn lại chỉ là phục hồi kỹ thuật
+trong downtrend.
+✅ Checklist hành động nhanh
+1
+Theo dõi giá có giữ được trên swing low 1565.56 hay không
+2
+Theo dõi giá có giữ được trên swing low 1565.56 hay không
+3
+Xác nhận volume sau 10h để phân biệt bán tháo tiếp diễn hay hấp thụ cung
+4
+Chờ nến D1 đóng cửa xác nhận tạo đáy trước khi giải ngân mới
+5
+Hạn chế dùng margin khi cấu trúc D1 vẫn Full Bearish EMA
+🎯 Kế hoạch hành động
+🎯 Vị thế mới
+Không mở vị thế mới lúc này, chờ xác nhận rõ ràng từ D1 (either reclaim
+EMA20 hoặc pattern đảo chiều) trước khi giải ngân.
+📦 Đang nắm giữ
+Nếu đang nắm giữ, theo dõi sát mốc 1565.56, cân nhắc giảm tỷ trọng nếu mất
+mốc này với volume xác nhận bán mạnh.
+⚠️ Margin
+Giảm margin ngay trong giai đoạn này do rủi ro force sell cao khi D1/3D vẫn
+bearish, chỉ số có thể dò đáy thêm.
+✅ Nhóm ưu tiên
+Chưa đủ dữ liệu sector cụ thể, ưu tiên nhóm bluechip thanh khoản cao nếu có
+tín hiệu dòng tiền quay lại rõ ràng.
+🚫 Tránh FOMO
+Tránh nhóm cổ phiếu đầu cơ, beta cao, đã tăng nóng trước đó khi thị trường
+chung đang yếu.
+⏳ Đang chờ
+Chờ nến D1 xác nhận đáy (bullish engulfing/hammer kèm volume) hoặc breakout
+khỏi range M15 hiện tại với thanh khoản thuyết phục.
+🔼 Thesis mạnh lên khi
+Giá reclaim EMA20 D1 (1620) kèm volume tăng và MACD D1 cắt lên, hoặc tạo
+higher low rõ ràng trên D1.
+🔽 Thesis vô hiệu khi
+Mất mốc 1565.56 với volume lớn, hoặc tiếp tục đóng cửa dưới EMA20 M5/D1
+nhiều phiên liên tiếp.
+Báo cáo dựa trên dữ liệu kỹ thuật tự động. Không phải khuyến nghị đầu tư
+chính thức. Nhà đầu tư tự chịu trách nhiệm quyết định.
+📊 Xem Dashboard đầy đủ tại KenvinZone
+<https://kenvinzone-stockai.github.io/vnindex-report-daily/>
+kenvinzone.com · Báo cáo tự động mỗi phiên

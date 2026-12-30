@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-30122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt ngày 30/12/2026 tại 1574,71, hồi phục gần bảy điểm từ phiên sáng và vượt nhẹ đỉnh swing high 1574,15.",
+    "Thứ Tư ngày 30/12, điểm số KenvinZone giảm từ 46 xuống 42 điểm, nhãn Watchlist giảm độ tin cậy từ 55% còn 35%.",
+    "Buổi sáng, chỉ số lùi về 1567,96 với thanh khoản đầu phiên gấp 1,75 lần trung bình nhưng chịu áp lực nến pin bar giảm.",
+    "Ranh giới then chốt sáng nay là swing low 1565,56, nếu để mất mốc này thì kịch bản hồi phục ngắn hạn bị vô hiệu.",
+    "Buổi chiều, mốc 1565,56 được giữ vững, giá bật tăng trở lại nhưng vẫn nằm cách rất xa EMA20 tại 1620,14.",
+    "Năm thành phần điểm số ghi nhận dòng tiền trừ sáu, sector cộng một, rủi ro cộng một khiến tổng điểm giảm bốn điểm.",
+    "Chỉ số RSI ngày nhích từ 28,69 lên 30,64, MACD hist âm 5,58, khung W1 suy yếu đà tăng và 3D đồng thuận giảm.",
+    "Khung M15 xuất hiện nến pin bar tăng thoát nền tích lũy, tuy nhiên khối lượng chiều ghi nhận bằng 0 nên chưa đủ kiểm chứng.",
+    "Ba kịch bản phiên tới gồm 50% hồi thất bại về 1561–1521, 30% tiến tới EMA20 quanh 1620, và 20% đi ngang giằng co.",
+    "Góc nhìn tham khảo khuyến nghị nhà đầu tư chưa vội mở mua mới, hạ tỷ trọng margin và hẹn anh em ở bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt ngày 30/12/2026 tại 1574,71, hồi phục gần bảy điểm từ phiên sáng và vượt nhẹ đỉnh swing high 1574,15.",
+      "Thứ Tư ngày 30/12, điểm số KenvinZone giảm từ 46 xuống 42 điểm, nhãn Watchlist giảm độ tin cậy từ 55% còn 35%.",
+      "Buổi sáng, chỉ số lùi về 1567,96 với thanh khoản đầu phiên gấp 1,75 lần trung bình nhưng chịu áp lực nến pin bar giảm.",
+      "Ranh giới then chốt sáng nay là swing low 1565,56, nếu để mất mốc này thì kịch bản hồi phục ngắn hạn bị vô hiệu.",
+      "Buổi chiều, mốc 1565,56 được giữ vững, giá bật tăng trở lại nhưng vẫn nằm cách rất xa EMA20 tại 1620,14.",
+      "Năm thành phần điểm số ghi nhận dòng tiền trừ sáu, sector cộng một, rủi ro cộng một khiến tổng điểm giảm bốn điểm.",
+      "Chỉ số RSI ngày nhích từ 28,69 lên 30,64, MACD hist âm 5,58, khung W1 suy yếu đà tăng và 3D đồng thuận giảm.",
+      "Khung M15 xuất hiện nến pin bar tăng thoát nền tích lũy, tuy nhiên khối lượng chiều ghi nhận bằng 0 nên chưa đủ kiểm chứng.",
+      "Ba kịch bản phiên tới gồm 50% hồi thất bại về 1561–1521, 30% tiến tới EMA20 quanh 1620, và 20% đi ngang giằng co.",
+      "Góc nhìn tham khảo khuyến nghị nhà đầu tư chưa vội mở mua mới, hạ tỷ trọng margin và hẹn anh em ở bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
