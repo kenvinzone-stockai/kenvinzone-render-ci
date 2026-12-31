@@ -1,0 +1,40 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#fde047",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "Điểm Bias Vàng hôm nay rơi xuống mức âm mười tám phẩy hai, xác nhận chế độ Giảm Mạnh khi điểm số liên tục mở rộng đà giảm qua ba phiên.",
+    "Lực cản lớn nhất đè nặng lên giá đến từ áp lực USD âm mười một phẩy tám, kết hợp dòng tiền âm ba phẩy ba và yếu tố vàng âm.",
+    "Lực đỡ duy nhất hiện tại là thanh khoản M2 dương hai phẩy tám cùng khẩu vị rủi ro vẫn giữ sắc xanh, cho thấy tín dụng chưa quá căng thẳng.",
+    "Về cấu trúc, Net GEX âm một trăm ba mươi sáu phẩy hai triệu đô và Giá GLD 322.23 tức ba nghìn năm trăm ba mươi tư XAUUSD đã thủng Put Wall 325.0 lẫn Gamma Flip 328.63, khiến biến động bị khuếch đại mạnh.",
+    "Dự báo phiên tới: năm mươi phần trăm quán tính giảm sâu tiếp diễn, ba mươi lăm phần trăm dò đáy quanh mốc 325.0, và mười lăm phần trăm hồi kỹ thuật lên mốc 328.63.",
+    "Chiến lược là ưu tiên phòng thủ, chỉ mở vị thế mua lại khi giá vượt lại Gamma Flip, và đừng quên theo dõi hệ sinh thái AURORA cùng KenvinZone."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "Điểm Bias Vàng hôm nay rơi xuống mức âm mười tám phẩy hai, xác nhận chế độ Giảm Mạnh khi điểm số liên tục mở rộng đà giảm qua ba phiên.",
+      "Lực cản lớn nhất đè nặng lên giá đến từ áp lực USD âm mười một phẩy tám, kết hợp dòng tiền âm ba phẩy ba và yếu tố vàng âm.",
+      "Lực đỡ duy nhất hiện tại là thanh khoản M2 dương hai phẩy tám cùng khẩu vị rủi ro vẫn giữ sắc xanh, cho thấy tín dụng chưa quá căng thẳng.",
+      "Về cấu trúc, Net GEX âm một trăm ba mươi sáu phẩy hai triệu đô và Giá GLD 322.23 tức ba nghìn năm trăm ba mươi tư XAUUSD đã thủng Put Wall 325.0 lẫn Gamma Flip 328.63, khiến biến động bị khuếch đại mạnh.",
+      "Dự báo phiên tới: năm mươi phần trăm quán tính giảm sâu tiếp diễn, ba mươi lăm phần trăm dò đáy quanh mốc 325.0, và mười lăm phần trăm hồi kỹ thuật lên mốc 328.63.",
+      "Chiến lược là ưu tiên phòng thủ, chỉ mở vị thế mua lại khi giá vượt lại Gamma Flip, và đừng quên theo dõi hệ sinh thái AURORA cùng KenvinZone."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
