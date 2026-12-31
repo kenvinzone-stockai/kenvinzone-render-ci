@@ -1,0 +1,53 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#92f93e",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "custom",
+    "preset": "ambient",
+    "volume": 0.2,
+    "custom": {
+      "name": "Write_You.mp3",
+      "path": "preview-assets/bgm/20260624-151812_Write_You.mp3",
+      "url": "/slide/vnindex-31122026-ngay/preview-assets/bgm/20260624-151812_Write_You.mp3"
+    }
+  },
+  "scriptLines": [
+    "VNINDEX chốt phiên ngày cuối năm ở 1579,95, tăng hơn năm điểm so với tham chiếu nhưng vẫn nằm sâu dưới toàn bộ các đường trung bình.",
+    "Thứ Năm ngày 31/12, điểm KenvinZone giảm từ 43 xuống 38 điểm, tiếp tục giữ nguyên khuyến nghị tránh vào mới với độ tin cậy 62%.",
+    "Buổi sáng, chỉ số giằng co quanh 1576,19 với thanh khoản gấp 1,35 lần trung bình và bám sát vùng hỗ trợ 1565,89.",
+    "Báo cáo sáng xác định ranh giới then chốt tại 1565,89, nếu thủng mốc này kèm khối lượng lớn thì đà giảm sẽ tiếp diễn.",
+    "Sang buổi chiều, mốc hỗ trợ sáng vẫn được giữ vững, chỉ số nhích lên 1579,95 nhưng vẫn cách đường EMA20 gần 37 điểm.",
+    "Về năm thành phần điểm số, dòng tiền bị trừ năm điểm do thiếu hụt thanh khoản, khiến tổng điểm rơi về 38.",
+    "Chỉ số RSI D1 chỉ đạt 32,92, biểu đồ MACD âm sâu âm 3,9, trong khi khung 3D tiếp tục xác nhận xu hướng giảm trung hạn.",
+    "Khung 15 phút xuất hiện nến rút chân pin bar nhưng thanh khoản ghi nhận bằng 0, mốc đáy phiên trước 1554,23 là chốt chặn quan trọng nhất cần canh.",
+    "Kịch bản phiên tới gồm 45% hồi kỹ thuật lên vùng 1590 đến 1600; 40% dính bẫy tăng giá thủng 1554,23 về 1540; và 15% đi ngang tích lũy.",
+    "Nhà đầu tư tuyệt đối chưa mở mua mới, chủ động hạ hết margin phòng thủ và hẹn gặp lại anh em trong bản tin ngày mai."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "VNINDEX chốt phiên ngày cuối năm ở 1579,95, tăng hơn năm điểm so với tham chiếu nhưng vẫn nằm sâu dưới toàn bộ các đường trung bình.",
+      "Thứ Năm ngày 31/12, điểm KenvinZone giảm từ 43 xuống 38 điểm, tiếp tục giữ nguyên khuyến nghị tránh vào mới với độ tin cậy 62%.",
+      "Buổi sáng, chỉ số giằng co quanh 1576,19 với thanh khoản gấp 1,35 lần trung bình và bám sát vùng hỗ trợ 1565,89.",
+      "Báo cáo sáng xác định ranh giới then chốt tại 1565,89, nếu thủng mốc này kèm khối lượng lớn thì đà giảm sẽ tiếp diễn.",
+      "Sang buổi chiều, mốc hỗ trợ sáng vẫn được giữ vững, chỉ số nhích lên 1579,95 nhưng vẫn cách đường EMA20 gần 37 điểm.",
+      "Về năm thành phần điểm số, dòng tiền bị trừ năm điểm do thiếu hụt thanh khoản, khiến tổng điểm rơi về 38.",
+      "Chỉ số RSI D1 chỉ đạt 32,92, biểu đồ MACD âm sâu âm 3,9, trong khi khung 3D tiếp tục xác nhận xu hướng giảm trung hạn.",
+      "Khung 15 phút xuất hiện nến rút chân pin bar nhưng thanh khoản ghi nhận bằng 0, mốc đáy phiên trước 1554,23 là chốt chặn quan trọng nhất cần canh.",
+      "Kịch bản phiên tới gồm 45% hồi kỹ thuật lên vùng 1590 đến 1600; 40% dính bẫy tăng giá thủng 1554,23 về 1540; và 15% đi ngang tích lũy.",
+      "Nhà đầu tư tuyệt đối chưa mở mua mới, chủ động hạ hết margin phòng thủ và hẹn gặp lại anh em trong bản tin ngày mai."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#07030d",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
