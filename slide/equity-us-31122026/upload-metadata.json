@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq: Net GEX âm, chịu áp lực từ USD | Bản tin ngày",
+    "description": "📊 Bản tin Phân tích định lượng Chứng khoán Mỹ hôm nay từ KenvinZone Analytics:\n\n🔹 S&P 500: Bias -8.0, SPY Net GEX âm -816 triệu, thị giá 729.61 nằm dưới Gamma Flip 730.73.\n🔹 Nasdaq: Bias -6.8, QQQ Net GEX âm -359 triệu, thị giá 669.63 dưới Gamma Flip 671.68.\n⚠️ Cả 2 chỉ số đang vận động dưới vùng Gamma Flip trong khi sức ép từ tỷ giá USD gia tăng, thúc đẩy rủi ro biến động ngắn hạn.\n\nLưu ý: Nội dung phân tích mang tính chất tham khảo, KHÔNG phải lời khuyên đầu tư.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "nhận định thị trường",
+      "kenvinzone",
+      "aurora",
+      "quyền chọn",
+      "gamma gex",
+      "spy",
+      "qqq",
+      "đầu tư mỹ",
+      "kinh tế mỹ",
+      "wall street"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "31/12/2026"
+  }
+}

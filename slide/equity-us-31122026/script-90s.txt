@@ -1,0 +1,7 @@
+Điểm Bias hôm nay ghi nhận S&P 500 ở mức -8.0 giảm nhẹ và Nasdaq ở -6.8 trung lập, trong bối cảnh tín hiệu phân kỳ xuất hiện giữa khung tuần và ngày.
+Với S&P 500, áp lực bán chủ yếu đến từ sức ép Đồng USD -5.71, thị trường Quyền chọn -1.24 và kỳ vọng Lãi suất Fed -1.00.
+Cấu trúc Gamma trên SPY có Net GEX âm -816 triệu, giá 729.61 nằm dưới Flip 730.73, kẹp giữa Put Wall 650.0 và Call Wall 775.0 với biên độ ±4.8.
+Nasdaq ghi nhận bias -6.8 khi Đồng USD đè nặng -6.30 cùng Quyền chọn -1.40, dù có Thanh khoản nâng đỡ nhẹ +0.99.
+QQQ cũng chịu Net GEX âm -359 triệu, thị giá 669.63 dưới Flip 671.68, dao động giữa Put Wall 630.0 và Call Wall 715.0 với kỳ vọng ±5.9.
+S&P 500 phân kỳ khung tuần ngày trong khi Nasdaq đồng pha giảm; phiên tới dự báo năm mươi lăm phần trăm giằng co, ba mươi phần trăm điều chỉnh và mười lăm phần trăm hồi phục.
+Nhà đầu tư nên thận trọng khi cả hai chỉ số đều dưới Gamma Flip; hãy theo dõi KenvinZone và AURORA để cập nhật định lượng mới nhất.
