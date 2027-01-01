@@ -1,0 +1,28 @@
+{
+  "youtube": {
+    "title": "S&P 500 & Nasdaq Đồng Pha Suy Yếu: Áp Lực USD Đè Nặng Phiên Tới",
+    "description": "📊 Phân tích định lượng chứng khoán Mỹ ngày hôm nay cùng KenvinZone Analytics:\n\n🔹 S&P 500 (SPX): Điểm Bias -8.0 (thiên hướng GIẢM), SPY có Net GEX âm -687 triệu, giá 723.41 nằm dưới mốc Gamma Flip 728.86, kẹp giữa Put Wall 725.0 và Call Wall 759.0.\n🔹 Nasdaq 100: Điểm Bias -6.8 (TRUNG LẬP), QQQ Net GEX âm -182 triệu, giá 662.52 nằm dưới Gamma Flip 666.39, Put Wall 660.0 và Call Wall 705.0.\n🔹 Cả hai chỉ số đang ở trạng thái đồng pha tiêu cực khi chịu sức ép lớn từ chỉ số Đồng USD và thị trường Quyền chọn.\n\n⚠️ Tuyên bố miễn trừ trách nhiệm: Nội dung video chỉ nhằm mục đích cung cấp thông tin và dữ liệu định lượng, KHÔNG phải lời khuyên đầu tư tài chính.\n\n#sp500 #nasdaq #chungkhoanmy #gamma #kenvinzone",
+    "tags": [
+      "sp500",
+      "nasdaq",
+      "chứng khoán mỹ",
+      "đầu tư chứng khoán",
+      "nhận định thị trường",
+      "gamma flip",
+      "net gex",
+      "spy",
+      "qqq",
+      "quyền chọn",
+      "dòng tiền định lượng",
+      "kenvinzone",
+      "aurora"
+    ],
+    "privacyStatus": "private",
+    "categoryId": "25",
+    "madeForKids": false
+  },
+  "source": {
+    "kind": "equity-bias",
+    "date": "01/01/2027"
+  }
+}

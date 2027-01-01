@@ -1,0 +1,42 @@
+{
+  "subtitles": {
+    "enabled": true,
+    "color": "#7dd3fc",
+    "fontSize": 18,
+    "bottom": 60,
+    "maxLines": 1
+  },
+  "backgroundFx": "candlestick",
+  "bgm": {
+    "mode": "preset",
+    "preset": "ambient",
+    "volume": 0.18
+  },
+  "scriptLines": [
+    "S&P 500 ghi nhận Bias âm 8.0 còn Nasdaq đạt âm 6.8, khi cả hai chỉ số cùng đồng pha suy yếu trên cả khung ngày và tuần.",
+    "Với S&P 500, điểm số bị đè nặng bởi Đồng USD âm 5.71, thị trường Quyền chọn âm 1.24 và áp lực Lãi suất Fed âm 1.00.",
+    "Cấu trúc Gamma của SPY có Net GEX âm 687 triệu, giá 723.41 dưới Gamma Flip 728.86, kẹp giữa Put Wall 725.0 và Call Wall 759.0 với biến động cộng trừ 5.7 điểm.",
+    "Ở Nasdaq, điểm Bias âm 6.8 chịu tác động tiêu cực từ Đồng USD âm 6.30 và Quyền chọn âm 1.40, bất chấp Thanh khoản dương 0.99.",
+    "Quỹ QQQ ghi nhận Net GEX âm 182 triệu, thị giá 662.52 dưới Gamma Flip 666.39, dao động giữa Put Wall 660.0 và Call Wall 705.0 cùng biên độ cộng trừ 7.4 điểm.",
+    "Thế đồng pha cảnh báo rủi ro cao, dự báo phiên tới có năm mươi lăm phần trăm đi ngang giằng co, ba mươi phần trăm giảm điểm và mười lăm phần trăm hồi phục.",
+    "Hãy ưu tiên quản trị vị thế và theo dõi KenvinZone cùng hệ thống AURORA để cập nhật dòng tiền định lượng mỗi ngày."
+  ],
+  "slides": {
+    "deletedIds": [],
+    "scriptLines": [
+      "S&P 500 ghi nhận Bias âm 8.0 còn Nasdaq đạt âm 6.8, khi cả hai chỉ số cùng đồng pha suy yếu trên cả khung ngày và tuần.",
+      "Với S&P 500, điểm số bị đè nặng bởi Đồng USD âm 5.71, thị trường Quyền chọn âm 1.24 và áp lực Lãi suất Fed âm 1.00.",
+      "Cấu trúc Gamma của SPY có Net GEX âm 687 triệu, giá 723.41 dưới Gamma Flip 728.86, kẹp giữa Put Wall 725.0 và Call Wall 759.0 với biến động cộng trừ 5.7 điểm.",
+      "Ở Nasdaq, điểm Bias âm 6.8 chịu tác động tiêu cực từ Đồng USD âm 6.30 và Quyền chọn âm 1.40, bất chấp Thanh khoản dương 0.99.",
+      "Quỹ QQQ ghi nhận Net GEX âm 182 triệu, thị giá 662.52 dưới Gamma Flip 666.39, dao động giữa Put Wall 660.0 và Call Wall 705.0 cùng biên độ cộng trừ 7.4 điểm.",
+      "Thế đồng pha cảnh báo rủi ro cao, dự báo phiên tới có năm mươi lăm phần trăm đi ngang giằng co, ba mươi phần trăm giảm điểm và mười lăm phần trăm hồi phục.",
+      "Hãy ưu tiên quản trị vị thế và theo dõi KenvinZone cùng hệ thống AURORA để cập nhật dòng tiền định lượng mỗi ngày."
+    ]
+  },
+  "visuals": {
+    "colorMode": "dark",
+    "backgroundColor": "#060a13",
+    "gridEnabled": false,
+    "backgroundFx": "candlestick-diag"
+  }
+}
